@@ -1,0 +1,7 @@
+# 社区 README、导出物与占位文件不随整合包分发（开发文档与工具在仓库外 ./docs、./tools）
+README.md
+dist/
+.packwiz/
+mods/.gitkeep
+config/.gitkeep
+defaultconfigs/.gitkeep

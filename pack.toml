@@ -1,0 +1,13 @@
+name = "TFC: Expedition"
+author = "St_Sandwich"
+version = "0.0.1-dev"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "de1561964b5c98548f638b55c8e502e2b7e3ded5086bc31177e56fb3a27d32e6"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

@@ -1,0 +1,13 @@
+name = "TerraFirmaCraft"
+filename = "TerraFirmaCraft-NeoForge-1.21.1-4.2.16.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/JaCEZUhg/versions/zM6ZmilV/TerraFirmaCraft-NeoForge-1.21.1-4.2.16.jar"
+hash-format = "sha512"
+hash = "e47e1fa09deaa29deb24472775321f5cf13e02bb35a8cac35c4a988f19e2628d9ae57f9b3ee31608a0e1e4767d093e4ff7d1be94571e37943fc4833918658910"
+
+[update]
+[update.modrinth]
+mod-id = "JaCEZUhg"
+version = "zM6ZmilV"

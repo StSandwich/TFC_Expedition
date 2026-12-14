@@ -1,0 +1,21 @@
+# packwiz 缓存与导出物
+/.packwiz/
+/dist/
+*.mrpack
+*.zip
+
+# 运行时生成 / 实例产物
+logs/
+crash-reports/
+saves/
+usercache.json
+usernamecache.json
+*.log
+.kubejs/
+probejs_generated/
+
+# 系统 / 编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
