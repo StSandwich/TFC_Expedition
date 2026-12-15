@@ -1,0 +1,13 @@
+name = "TFC More Cans and Jars"
+filename = "tfc_cans-1.0.4-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/l2VkEWt8/versions/xkwCykeX/tfc_cans-1.0.4-1.21.1.jar"
+hash-format = "sha512"
+hash = "1dae936cf03ec302845d34606694272db42401ec096b4ef2304300d2ebb78930d740568ba07d5befe053aceb43fed73aeb489efe8066b388de621d769b81e531"
+
+[update]
+[update.modrinth]
+mod-id = "l2VkEWt8"
+version = "xkwCykeX"

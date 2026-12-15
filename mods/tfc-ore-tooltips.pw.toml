@@ -1,0 +1,13 @@
+name = "TFC Ore Tooltips"
+filename = "TFC-Ore-Tooltips-NeoForge-1.21.1-4.3.0.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/7lbkodjt/versions/252yxVOl/TFC-Ore-Tooltips-NeoForge-1.21.1-4.3.0.jar"
+hash-format = "sha512"
+hash = "273af471fb5d0ea45d65f588488c923f3145b446364b49eb770f1fa16cbeab8611473a9aaeba0b2355b6106672a1f0637248bdefc3c81c90a85212af4356a8d8"
+
+[update]
+[update.modrinth]
+mod-id = "7lbkodjt"
+version = "252yxVOl"

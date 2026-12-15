@@ -1,0 +1,13 @@
+name = "Jammies-TFC"
+filename = "jammies-1.21.1-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Z5Fmc4Km/versions/hG4zSk7T/jammies-1.21.1-1.1.0.jar"
+hash-format = "sha512"
+hash = "1a739285c27e344e1f50e290c93ae69cb369b3c58609f2af59aa185bac82ffd00f198127fe94051cec5f6ac896553f999c26368a039ad1a12895697a0b8efdf8"
+
+[update]
+[update.modrinth]
+mod-id = "Z5Fmc4Km"
+version = "hG4zSk7T"

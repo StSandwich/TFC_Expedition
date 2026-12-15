@@ -1,0 +1,5 @@
+{
+  "fluid": "tfce:molten_stone",
+  "melt_temperature": 1060.0,
+  "specific_heat_capacity": 0.004
+}

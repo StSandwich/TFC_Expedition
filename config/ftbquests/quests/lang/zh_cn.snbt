@@ -1,0 +1,651 @@
+{
+	chapter.1031363E4C35ECBE.title: "生活：保存与烧烤"
+	chapter.1A9DDC67F541ED10.title: "群峦工艺：从石头到钢铁"
+	chapter.46A8CAA3EDE99E81.title: "初到群峦：新手引导"
+	chapter.4D34F024A948B7A3.title: "生活：农耕与炊事"
+	chapter.616B0AB7EE72F34E.title: "沉浸工程：电气化入门"
+	chapter.76B097DE7C1C9F4F.title: "机械动力：从群峦起步"
+	chapter_group.0EE3E4AE2D5CC8D0.title: "科技与机械"
+	chapter_group.15642836F275E029.title: "新手指南"
+	chapter_group.60F303A4D1DE62F3.title: "生活与美食"
+	quest.034AC97B50CE3470.quest_desc: [
+				"Jammies-TFC 用铝盖等可重复使用的罐盖封存水果：把水果加工后装入玻璃罐，再盖上罐盖即可延长保存时间。"
+				"开罐时会返还盖子（有概率），罐子可反复使用；Jammies 的果酱配方与 Firmalife/More Cans and Jars 的罐装系统兼容，可在 JEI 搜索 jar 查看。"
+				"用水果与糖制作果酱罐，旅途中开罐即食或配面包三明治。"
+			]
+	quest.034AC97B50CE3470.quest_subtitle: "把水果装进罐子"
+	quest.034AC97B50CE3470.title: "Jammies：可重复使用的罐盖"
+	quest.04046062848DD35A.quest_desc: [
+				"把动能发电机与负载用导线连接起来：在发电机和用电设备/电容上放置低压连接器（connector_lv）或继电器（connector_lv_relay），手持低压线圈（wirecoil_copper）右键第一个连接器再右键第二个即可连线。"
+				"连接器/绝缘子配方需要铜与绝缘材料（如陶瓦或 IE 硬塑料）；用剪线钳右键连接器可拆除导线。IE 的电能单位是 FE，低压电容（capacitor_lv）可储存电能。"
+				"先用连接器、铜线圈和低压电容搭一个小电网，确认发电机有转速并能给设备供电；IE 指南里有详细接线图。"
+			]
+	quest.04046062848DD35A.quest_subtitle: "把电送到机器"
+	quest.04046062848DD35A.title: "低压电网：连接器与导线"
+	quest.069087591D125691.quest_desc: [
+				"通过玻璃加工制作空玻璃罐，并用锡锻出罐盖；在陶锅中把糖与水果煮沸，再用空罐（带盖）装成果酱罐。"
+				"将带盖果酱罐放入水中再煮一次即可完成罐装密封，延长保质期；开罐会失去密封，果酱只能短期保存。"
+				"果酱可用于制作果酱三明治（可搭配奶制品、熟肉），是旅行干粮的好选择。"
+			]
+	quest.069087591D125691.quest_subtitle: "果酱与密封保存"
+	quest.069087591D125691.title: "TFC 玻璃罐与罐装"
+	quest.07E7EF3B65528312.quest_desc: [
+				"地上捡到的石块和燧石可以用来打制石器：手持至少两块石头右键打开打制界面，按 JEI 图案敲掉多余格子。"
+				"优先做石刀、石斧、石铲和石锄；石刀可以割草、处理猎物与植物，石斧能砍树获得原木。"
+				"用木棍与石制工具头/刀片合成成品工具；石锄用来把泥土翻成农田，为以后种地做准备。"
+			]
+	quest.07E7EF3B65528312.quest_subtitle: "先有工具再谈生存"
+	quest.07E7EF3B65528312.title: "石块打制工具"
+	quest.08FFB6B5E26487C4.quest_desc: [
+				"把带蜜巢框刮成刮净巢框（firmalife:scraped_beehive_frame），放入离心机得到生蜂蜜（firmalife:food/raw_honey）。"
+				"用 8 份生蜂蜜与 1 个带盖空罐（tfc:empty_jar_with_lid）封装成蜂蜜罐。"
+				"蜂蜜不会腐烂，是稳定的甜味剂来源。"
+				"提交一个 firmalife:jar/honey。"
+			]
+	quest.08FFB6B5E26487C4.quest_subtitle: "Firmalife 蜂业"
+	quest.08FFB6B5E26487C4.title: "蜂蜜罐"
+	quest.0946C9A37C125AC3.quest_desc: [
+				"地表散落的含金属小矿石块通常提示附近（约 15 格水平、35 格垂直范围内）有矿脉；看到它们就记下位置。"
+				"挖矿需要镐；早期可用探矿镐（Prospector's Pick）扫描附近方块寻找矿脉，也可用淘金盘（Panning）在水边处理砂砾；Precision Prospecting 还提供更精确的矿脉探测器与钻探工具。"
+				"矿脉只生成在特定岩层中；TFC Ore Tooltips 会提示矿石适合的岩石类型，JourneyMap 的 TFC 集成可查看地层与气候。"
+				"记得带火把、支撑柱（Support Beam）和备用工具，洞穴会塌方。"
+			]
+	quest.0946C9A37C125AC3.quest_subtitle: "小矿石块不是装饰"
+	quest.0946C9A37C125AC3.title: "探矿与矿脉基础"
+	quest.097A0E31C3C296DC.quest_desc: [
+				"把水果等食材放在 Firmalife 的晾晒垫（drying mat）上并置于阳光下，经过一段时间即可风干；下雨会使进度重置，太阳干燥器（solar drier）速度更快。"
+				"在篝火上方用羊毛绳悬挂已腌制（Brine）的肉或奶酪进行烟熏；烟熏时篝火只能烧原木，不要用泥炭，否则食物会变成难吃的状态。"
+				"风干与烟熏食品保质期更长，也是远行口粮的好来源；具体时间与结构见 Firmalife 指南。"
+			]
+	quest.097A0E31C3C296DC.quest_subtitle: "太阳与篝火的保存法"
+	quest.097A0E31C3C296DC.title: "风干与烟熏"
+	quest.0FA68803231F47F4.quest_desc: [
+				"Farmer's Delight TFC 让砧板只需 TFC 木料 ×2 合成。"
+				"手持 TFC 小刀在砧板上切割肉类与蔬菜，制作更精细的食材。"
+				"提交一个 farmersdelight:cutting_board。"
+			]
+	quest.0FA68803231F47F4.quest_subtitle: "农夫乐事 × 群峦"
+	quest.0FA68803231F47F4.title: "砧板与厨刀"
+	quest.114148DE054B472A.quest_desc: [
+				"ArborFirmaCraft 增加了新的树种与取树液玩法；使用取树液工具在特定树木（如枫树、白桦等）上开孔并挂桶，可以收集树液。"
+				"收集到的树液可进一步熬煮成枫糖浆/白桦糖浆等甜味剂，用于烹饪或直接食用；具体工具与树种要求见 ARBOR 指南或 JEI。"
+				"这为前期糖源提供了一条除甘蔗与蜂蜜之外的路线。"
+			]
+	quest.114148DE054B472A.quest_subtitle: "给树木打孔取糖"
+	quest.114148DE054B472A.title: "ArborFirmaCraft：树液与糖浆"
+	quest.12167F458CE4FEB5.quest_desc: [
+				"移动/跳跃/潜行等操作与我的世界原版一致；但 TFC 移除了空手撸树，几乎所有采集都需要对应工具。"
+				"认识 HUD：生命值、饥饿值、口渴值、体温与营养状态都很重要；背包有负重限制，超重会让你行动缓慢且更易疲劳。"
+				"按 TFC 快捷键打开日历/气候/技能等界面（可在控制设置查看按键）；整合包还装了 SeasonHud 季节显示、JourneyMap 地图等辅助界面。"
+				"任务书图标旁的数字/依赖线表示前置任务；完成后记得领取奖励。"
+			]
+	quest.12167F458CE4FEB5.quest_subtitle: "先熟悉按键与 HUD"
+	quest.12167F458CE4FEB5.title: "基础操作与界面"
+	quest.12DBBBBAA650A1DE.quest_desc: [
+				"现在你已经具备 IE 的基础工业链："
+				"· 用工程师锤搭建焦炉与电弧炉（本包暂时禁用了 IE 高炉与预热器，炼钢继续走 TFC 高炉）；"
+				"· 用焦炉生产焦炭与杂酚油，用动力合成器生产零件、线圈与工程块；"
+				"· 用 IE 自带的风车或水车驱动动能发电机发电，为第一台 IE 机器供电（Create 应力不能直接驱动动能发电机）。"
+				"完成本任务，继续你的工业之旅。"
+			]
+	quest.12DBBBBAA650A1DE.quest_subtitle: "沉浸工程"
+	quest.12DBBBBAA650A1DE.title: "走向电气化"
+	quest.13E1F0E354E19CFD.quest_desc: [
+				"TFC 木桶可以密封处理食物：把肉、鱼或蔬菜与盐、卤水或醋放入密封木桶，经过一段时间即可腌制保存。"
+				"本包的 More Cans and Jars、Kuba's TFC Additions 与 Firmalife 也提供盐肉、腌菜、醋渍等扩展配方；具体配比与时间查看 JEI 与指南。"
+				"腌制后的食物可进一步烟熏、罐装或装入罐子长期保存。"
+			]
+	quest.13E1F0E354E19CFD.quest_subtitle: "把肉和蔬菜存起来"
+	quest.13E1F0E354E19CFD.title: "木桶腌制：盐、卤水与醋"
+	quest.140B67F84A4E2206.quest_desc: [
+				"用标准铜板（immersiveengineering:plate_copper，1 锭）配合工程师剪线钳裁成 1 根铜导线（Create 机械锯切割 1 板出 2 根，IE 金属压机 1 锭压出 2 根）。"
+				"标准铜板可用 TFC 铜薄板 + 剪线钳裁成 2 张，或用 Create 压印 / IE 金属压机将 1 铜锭压成 1 张（TFC 铜薄板为 2 锭 / 200 mB，标准铜板为 1 锭 / 100 mB）。"
+				"线圈、电路与电力传输都离不开导线。"
+				"提交 1 根 immersiveengineering:wire_copper。"
+			]
+	quest.140B67F84A4E2206.quest_subtitle: "第一根导线"
+	quest.140B67F84A4E2206.title: "铜导线"
+	quest.15C567AACA6D6F0E.quest_desc: [
+				"在草地中寻找野生作物（成熟期多在夏秋季），打掉可获得种子与作物；用石锄右键泥土/草方块制作农田，将种子种在农田上。"
+				"作物需要合适的季节、温度与水分（降雨、附近水源或灌溉）；用 TFC 日历/气候界面与 SeasonHud 确认季节。"
+				"连续种植会消耗土壤养分（氮/磷/钾），可通过休耕、轮作或施肥补充；堆肥、骨粉、木灰、盐硝等都可作为肥料。"
+			]
+	quest.15C567AACA6D6F0E.quest_subtitle: "从野生作物开始"
+	quest.15C567AACA6D6F0E.title: "农耕入门：种子、耕地与季节"
+	quest.162991D25F21C8DE.quest_desc: [
+				"用水果、甜味剂与带盖空罐做成蜜饯果罐；开罐后可当蜜饯食用。"
+				"提交一个 tfc_cans:candied_fruit_jar。"
+			]
+	quest.162991D25F21C8DE.quest_subtitle: "甜味保存法"
+	quest.162991D25F21C8DE.title: "蜜饯果罐"
+	quest.1714F47C45580342.quest_desc: [
+				"在本包里，安山合金不再能用手搓或 Create 搅拌得到，而要像其他群峦合金一样在坩埚中熔炼："
+				"· 熔化松散岩石 / 圆石 / 原岩 -> 熔融岩石（10 / 25 / 30 mB，1060°C）"
+				"· 熔化含铁物品（如铁矿石）-> 熔融铸铁（1535°C）"
+				"· 在坩埚中按约 60% 熔融岩石 + 40% 熔融铸铁混合，自动炼成熔融安山合金"
+				"· 用铸锭模具浇铸成安山合金（普通模具 10% 碎裂，耐火模具 1%）"
+				"提交 2 个 create:andesite_alloy。"
+			]
+	quest.1714F47C45580342.quest_subtitle: "岩石与铁的合金"
+	quest.1714F47C45580342.title: "熔炼安山合金"
+	quest.1A1AEB5F353B9F8A.quest_desc: [
+				"TFC Aged Alcohol 为 TFC 的啤酒、苹果酒、玉米威士忌、蜂蜜酒、朗姆酒、黑麦威士忌、清酒、伏特加、威士忌等酒类加入陈年版本。"
+				"把酒类装入密封木桶（barrel sealed）中陈酿，经过一定时间后会转化为带有特殊效果与更好品质的陈年酒；不同酒类有不同效果。"
+				"Firmalife 的葡萄酒由独立的酒瓶/地窖系统处理，不属于 TFC Aged Alcohol；查看 JEI 了解各类酒的酿造与陈化方式，适量饮用，醉酒会带来负面效果。"
+			]
+	quest.1A1AEB5F353B9F8A.quest_subtitle: "让美酒随时间变好"
+	quest.1A1AEB5F353B9F8A.title: "陈年酒与 TFC Aged Alcohol"
+	quest.1DA87CC359FBE763.quest_desc: [
+				"把铜锭加热到可工作温度，放在铜砧上，选择要制作的工具方案（如镐、探矿镐、锤、刀等），用锤子按界面提示完成锻造。"
+				"规则要求特定顺序的动作（如最后第二下弯曲等）；最后三下动作必须满足规则，绿色指针对准目标即成功。"
+				"锻打次数越少，工具头的 Forging Bonus 越高；温度不够时可重新加热。"
+			]
+	quest.1DA87CC359FBE763.quest_subtitle: "砧上打铁"
+	quest.1DA87CC359FBE763.title: "锻造第一把铜工具"
+	quest.1DEC777BC800229B.quest_desc: [
+				"把牛奶与凝乳酶（Rennet，来自牛/羊等反刍动物胃部）密封在木桶中约 4 小时得到凝乳；再用奶酪布（Cheesecloth）密封木桶，把凝乳压成凝乳块。"
+				"凝乳可做成干酪或湿奶酪；Firmalife 还加入山羊奶与牦牛奶，可制作不同奶酪（如 Cheddar、Chevre 等）。"
+				"奶酪轮可放入地窖陈化，获得更长的保存时间与更好的风味/效果；具体步骤看 Firmalife 指南。"
+			]
+	quest.1DEC777BC800229B.quest_subtitle: "从牛奶到奶酪轮"
+	quest.1DEC777BC800229B.title: "Firmalife 奶酪"
+	quest.1E4F903889B88A57.quest_desc: [
+				"电弧炉是 IE 的高级多方块机器，可快速熔炼矿石、制作合金与回收金属；需要轻型/重型工程块、耐火砖、电极等材料，并用工程师锤搭建。"
+				"电弧炉需要 FE 供电，并会消耗电极（石墨电极由焦炭粉等材料压制/浇筑制成，可从 IE 指南查看结构图）。"
+				"本包已禁用 IE 高炉与预热器，炼钢请使用 TFC 高炉；电弧炉仍可用于 TFC 金属与矿石处理。"
+			]
+	quest.1E4F903889B88A57.quest_subtitle: "IE 的合金与回收中心"
+	quest.1E4F903889B88A57.title: "电弧炉与高级冶炼"
+	quest.1E7F8B57BE4FE6DD.quest_desc: [
+				"用群峦的方法获得黄铜：铜与锌按比例在坩埚中熔炼。"
+				"把黄铜锭在 TFC 砧上锻成黄铜薄板，或用序列组装自动打板（锭×2 -> 部署 + 压印×3 -> 薄板）。"
+				"注意：TFC 薄板（2 锭 / 200 mB）与标准板（1 锭 / 100 mB）是两个独立层级；Create 黄铜板（create:brass_sheet）属于标准板：手动用 TFC 黄铜薄板 + 剪线钳裁成 2 张，自动用 Create 压印 1 黄铜锭 -> 1 张（TFC 砧只锻造 TFC 薄板，不再直接产出标准板）。"
+				"TFC 薄板用于 TFC 配方；精密构件和机械手需要的是标准黄铜板（create:brass_sheet）。提交一张 tfc:metal/sheet/brass。"
+			]
+	quest.1E7F8B57BE4FE6DD.quest_subtitle: "精密构件的前置"
+	quest.1E7F8B57BE4FE6DD.title: "黄铜薄板"
+	quest.1EC542BB2A48B0A6.quest_desc: [
+				"TFC-IE Crossover 在群峦世界中加入大麻与黄麻等野生作物，可像 TFC 作物一样采集种子并种植（气候与生长条件见 TFC 指南或 JEI）。"
+				"收获的大麻纤维可制成麻布/绳布等材料；本包的 c:fabric_hemp 标签同时接受 TFC 的粗麻布与 IE 的麻布，用于风车帆、绝缘导线与多种 IE 设备。"
+				"防腐木还可以进一步加工成木棍（IE 的 stick_treated），用于风车叶片与水车扇叶。"
+			]
+	quest.1EC542BB2A48B0A6.quest_subtitle: "TFC-IE 的作物扩展"
+	quest.1EC542BB2A48B0A6.title: "大麻与植物纤维"
+	quest.1ECEC0591F3E0FD5.quest_desc: [
+				"留意地表散落的小矿石块（特别是原生铜、孔雀石、黝铜矿等含铜小矿石），它提示附近地下有矿脉。"
+				"制作探矿镐（Prospector's Pick）右键扫描周围方块，或在水边用淘金盘处理砂砾；矿脉只出现在特定岩层，结合 TFC Ore Tooltips 与 JourneyMap 集成寻找。"
+				"挖矿时带好镐、火把与支撑柱；铜是群峦第一块可加工金属，先收集含铜矿石或小矿石块。"
+			]
+	quest.1ECEC0591F3E0FD5.quest_subtitle: "地表线索与实际勘探"
+	quest.1ECEC0591F3E0FD5.title: "寻找第一处铜矿"
+	quest.1F5F4A6777C52DA8.quest_desc: [
+				"使用 JourneyMap 地图与路径点，按快捷键打开全屏地图；地图集成与 TFC 集成会显示你所在区域与地层信息。"
+				"本整合包加入 TFC Ruins 等低风险探索内容：能在世界中找到小型遗迹与战利品罐，但不要贸然闯入未知洞穴。"
+				"出门前标记路径点，带足食物、水、火把和武器；TFC 世界非常大，迷失方向比怪物更危险。"
+				"任务书各章节会给你明确的下一步目标，迷路时先回庇护所整理。"
+			]
+	quest.1F5F4A6777C52DA8.quest_subtitle: "低风险探索"
+	quest.1F5F4A6777C52DA8.title: "地图、探索与冒险"
+	quest.223A77DA6AD3D9F6.quest_desc: [
+				"地窖是多方块结构：用密封砖（Sealed Bricks）或密封门围成封闭空间，把气候站（Climate Station）贴墙放在第一层即可生效。"
+				"地窖里使用食物架、挂架与罐架储存食物可获得更好的腐败减缓；环境平均温度越低效果越好，寒冷地区或地下更佳。"
+				"地窖也是奶酪陈化和葡萄酒陈酿的必要场所；结构无效时气候站会显示冰，正确时显示水，空手右键可强制刷新检测。"
+			]
+	quest.223A77DA6AD3D9F6.quest_subtitle: "用砖墙与气候站建冷库"
+	quest.223A77DA6AD3D9F6.title: "Firmalife 地窖"
+	quest.224119AD3073D53A.quest_desc: [
+				"欢迎来到群峦工艺主线。TFC 从双手开始：用两根木棍合成起火器，再按 TFC 实地指南收集 1 根原木、3 根木棍和可选引火物，把它们丢在同一格后用起火器点燃篝火。"
+				"火塘可以烤食物、加热木棍做火把、加热金属与陶器；用石斧砍树、用石刀割草与处理动物。"
+				"提交一个 tfc:firestarter。"
+			]
+	quest.224119AD3073D53A.quest_subtitle: "石器、篝火与陶器"
+	quest.224119AD3073D53A.title: "安家：石与火"
+	quest.23228884F632DF60.quest_desc: [
+				"部署器是序列组装的核心，本包中它的材料全部来自群峦与 Create："
+				"· 电子管 = 抛光玫瑰石英 + 标准铁板（#c:plates/iron，1 锭）；"
+				"· 黄铜手 = 在铜砧上锻打 TFC 黄铜双层板（TFC 化配方）；"
+				"· 安山机壳 + 电子管 + 黄铜手 -> 部署器。"
+				"提交一台 create:deployer。"
+			]
+	quest.23228884F632DF60.quest_subtitle: "流水线的双手"
+	quest.23228884F632DF60.title: "部署器"
+	quest.252A8E2D3C63AA72.quest_desc: [
+				"沉浸工程（Immersive Engineering）是以多方块机器、电力与自动化为主的科技模组；先阅读工程师手册（IE 指南）并了解蓝图与工程师工作台。"
+				"本包暂时禁用了 IE 高炉与预热器，炼钢继续走 TFC 高炉；IE 电弧炉、焦炉、金属压机、粉碎机等仍可使用。"
+				"IE 动能发电机的旋转动力来自 IE 自带的风车/水车；Create 应力网络不能直接驱动它。工程师锤用于搭建多方块结构，剪线钳用于剪线。"
+			]
+	quest.252A8E2D3C63AA72.quest_subtitle: "工程师手册与蓝图"
+	quest.252A8E2D3C63AA72.title: "沉浸工程入门"
+	quest.26F663A835302951.quest_desc: [
+				"在陶锅/小缸中按比例熔化铜与锡（青铜），也可以制作铋青铜或黑青铜；具体比例见 TFC 实地指南或 JEI。"
+				"青铜砧（Tier II）能锻造更多高级配方，青铜双层薄板还是搭建锻铁炉的关键材料。"
+				"提交一个 tfc:metal/ingot/bronze。"
+			]
+	quest.26F663A835302951.quest_subtitle: "铜与锡"
+	quest.26F663A835302951.title: "青铜时代"
+	quest.2EBBBB2E04646152.quest_desc: [
+				"机械锯：用 tfcreate 的锯片切割原木/石材与制作木料；机械钻：用 tfcreate 的钻头自动挖掘；磨石可磨粉，粉碎轮可粉碎矿石与回收材料。"
+				"机械搅拌器与工作盆可混合流体/物品（制造合金、面团、混凝土等）；机械泵与流体管道可以输送水、岩浆、杂酚油等流体。"
+				"部署器（Deployer）与机械手（Mechanical Arm）负责自动化操作与分拣；传送带、漏斗、溜槽与置物台负责物流。先选定一个目标，按 Ponder/JEI 逐步搭建。"
+			]
+	quest.2EBBBB2E04646152.quest_subtitle: "接下来可以造什么"
+	quest.2EBBBB2E04646152.title: "Create 自动化设备速览"
+	quest.324DEACCBBC981D3.quest_desc: [
+				"麦粒 -> 手推磨 -> 面粉，加水和成面团，在篝火或烤炉中烤成面包。"
+				"提交一个 tfc:food/wheat_bread。"
+			]
+	quest.324DEACCBBC981D3.quest_subtitle: "从麦粒开始"
+	quest.324DEACCBBC981D3.title: "面包出炉"
+	quest.335B05AEFAF25504.quest_desc: [
+				"重型工程块由 Create 动力合成器制作：4 个钢板金属 + 4 个钢机械零件 + 2 个琥珀金锭 + 1 个精密构件 → 5 个重型工程块。"
+				"钢机械零件配方与铁机械零件相同，只是把铁板换成钢板（#c:plates/steel）；琥珀金可由 TFC-IE 的合金与浇铸系统获得。"
+				"重型工程块用于柴油发电机、精炼厂、电弧炉等高级 IE 结构；先解锁轻型工程块并准备钢与琥珀金。"
+			]
+	quest.335B05AEFAF25504.quest_subtitle: "高级多方块的骨架"
+	quest.335B05AEFAF25504.title: "重型工程块"
+	quest.359A0766728DABBC.quest_desc: [
+				"动力合成器（Mechanical Crafter）由电子管、黄铜机壳与工作台合成；用多个动力合成器拼成配方形状的网格，放入材料后用红石信号启动即可自动合成。"
+				"按 Ponder 查看如何排列、如何用漏斗/传送带输入物品与如何用红石触发；本包的 IE 机械零件、铜线圈与工程块必须用它制作。"
+				"使用它后会解锁 IE 章节中的机械零件、铜线圈、轻型/重型工程块配方。提交一个 create:mechanical_crafter。"
+			]
+	quest.359A0766728DABBC.quest_subtitle: "Create 的自动合成台"
+	quest.359A0766728DABBC.title: "动力合成器"
+	quest.3609CB6E868B72A7.quest_desc: [
+				"Create 的核心是旋转动力：动力源提供转速（RPM）和应力容量（SU），通过传动杆、齿轮等传递；机器消耗应力工作，应力超限会停转。"
+				"把鼠标放在 Create 物品上按住 Ponder 键可看三维动画教程；JEI 可查看每台机器的配方与用途。"
+				"最早的动力源是手摇曲柄（手动）与水车（需要流动水，自动）；注意水车、齿轮等 Create 应力设备只能驱动 Create 机器，不能驱动 IE 动能发电机。"
+			]
+	quest.3609CB6E868B72A7.quest_subtitle: "应力、转速与 Ponder"
+	quest.3609CB6E868B72A7.title: "机械动力入门"
+	quest.377C367CC05DB02D.quest_desc: [
+				"把铁坯加热后放在砧上锻打：铁坯 → 精炼铁坯 → 锻铁锭（每步都按砧界面规则完成）。"
+				"锻铁是群峦工艺的核心材料，可制作锻铁砧（Tier III）、工具、护甲与薄板，也是 Create 机械压机、护目镜与 IE 工具头的基础。"
+				"之后可以在 Create 章节用机械压机与序列组装自动化这一步。提交一个 tfc:metal/ingot/wrought_iron。"
+			]
+	quest.377C367CC05DB02D.quest_subtitle: "精炼与锻打"
+	quest.377C367CC05DB02D.title: "锻铁"
+	quest.37DFB57D7FEB3F87.quest_desc: [
+				"把搅拌碗放在热源上并用勺子右键激活，即可在搅拌碗中混合物品与流体，制作黄油、面团、派皮、披萨等。"
+				"黄油由奶油与盐制成（奶油来自密封木桶中的牛奶与奶酪布）；面团与甜味剂、油脂、香草等可做成各种 Firmalife 烘焙配方。"
+				"用刀把烤好的面包切片，可做三明治或吐司；详细配方与比例请查看 Firmalife 指南和 JEI。"
+			]
+	quest.37DFB57D7FEB3F87.quest_subtitle: "黄油、面团、披萨与派"
+	quest.37DFB57D7FEB3F87.title: "Firmalife 搅拌碗与烘焙"
+	quest.39B506087B115139.quest_desc: [
+				"手摇曲柄是最早的动力源：贴在传动杆上右键使用即可手动转动，适合测试机器、压印少量材料或没有水车时的临时动力。"
+				"它会消耗你的体力/饱食度，不能长时间自动运行；量产后请换用水车、风车或蒸汽机。"
+				"制作并提交一个 create:hand_crank。"
+			]
+	quest.39B506087B115139.quest_subtitle: "手动应力来源"
+	quest.39B506087B115139.title: "手摇曲柄"
+	quest.3A05E0D3C4A8DCAE.quest_desc: [
+				"TFC 食物会随时间腐败；把鼠标放在食物上可看到 Expires/保质期与营养。把食物放进密封陶缸、木桶、地窖等容器/环境能减缓腐败。"
+				"常见保存方法：盐渍、糖渍、醋渍、风干、烟熏、冷藏/地窖、罐装密封；不同食物适合不同方法，处理越完整保存越久。"
+				"不要把大量食物一直放在背包里；外出只带短期口粮，把长期储备放进密封容器或地窖。"
+			]
+	quest.3A05E0D3C4A8DCAE.quest_subtitle: "看懂保质期"
+	quest.3A05E0D3C4A8DCAE.title: "食物保存基础"
+	quest.3AA73E5D53D968B9.quest_desc: [
+				"把 TFC 生牛肉放在砧板上，用小刀切成牛肉糜，用来做炖菜或肉丸。"
+				"提交一份 farmersdelight:minced_beef。"
+			]
+	quest.3AA73E5D53D968B9.quest_subtitle: "切一块牛肉"
+	quest.3AA73E5D53D968B9.title: "切肉备菜"
+	quest.3DF3D91CC1A04C51.quest_desc: [
+				"搭建 TFC 高炉：需要坩埚、锻铁薄板与耐火砖，并准备鼓风口和风箱；高炉烟囱可用强化耐火砖加高以增加容量。"
+				"向高炉投入铁矿石、木炭与助焊剂，燃烧后产出熔融生铁；把生铁锭放上砧上锻成高碳钢锭，再锻成钢锭。"
+				"两块钢锭可焊接成钢双击锭，这是 Create 机械压机的关键材料；钢砧（Tier IV）可锻造钢制工具与部件。标准钢板需用 TFC 钢薄板 + 剪线钳裁成 2 张，或用 Create 压印 / IE 金属压机把 1 钢锭压成 1 张。提交一个 tfc:metal/ingot/steel。"
+			]
+	quest.3DF3D91CC1A04C51.quest_subtitle: "生铁到钢"
+	quest.3DF3D91CC1A04C51.title: "高炉与钢"
+	quest.40E9BDE193A5F724.quest_desc: [
+				"熔炼安山合金以及各类 TFC 合金都需要一口坩埚。用耐火黏土（Fire Clay）捏出未烧制坩埚，放进坑窑或木炭炉烧制成坩埚。"
+				"把坩埚放在木炭炉正上方，用风箱提升炉温即可熔炼金属与合金；JEI 可查具体配方。"
+				"提交一口 tfc:crucible。"
+			]
+	quest.40E9BDE193A5F724.quest_subtitle: "先把炉子烧起来"
+	quest.40E9BDE193A5F724.title: "耐火坩埚"
+	quest.417BA22386C2686B.quest_desc: [
+				"动能发电机需要旋转动力才能发电：用 8 个风车叶片 + 1 个铁锭合成 IE 风车（windmill），或用 4 个水车扇叶 + 1 个钢锭合成 IE 水车（watermill）。"
+				"风车叶片与水车扇叶均由防腐木板与防腐木棍制作；风车可加装风车帆提高风速，水车需要流动的水。按 IE 指南摆放，先放动能发电机再组装风车/水车使其连接。"
+				"注意：Create 的传动杆/应力不能驱动 IE 动能发电机；本包已移除 TFC 风车与水车配方。提交一个 IE 风车与一个 IE 水车。"
+			]
+	quest.417BA22386C2686B.quest_subtitle: "驱动动能发电机"
+	quest.417BA22386C2686B.title: "旋转动力：风车与水车"
+	quest.46C2D60C26BD7D22.quest_desc: [
+				"Farmer's Delight TFC 的烹饪锅需要 4 张铸铁薄板、1 张铸铁双层薄板、2 个陶瓷手柄（farmersdelight_tfc:ceramic_handle）和 1000 mB 水。"
+				"把烹饪锅放在热源上，就可以炖出各种农夫乐事料理。"
+				"提交一个 farmersdelight:cooking_pot。"
+			]
+	quest.46C2D60C26BD7D22.quest_subtitle: "铸铁与陶瓷手柄"
+	quest.46C2D60C26BD7D22.title: "烹饪锅"
+	quest.474B376207838896.quest_desc: [
+				"在烹饪锅中加入牛肉糜、土豆、胡萝卜、洋葱和盐，炖出牛肉炖菜。"
+				"配合 TFC 营养与保质期系统，让每一餐更有意义。"
+				"提交一份 farmersdelight:beef_stew。"
+			]
+	quest.474B376207838896.quest_subtitle: "热腾腾的满足"
+	quest.474B376207838896.title: "一碗炖牛肉"
+	quest.4A044095AB24C378.quest_desc: [
+				"加热两块金属锭到可焊接温度，在砧上放好两块锭并加入至少一份助焊剂（Flux），用锤子敲击即可焊成双层锭。"
+				"焊接用于制作双层锭、铜砧与青铜砧、锻铁炉需要的青铜双层薄板，以及后续各种工具。"
+				"在石砧上可以焊接 Tier I 金属，金属砧则可以焊接高一阶的金属；焊接前注意物品温度提示。"
+			]
+	quest.4A044095AB24C378.quest_subtitle: "双层锭与工具"
+	quest.4A044095AB24C378.title: "砧上焊接"
+	quest.4A1C27AC51678800.quest_desc: [
+				"有了安山机壳与传动杆，就能搭建最初的机械动力装置。"
+				"· 安山合金竖排合成传动杆（一次 8 根）"
+				"· 用传动杆与木板合成齿轮 / 大齿轮"
+				"· 水车、手摇曲柄可以作为最初的应力来源"
+				"提交一根 create:shaft。"
+			]
+	quest.4A1C27AC51678800.quest_subtitle: "让机械动起来"
+	quest.4A1C27AC51678800.title: "传动与应力"
+	quest.4A4F1738948A2E0A.quest_desc: [
+				"把 TFC 木料（#tfc:lumber）与 50 mB 杂酚油放进密封木桶，制成 TFC-IE 的防腐木料。"
+				"再用 2×2 合成得到 IE 的防腐木板（treated_wood_horizontal）。"
+				"防腐木是后续 IE 结构与设备的基础建材。"
+				"提交 1 个 immersiveengineering:treated_wood_horizontal。"
+			]
+	quest.4A4F1738948A2E0A.quest_subtitle: "木桶里的防腐处理"
+	quest.4A4F1738948A2E0A.title: "杂酚油与防腐木"
+	quest.4C5900DC1CD0516B.quest_desc: [
+				"Create 的水车（create:water_wheel）放在流动水中即可自动产生应力；用传动杆与齿轮把动力送到机械压机、磨石等机器。"
+				"用 Ponder 查看正确摆放方式；水车需要水流，越宽的水面/更多水车可提供更多应力，但过大负载会超载停转。"
+				"注意这是 Create 的水车，不是 TFC 水车，也不是 IE 水车；它只驱动 Create 机器，不能给 IE 动能发电机供电。提交一个 create:water_wheel。"
+			]
+	quest.4C5900DC1CD0516B.quest_subtitle: "第一台自动动力源"
+	quest.4C5900DC1CD0516B.title: "Create 水车"
+	quest.4D77A712F85C252D.quest_desc: [
+				"用 8 张青铜双层薄板搭建锻铁炉（Bloomery），把铁矿石（赤铁矿、褐铁矿、磁铁矿）与木炭从顶部投入炉中。"
+				"锻铁炉会消耗铁矿石与木炭炼出铁坯（Raw Iron Bloom）；点燃后等待约 12 小时游戏时间，熄火后用镐反复敲击矿渣堆取出铁坯。"
+				"铁坯必须在砧上继续加工才能变成可用的锻铁。提交一个 tfc:raw_iron_bloom。"
+			]
+	quest.4D77A712F85C252D.quest_subtitle: "把矿石炼成铁坯"
+	quest.4D77A712F85C252D.title: "锻铁炉"
+	quest.4F6162B1ABFD105A.quest_desc: [
+				"用铸铁双层薄板在铜砧或青铜砧（Tier 1 及以上）上锻出铸铁烤架，放在篝火上即可一次烤 5 份食物。"
+				"装上 Firmalife 后也可以作为炉灶配件使用。"
+				"提交一个 castirongrill:cast_iron_grill。"
+			]
+	quest.4F6162B1ABFD105A.quest_subtitle: "篝火上的铁板"
+	quest.4F6162B1ABFD105A.title: "铸铁烤架"
+	quest.51E7290CBE1C1310.quest_desc: [
+				"轻型工程块现在由 Create 动力合成器制造："
+				"· 4 个铁板金属（sheetmetal_iron）+ 4 个铁机械零件 + 1 个精密构件 -> 4 个轻型工程块；"
+				"· 重型工程块同理：4 个钢板金属 + 4 个钢机械零件 + 2 个琥珀金锭 + 1 个精密构件 -> 5 个。"
+				"提交 1 个 immersiveengineering:light_engineering。"
+			]
+	quest.51E7290CBE1C1310.quest_subtitle: "机器的基础建材"
+	quest.51E7290CBE1C1310.title: "轻型工程块"
+	quest.54422ECD0EFC30F1.quest_desc: [
+				"用 TFC 金属（铁/钢等，查看 JEI 配方）制作农夫乐事的煎锅（farmersdelight:skillet）；把煎锅放在篝火、炉灶或其他热源上即可右键放入食材烹饪。"
+				"煎锅料理通常出餐快，适合单人日常；有些料理会给食物附加效果或提升保质期。"
+				"记得查看煎锅可用的食材与配方；提交一个 farmersdelight:skillet。"
+			]
+	quest.54422ECD0EFC30F1.quest_subtitle: "放在热源上就能炒菜"
+	quest.54422ECD0EFC30F1.title: "煎锅与快手料理"
+	quest.5505D3607243EFED.quest_desc: [
+				"TFC + IE Crossover 把 IE 基础工具放到了群峦砧上："
+				"· 在锻铁砧（Tier 3）上用锻铁锭锻出工程师锤头与剪线钳头；"
+				"· 把锤头与木棍组装成工程师锤时，还需要 1 个 Create 精密构件；"
+				"· 剪线钳头与木棍组装成工程师剪线钳。"
+				"工程师锤用于搭建多方块结构，剪线钳用于裁剪金属板与导线。"
+				"提交工程师锤与剪线钳各一件。"
+			]
+	quest.5505D3607243EFED.quest_subtitle: "TFC 砧上的 IE 工具"
+	quest.5505D3607243EFED.title: "工程师工具"
+	quest.55DA2E50C8378F53.quest_desc: [
+				"TFC Better Blast Furnace 提供更紧凑的保温方式：可以制作 Blast Furnace Insulation 直接贴在耐火砖上，减少烟囱周围摆放薄板的空间占用。"
+				"高炉烟囱可以继续加高多层（每层 8 个强化耐火砖），容量更大、更省燃料；必须保证通风与风箱供气。"
+				"TFC More Coal 增加了无烟煤、蜂窝煤等新煤种，可用于高炉与一般燃料；查看 JEI 了解燃烧值。"
+			]
+	quest.55DA2E50C8378F53.quest_subtitle: "更高效地炼钢"
+	quest.55DA2E50C8378F53.title: "高炉进阶与燃料提示"
+	quest.563C45D67A47E6E5.quest_desc: [
+				"把齿轮贴在传动杆端面即可连接旋转；相邻的齿轮会带动彼此转动，大齿轮与小齿轮组合可以改变转速与应力。"
+				"齿轮箱（Gearbox）把旋转转向侧面或垂直方向；离合器/变速齿轮用红石控制通断与速度；传送带需要打结连接两个传动杆。"
+				"先各制作一个小齿轮与大齿轮并尝试让它们啮合；更多细节可按住 Ponder 查看。提交一个小齿轮与一个大齿轮。"
+			]
+	quest.563C45D67A47E6E5.quest_subtitle: "把旋转传到需要的地方"
+	quest.563C45D67A47E6E5.title: "齿轮与变速传动"
+	quest.57EE2C36443B6356.quest_desc: [
+				"把去皮原木与黄铜锭结合即可制作黄铜机壳：可以手持黄铜锭右键去皮原木，或用部署器自动完成（本包配方已 TFC 化，JEI 可查）。"
+				"黄铜机壳用于高级 Create 机器，也是本包 IE 动能发电机的配方材料。"
+				"提交一个 create:brass_casing。"
+			]
+	quest.57EE2C36443B6356.quest_subtitle: "高级机器的外衣"
+	quest.57EE2C36443B6356.title: "黄铜机壳"
+	quest.5933213F7D939B9A.quest_desc: [
+				"用小麦等饲料喂养牛羊等牲畜可提高好感度并繁殖；动物有年龄与性别，幼崽长大后才能挤奶或繁殖。"
+				"用桶在成年雌性牲畜旁右键挤奶；Firmalife 还加入山羊与牦牛，以及制作奶酪所需的凝乳酶（来自反刍动物胃部）。"
+				"繁殖与使用过多会让动物变老；老动物只适合留作肉食，记得保留年轻后代。"
+			]
+	quest.5933213F7D939B9A.quest_subtitle: "牛、羊、山羊与牦牛"
+	quest.5933213F7D939B9A.title: "畜牧入门：喂养、繁殖与挤奶"
+	quest.598A22EC09626DF0.quest_desc: [
+				"用 Create 动力合成器制作铜线圈（coil_lv）：8 个低压线圈（wirecoil_copper）+ 1 个锻铁锭（#c:ingots/iron）。"
+				"再把 Create 黄铜机壳、2 个锻铁锭、2 份红石粉与 1 个铜线圈组装成动能发电机（dynamo）。"
+				"动能发电机需要 IE 自带的风车（windmill）或水车（watermill）提供旋转动力才能发电；Create 的传动杆/应力网络不能直接驱动它（本包已移除 TFC 风车与水车配方）。"
+				"提交 1 个 immersiveengineering:coil_lv 与 1 个 immersiveengineering:dynamo。"
+			]
+	quest.598A22EC09626DF0.quest_subtitle: "第一份电力"
+	quest.598A22EC09626DF0.title: "铜线圈与动能发电机"
+	quest.5A22DE6FB20589AD.quest_desc: [
+				"用机械压机与传送带自动处理锻铁炉产物："
+				"· 铁坯（raw_iron_bloom）压印 3 次 -> 精炼铁坯；"
+				"· 精炼铁坯压印 3 次 -> 锻铁锭。"
+				"材料成本与 TFC 砧上手工锻造一致，但可以接入流水线。"
+				"提交一个 tfc:refined_iron_bloom。"
+			]
+	quest.5A22DE6FB20589AD.quest_subtitle: "辊压三连"
+	quest.5A22DE6FB20589AD.title: "自动锻铁"
+	quest.5A954EDC3D3F8588.quest_desc: [
+				"将 TFC 去皮原木与安山合金结合即可得到安山机壳。"
+				"可以手持安山合金右键去皮原木，也可以之后用机械手 / 部署器自动完成。"
+				"提交一个 create:andesite_casing。"
+			]
+	quest.5A954EDC3D3F8588.quest_subtitle: "把合金包在原木上"
+	quest.5A954EDC3D3F8588.title: "安山机壳"
+	quest.5B80FC2D2F3AFA2A.quest_desc: [
+				"在地上捡木棍、小树枝和散落的石块/燧石；破坏树叶也能获得木棍。"
+				"手持至少两块石头右键打开打制界面，敲出石刀、石斧、石铲或石锄；用石斧砍树获得原木。"
+				"制作起火器（两根木棍），收集 1 根原木 + 3 根木棍（可加引火物）丢在同一格，用起火器点燃篝火。"
+				"寻找淡水与野生作物；天黑了就待在火堆旁，不要空手挑战大型动物。"
+			]
+	quest.5B80FC2D2F3AFA2A.quest_subtitle: "石头、木棍与火"
+	quest.5B80FC2D2F3AFA2A.title: "第一小时生存清单"
+	quest.5FBD1C5B7658BEA1.quest_desc: [
+				"本包把 IE 机械零件移到 Create 的动力机械上："
+				"用 Create 动力合成器将 4 张铁板（#c:plates/iron）与 1 个铜锭组装成 1 个铁机械零件（component_iron）；"
+				"钢组件同理使用 4 张钢板（#c:plates/steel）与 1 个铜锭。"
+				"原版工作台与工程蓝图里的组件捷径已移除。"
+				"提交 1 个 immersiveengineering:component_iron。"
+			]
+	quest.5FBD1C5B7658BEA1.quest_subtitle: "Create 动力合成器"
+	quest.5FBD1C5B7658BEA1.title: "铁机械零件"
+	quest.61DED62A69444B63.quest_desc: [
+				"先用石头搭出石砧并制作锤子；铜砧需要铜双层锭，双层锭要在石砧上加热并撒助焊剂焊接而成。"
+				"铜砧是 Tier I 砧，能锻造铜制工具头、薄板与部件；砧上可以按界面提示的规则顺序锻打，也可用于焊接。"
+				"将铜锭做成铜砧；后续青铜砧（Tier II）、锻铁砧（Tier III）与钢砧（Tier IV）能处理更高级金属。提交一个 tfc:metal/anvil/copper。"
+			]
+	quest.61DED62A69444B63.quest_subtitle: "敲出工具头"
+	quest.61DED62A69444B63.title: "铜砧与锻造"
+	quest.62D9018AB5E6B2EF.quest_desc: [
+				"本包把 Create 的部分基础件替换为群峦与农夫乐事的材料："
+				"· 护目镜 = TFC 透镜 + 标准金板（#c:plates/gold，1 锭）+ 线（#c:strings）；"
+				"· 风帆 = FD 帆布 或 TFC 羊毛布 + TFC 木料 + 木棍。"
+				"TFC 透镜由 TFC 玻璃加工（吹制玻璃）获得。"
+				"提交 1 个 create:white_sail 与 1 个 create:goggles。"
+			]
+	quest.62D9018AB5E6B2EF.quest_subtitle: "TFC 材料的新用途"
+	quest.62D9018AB5E6B2EF.title: "风帆与护目镜"
+	quest.646A0A4A3A61FED3.quest_desc: [
+				"欢迎来到 TFC: Expedition！这是一个以 TerraFirmaCraft（群峦传说）为核心的硬核生存整合包。"
+				"打开任务书（本界面）和 TFC 实地指南：几乎所有机制都在指南里有图文说明；遇到不懂的物品，用 JEI 默认快捷键查看配方与用途。"
+				"本整合包按「新手指南 → 群峦工艺 → 机械动力 → 沉浸工程 → 生活美食」循序推进，纯新手建议按任务顺序一步步完成。"
+				"死亡会掉落物品，前期别远离出生点；先学会生火、喝水、找食物，再考虑远行。"
+			]
+	quest.646A0A4A3A61FED3.quest_subtitle: "先读我"
+	quest.646A0A4A3A61FED3.title: "欢迎来到 TFC: Expedition"
+	quest.64D6A49A1AD207DE.quest_desc: [
+				"把含铜矿石或小矿石块放入陶锅/小缸中加热熔化（需要足够温度），再把熔融铜倒入铸锭模具冷却成铜锭，或直接浇铸进工具模具。"
+				"铜可以制作铜砧、工具、武器与护甲，也是制作青铜和 Create 安山合金的重要原料。"
+				"提交一个 tfc:metal/ingot/copper。"
+			]
+	quest.64D6A49A1AD207DE.quest_subtitle: "第一块金属"
+	quest.64D6A49A1AD207DE.title: "铜器时代"
+	quest.65A2FF791FD3945D.quest_desc: [
+				"本包的机械压机需要：传动杆 + 安山机壳 + TFC 钢双击锭。"
+				"完成后可以搭建序列组装："
+				"· TFC 锭 x2 -> 部署 + 压印 x3 -> TFC 薄板"
+				"· TFC 薄板 x2 -> 部署 + 压印 x3 -> TFC 双层薄板"
+				"· 与群峦砧上手工锻造的材料成本等价，但能自动运行。"
+				"提交一台 create:mechanical_press。"
+			]
+	quest.65A2FF791FD3945D.quest_subtitle: "把打铁交给流水线"
+	quest.65A2FF791FD3945D.title: "机械压机"
+	quest.671B9C0537690B83.quest_desc: [
+				"TFC 有五大营养：谷物、蔬菜、水果、蛋白质、乳制品。长期缺某一类会降低生命上限，所以要换着吃；把鼠标放在食物上可看营养与保质期。"
+				"饥饿值之外还有口渴值；右键干净水源（河流/湖泊，别喝海水）或用水壶饮水。"
+				"本整合包装有 Water Flasks：用皮革等材料制作皮革水壶或铁水壶，可随身携带饮水，旅途中非常实用（配方见 JEI）。"
+				"食物会随时间腐败，腐烂食物可能让你中毒；保存方法见生活章节。"
+			]
+	quest.671B9C0537690B83.quest_subtitle: "别只吃一种食物"
+	quest.671B9C0537690B83.title: "食物、营养与饮水"
+	quest.67DC888201490089.quest_desc: [
+				"IE 的许多部件要用工程蓝图与工程师工作台制作：先制作对应类别的蓝图（如 components、molds 等），在工作台中选择蓝图即可查看并制作物品。"
+				"本包移除了铁/钢机械零件的蓝图捷径，它们必须用 Create 动力合成器制造；其余蓝图仍可用。"
+				"在 JEI 中搜索蓝图或查看 IE 指南了解各种蓝图分类；工程师锤还可以用于升级多方块与配置设备。"
+			]
+	quest.67DC888201490089.quest_subtitle: "IE 的合成方式"
+	quest.67DC888201490089.title: "蓝图与工程工作台"
+	quest.6849EB1CA6BE437E.quest_desc: [
+				"机械手需要精密构件、标准黄铜板（create:brass_sheet，1 锭）与黄铜机壳。"
+				"它可以自动抓取、部署物品并操作机器，是迈向全自动生产线的下一步。"
+				"提交一个 create:mechanical_arm。"
+			]
+	quest.6849EB1CA6BE437E.quest_subtitle: "自动化物流"
+	quest.6849EB1CA6BE437E.title: "机械手"
+	quest.6896214F1815E511.quest_desc: [
+				"将熟肉与动物油脂在密封木桶中腌制，做成持久耐放的肉干。"
+				"Kuba's TFC Additions 的经典保存食物，适合长途探索。"
+				"提交一个 kubastfca:pemmican。"
+			]
+	quest.6896214F1815E511.quest_subtitle: "远行的口粮"
+	quest.6896214F1815E511.title: "佩米肯肉干"
+	quest.69F204F9A0A9F608.quest_desc: [
+				"标准钢板（immersiveengineering:plate_steel，1 锭）手动用 TFC 钢薄板 + 剪线钳裁成 2 张，自动用 Create 压印或 IE 金属压机由 1 钢锭压成 1 张；TFC 钢砧不再直接产出标准板，2 锭的 TFC 薄板与 1 锭标准板不通用。"
+				"钢板是 IE 多方块结构、金属冲压机与高级设备的基础材料。"
+				"提交一块 immersiveengineering:plate_steel。"
+			]
+	quest.69F204F9A0A9F608.quest_subtitle: "电弧炉的敲门砖"
+	quest.69F204F9A0A9F608.title: "钢板"
+	quest.6B007506826C9C37.quest_desc: [
+				"TFC 有春夏秋冬与早/中/晚季，温度、降水和作物生长都会随季节变化；点击日历/气候界面查看当前季节与本地气候。"
+				"人物有体温：太冷会发抖并降低行动效率，淋雨或落水会加剧失温；靠近篝火、待在室内、穿合适衣物能保暖。"
+				"夏季要注意中暑与脱水；不同纬度与海拔气候不同，探索时留意季节 HUD 与温度提示。"
+				"农田种植也要看季节和气温，不在生长季的作物会枯死。"
+			]
+	quest.6B007506826C9C37.quest_subtitle: "TFC 的天气不讲情面"
+	quest.6B007506826C9C37.title: "气候、季节与保暖"
+	quest.6B5F3F969933F2A4.quest_desc: [
+				"野生蜂巢生成在森林中；破坏蜂巢或附着的树木会激怒蜜蜂，记得穿养蜂服或做好防护。"
+				"把野生蜜蜂引入木制蜂箱（Beehive）并放入巢脾，蜜蜂在适宜温度下会产蜜；用离心机处理刮过的巢脾（scraped_beehive_frame）或野生蜂巢脾可得到原蜜（raw_honey），加糖的巢脾则离出糖。"
+				"用刀处理充满的巢脾（firmalife:filled_beehive_frame）可刮取蜂蜡（firmalife:beeswax）；蜂蜡可用于制作密封砖等 Firmalife 建材与蜡烛，蜂群还能帮助附近作物授粉。"
+			]
+	quest.6B5F3F969933F2A4.quest_subtitle: "蜂巢、蜂箱与蜂蜡"
+	quest.6B5F3F969933F2A4.title: "Firmalife 养蜂"
+	quest.6E9B3482827AC7FB.quest_desc: [
+				"用黏土塑形并烧制一个陶水壶（tfc:ceramic/jug）。水壶可以装水或奶，右键水源装水，右键空气或按住使用饮水。"
+				"TFC 有口渴值，长途探索前务必带水；后续还可以用 Water Flasks 制作更耐用的皮革/铁水壶。"
+				"提交一个 tfc:ceramic/jug。"
+			]
+	quest.6E9B3482827AC7FB.quest_subtitle: "随身带水"
+	quest.6E9B3482827AC7FB.title: "陶水壶与饮水"
+	quest.70AC00F0F7A33B5E.quest_desc: [
+				"用工具采集木材与石材搭建封闭小屋，门和屋顶能挡雨挡风；篝火提供光和热，但注意别引燃木屋。"
+				"火把可把木棍在篝火或炭炉中加热制成；火把用完后变成熄灭的火把，可再点亮或重新加热。"
+				"TFC 的茅草床可以设置重生点，但不能直接跳过夜晚；暮色降临后待在庇护所整理物品或制作工具。"
+				"进屋前收好食物与贵重物品；大型动物和夜间掠食者会主动攻击你。"
+			]
+	quest.70AC00F0F7A33B5E.quest_subtitle: "先有个安全的家"
+	quest.70AC00F0F7A33B5E.title: "庇护所、照明与睡眠"
+	quest.7192FB718A918705.quest_desc: [
+				"Firmalife 加入红葡萄与白葡萄：把葡萄种在由木桩与黄麻纤维搭成的棚架上，成熟后收获。"
+				"在踩踏桶（Stomping Barrel）中踩踏葡萄得到葡萄汁，装入酒瓶并塞上软木塞；把酒瓶放进地窖可随时间陈酿，风味会随产地、土壤与气候变化。"
+				"用刀开启软木塞即可饮用；Firmalife 葡萄酒由自身的酒瓶与地窖系统陈酿，不属于 TFC Aged Alcohol。酿酒更多是乐趣与角色扮演，适量饮用。"
+			]
+	quest.7192FB718A918705.quest_subtitle: "葡萄架、踩踏桶与酒瓶"
+	quest.7192FB718A918705.title: "Firmalife 葡萄酒"
+	quest.744E11D97FC8C487.quest_desc: [
+				"精密构件改由标准黄铜板（create:brass_sheet，1 锭）作为基底，通过序列组装制作："
+				"· 基底：1 张 Create 黄铜板（create:brass_sheet）"
+				"· 传送带步骤：部署齿轮、部署大齿轮、部署铁粒、部署锌粒、压印"
+				"· 循环 2 轮，得到 1 个精密构件"
+				"提交一个 create:precision_mechanism。"
+			]
+	quest.744E11D97FC8C487.quest_subtitle: "进入自动化的钥匙"
+	quest.744E11D97FC8C487.title: "精密构件"
+	quest.7499AF96017A1D1C.quest_desc: [
+				"把肉、盐和带盖空罐（tfc:empty_jar_with_lid）组合制成咸肉罐。"
+				"咸肉罐可以在锅中或 Firmalife 桶中灭菌，变成可长期保存的罐头。"
+				"提交一个 tfc_cans:salted_meat_jar。"
+			]
+	quest.7499AF96017A1D1C.quest_subtitle: "盐与罐子"
+	quest.7499AF96017A1D1C.title: "咸肉罐"
+	quest.750C93BF6DDBA3CF.quest_desc: [
+				"高炉产出的是生铁锭（pig iron）。用序列组装自动把它变成钢："
+				"· 生铁锭压印 3 次 -> 高碳钢锭；"
+				"· 高碳钢锭再压印 3 次 -> 钢锭。"
+				"与 TFC 砧上三连击的材料成本一致。"
+				"提交一个 tfc:metal/ingot/high_carbon_steel。"
+			]
+	quest.750C93BF6DDBA3CF.quest_subtitle: "生铁到钢"
+	quest.750C93BF6DDBA3CF.title: "自动炼钢"
+	quest.79A0101B6305BF46.quest_desc: [
+				"黏土通常出现在水边或黏土指示植物附近；收集至少 5 块黏土，手持黏土右键打开塑形界面，捏出陶锅、铸锭模具、水壶或碗等陶坯。"
+				"挖一个 1×1 的坑窑：放入最多 4 件陶坯，用 8 个稻草或 2 个茅草块盖住，再压上 8 根原木，用起火器或火把点燃，烧制完成即可取出陶器。"
+				"陶锅放在篝火上能煮汤、熔化金属矿石；提交一个 tfc:ceramic/pot。"
+			]
+	quest.79A0101B6305BF46.quest_subtitle: "先有容器"
+	quest.79A0101B6305BF46.title: "陶锅与陶模"
+	quest.7B460DC3481AB72D.quest_desc: [
+				"Carry On：可搬起箱子、工作台等方块，但已加入黑名单，TFC 动物和 TFC/Firmalife/CastIronGrill/TFC-IE 容器不可搬。"
+				"TFC Support Indicator（Jade 显示方块支撑状态）；TFC Hot or Not（烫手/冰手物品需要隔热手套或钳子）；TFC Hammer Time（3×3 锤/铲）；Stackable Piles（地面可叠放物品）。"
+				"TFC Vessel Tooltip 显示陶缸内可合成的合金；TFC Tool Stats 看工具数值；SeasonHud 看季节；TFC Scraping Knives 加快刮皮。"
+				"按 JEI 查配方，按 TFC 实地指南查机制；不确定的任务目标可以查看任务描述。"
+			]
+	quest.7B460DC3481AB72D.quest_subtitle: "不知道就查指南和 JEI"
+	quest.7B460DC3481AB72D.title: "整合包 QoL 小贴士"
+	quest.7B62D739D9D8AA62.quest_desc: [
+				"Farmer's Delight 增加卷心菜、番茄、洋葱、水稻等作物与食材，以及对应的野生作物与种子；可在 JEI 查看种子来源与料理配方。"
+				"砧板、厨刀、烹饪锅与煎锅是核心工具：砧板与厨刀支持 TFC 食材切割，烹饪锅与煎锅料理会继承 TFC 的营养与保质期系统。"
+				"用砧板切蔬菜、切肉，再用烹饪锅炖汤或煎锅炒菜，可以做出丰富的营养餐；部分料理需要油或特定调味料。"
+			]
+	quest.7B62D739D9D8AA62.quest_subtitle: "卷心菜、番茄、洋葱与水稻"
+	quest.7B62D739D9D8AA62.title: "农夫乐事的作物与食材"
+	quest.7BD0AA24B5AA0D9A.quest_desc: [
+				"Firmalife 的烤炉是多方块结构：底层烤炉、顶层烤炉与烟囱，初始为黏土块，需要加热固化（Cure）后才能使用；用砖或其他隔热方块包裹隔热。"
+				"烤炉可以烤面包、披萨、派、饼干等，烤制的食物腐败速度更慢（延长保质期）；用烤炉铲（Peel）安全取出热食，空手会烫伤。"
+				"先制作黏土烤炉方块、固化并搭建最小结构，再尝试烤一份面团或面包；配方与结构可看 Firmalife 指南。"
+			]
+	quest.7BD0AA24B5AA0D9A.quest_subtitle: "先把黏土烤炉烧成砖炉"
+	quest.7BD0AA24B5AA0D9A.title: "Firmalife 烤炉"
+	quest.7C5B1177C0BEA64C.quest_desc: [
+				"木炭坑用于大量生产木炭：用原木堆叠成木柴堆（Log Pile），用不可燃的实心方块围住四周与顶部，只留点火处。"
+				"点燃其中一个木柴堆并盖住，等待烟雾停止后就能挖出木炭。木炭是锻铁炉、炭炉与火把的重要燃料。"
+				"注意木炭坑极易燃，远离建筑与森林；木柴堆需要有实心方块承托。"
+			]
+	quest.7C5B1177C0BEA64C.quest_subtitle: "在木炭中点燃木炭"
+	quest.7C5B1177C0BEA64C.title: "木炭坑"
+	quest.7F07EF37C1926464.quest_desc: [
+				"用 TFC 砂浆、TFC 耐火砖与 Create 黄铜板（create:brass_sheet，1 锭标准板）合成焦炉砖（每次 3 个）。"
+				"用工程师锤把 27 个焦炉砖搭成 3×3×3 的焦炉。"
+				"焦炉把 TFC 烟煤或褐煤炼成焦煤（immersiveengineering:coal_coke），同时产出杂酚油。"
+				"提交 1 个 immersiveengineering:cokebrick 与 1 个 immersiveengineering:coal_coke。"
+			]
+	quest.7F07EF37C1926464.quest_subtitle: "第一座焦炉"
+	quest.7F07EF37C1926464.title: "焦炉砖与焦炭"
+}

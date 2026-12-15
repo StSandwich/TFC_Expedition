@@ -1,0 +1,13 @@
+name = "TFC Aged Alcohol"
+filename = "TFCAgedAlcohol-NeoForge-1.21.1-3.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/D74k7uHZ/versions/4YTujF7M/TFCAgedAlcohol-NeoForge-1.21.1-3.1.jar"
+hash-format = "sha512"
+hash = "8283531824ba9d1dd9a2e572695cfdcf1567736afa8649681b5f5a652dc613d1bc3a5128e962b958de434761c648c66556a186bd2157533128d4a7aa697ecb26"
+
+[update]
+[update.modrinth]
+mod-id = "D74k7uHZ"
+version = "4YTujF7M"

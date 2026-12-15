@@ -1,0 +1,13 @@
+name = "ArborFirmaCraft (AFC)"
+filename = "afc-2.1.4-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9q4wtMjp/versions/Q6lBVXm5/afc-2.1.4-1.21.1.jar"
+hash-format = "sha512"
+hash = "71cd29f634f199e02cde1b5b47658f4b66305c3791dd1050badb4b2bd6fc0d11762ef8aafbffbe43f8484072cb2ac6ea32cac93c5c339528760583e551ec2130"
+
+[update]
+[update.modrinth]
+mod-id = "9q4wtMjp"
+version = "Q6lBVXm5"

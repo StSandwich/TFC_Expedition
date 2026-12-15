@@ -1,0 +1,83 @@
+{
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "immersiveengineering"
+    }
+  ],
+  "type": "immersiveengineering:mineral_mix",
+  "biome_predicates": [
+    [
+      "tfc_ie_addon:generate_mineral_mix"
+    ]
+  ],
+  "ores": [
+    {
+      "chance": 0.3,
+      "output": {
+        "id": "tfc:ore/bituminous_coal"
+      }
+    },
+    {
+      "chance": 0.15,
+      "output": {
+        "id": "tfc:ore/lignite"
+      }
+    },
+    {
+      "chance": 0.05,
+      "output": {
+        "id": "tfc:peat"
+      }
+    },
+    {
+      "chance": 0.2,
+      "output": {
+        "id": "tfc_more_coal:ore/anthracite"
+      }
+    },
+    {
+      "chance": 0.05,
+      "output": {
+        "id": "tfc:ore/sulfur"
+      }
+    }
+  ],
+  "spoils": [
+    {
+      "chance": 0.2,
+      "output": {
+        "id": "tfc:rock/raw/chalk"
+      }
+    },
+    {
+      "chance": 0.2,
+      "output": {
+        "id": "tfc:rock/hardened/chert"
+      }
+    },
+    {
+      "chance": 0.2,
+      "output": {
+        "id": "tfc:rock/raw/conglomerate"
+      }
+    },
+    {
+      "chance": 0.2,
+      "output": {
+        "id": "tfc:rock/raw/claystone"
+      }
+    },
+    {
+      "chance": 0.2,
+      "output": {
+        "id": "tfc:rock/hardened/shale"
+      }
+    }
+  ],
+  "dimensions": [
+    "minecraft:overworld"
+  ],
+  "weight": 50,
+  "fail_chance": 0.05
+}

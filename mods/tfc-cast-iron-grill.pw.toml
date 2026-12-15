@@ -1,0 +1,13 @@
+name = "TFC Cast Iron Grill"
+filename = "CastIronGrill-NeoForge-1.21.1-3.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/AzzNDuCn/versions/heNnC4Cw/CastIronGrill-NeoForge-1.21.1-3.1.jar"
+hash-format = "sha512"
+hash = "b55af935c340e56735e5e9757b231f87329e35842ba3dcab0bd4c7d3a429238b3dbebf4256e0d9ad4c4ee8f8835644f29012d43a8549883f5d22c5754617c13b"
+
+[update]
+[update.modrinth]
+mod-id = "AzzNDuCn"
+version = "heNnC4Cw"

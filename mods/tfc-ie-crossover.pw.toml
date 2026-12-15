@@ -1,0 +1,13 @@
+name = "TFC + IE Crossover"
+filename = "TFC-IE-Crossover-NeoForge-1.21.1-2.2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/IsYwQTKM/versions/HvvVI1ak/TFC-IE-Crossover-NeoForge-1.21.1-2.2.0.jar"
+hash-format = "sha512"
+hash = "55bf38523ee4f0f1bb15bd7fd3b9bd09b56efc9350e2d5b79800d9d178733858df425875161203ddd13336043c82e023cc5d51ca266f0517587fcc158ad72455"
+
+[update]
+[update.modrinth]
+mod-id = "IsYwQTKM"
+version = "HvvVI1ak"

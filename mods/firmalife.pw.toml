@@ -1,0 +1,13 @@
+name = "Firmalife"
+filename = "Firmalife-NeoForge-1.21.1-3.0.16.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/5bKeBHw2/versions/399OE1al/Firmalife-NeoForge-1.21.1-3.0.16.jar"
+hash-format = "sha512"
+hash = "3cd754deb6f5096125dce0f7b68f0ca57a59131c11735ad03f3c998e615cdec05e42628a4bdb866f27d35342afa445131479a859c6e75f91a54259f62b087788"
+
+[update]
+[update.modrinth]
+mod-id = "5bKeBHw2"
+version = "399OE1al"

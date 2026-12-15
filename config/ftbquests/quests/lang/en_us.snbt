@@ -1,0 +1,269 @@
+{
+	chapter.1031363E4C35ECBE.title: "Life: Preserving and Grilling"
+	chapter.1A9DDC67F541ED10.title: "TFC Craft: Stone to Steel"
+	chapter.46A8CAA3EDE99E81.title: "First Days in TFC: Beginner's Guide"
+	chapter.4D34F024A948B7A3.title: "Life: Farming and Cooking"
+	chapter.616B0AB7EE72F34E.title: "Immersive Engineering: Electricity"
+	chapter.76B097DE7C1C9F4F.title: "Create: Starting from TFC"
+	chapter_group.0EE3E4AE2D5CC8D0.title: "Technology and Machinery"
+	chapter_group.15642836F275E029.title: "Beginner's Guide"
+	chapter_group.60F303A4D1DE62F3.title: "Life and Food"
+	quest.034AC97B50CE3470.quest_desc: ["Jammies-TFC adds reusable aluminium jar lids: prepare fruit, seal it in glass jars and extend shelf life.", "Opening jars returns the lid with a chance, so jars can be reused. Jammies jam recipes work alongside Firmalife and More Cans and Jars; search jars in JEI.", "Make fruit jam jars for travel snacks or sandwiches with bread."]
+	quest.034AC97B50CE3470.quest_subtitle: "Store fruit in jars"
+	quest.034AC97B50CE3470.title: "Jammies: Reusable Jar Lids"
+	quest.04046062848DD35A.quest_desc: ["Connect the dynamo to a load: place LV connectors or relays on the generator and machines, then right-click the first connector with a copper wire coil and right-click the second to link them.", "Connectors need copper and an insulator material such as terracotta or IE duroplast. Use wirecutters on a connector to remove wires. IE energy is FE, and an LV capacitor stores it.", "Build a small grid with connectors, copper wire coils and an LV capacitor and confirm the dynamo spins and powers a device; the IE manual has wiring diagrams."]
+	quest.04046062848DD35A.quest_subtitle: "Connectors and wires"
+	quest.04046062848DD35A.title: "Low Voltage Grid"
+	quest.069087591D125691.quest_desc: ["Make empty glass jars through glassworking and smith jar lids from tin. Boil fruit with sugar in a pot, then fill an empty jar with a lid to make a sealed jam jar.", "Boil the sealed jar in water to can it and greatly extend shelf life. Once unsealed, jam only keeps for a short time.", "Jam makes jam sandwiches with dairy and cooked meat, a great travel food."]
+	quest.069087591D125691.quest_subtitle: "Jam and sealed preserves"
+	quest.069087591D125691.title: "TFC Jars and Canning"
+	quest.07E7EF3B65528312.quest_desc: ["Loose rocks and flint can be knapped into stone tools: hold at least two rocks and right-click in the air, then remove squares to match the JEI pattern.", "Make a stone knife, axe, shovel and hoe first. A knife handles plants and animals, and an axe cuts trees for logs.", "Combine stone heads or blades with sticks to finish the tools. A stone hoe turns dirt into farmland for later farming."]
+	quest.07E7EF3B65528312.quest_subtitle: "Tools before anything else"
+	quest.07E7EF3B65528312.title: "Knapping Stone Tools"
+	quest.08FFB6B5E26487C4.quest_desc: ["Scrape a filled beehive frame into a scraped beehive frame (firmalife:scraped_beehive_frame) and centrifuge it into raw honey (firmalife:food/raw_honey). Seal 8 raw honey with an empty jar with lid (tfc:empty_jar_with_lid) to make a honey jar. Honey never decays and is a stable sweetener. Submit firmalife:jar/honey."]
+	quest.08FFB6B5E26487C4.quest_subtitle: "Firmalife beekeeping"
+	quest.08FFB6B5E26487C4.title: "Honey Jar"
+	quest.0946C9A37C125AC3.quest_desc: ["Small metal ore pieces on the surface usually mean an ore vein is nearby (within about 15 blocks horizontally and 35 vertically). Write down where you find them.", "Mining needs a pickaxe. Early on use a Prospector Pick to scan nearby blocks, or pan gravel near water. Precision Prospecting adds more precise prospecting tools and a drill.", "Ore veins only spawn in certain rock types. TFC Ore Tooltips shows suitable host rocks, and JourneyMap TFC integration shows rock layers and climate.", "Carry torches, support beams and spare tools; caves can collapse."]
+	quest.0946C9A37C125AC3.quest_subtitle: "Those small ore pieces mean something"
+	quest.0946C9A37C125AC3.title: "Prospecting and Ore Veins"
+	quest.097A0E31C3C296DC.quest_desc: ["Place fruit and other foods on a Firmalife drying mat in sunlight to dry them; rain resets progress, and a solar drier works faster.", "Hang brined meat or cheese on wool string above a firepit to smoke it. The firepit must burn logs only, not peat, or the food becomes disgusting.", "Dried and smoked foods last much longer and make great travel rations; check the Firmalife guide for times and layouts."]
+	quest.097A0E31C3C296DC.quest_subtitle: "Sun and firepit preservation"
+	quest.097A0E31C3C296DC.title: "Drying and Smoking"
+	quest.0FA68803231F47F4.quest_desc: ["Farmer's Delight TFC crafts a cutting board from 2 TFC lumber. Use a TFC knife on it to cut meat and vegetables. Submit a farmersdelight:cutting_board."]
+	quest.0FA68803231F47F4.quest_subtitle: "Farmer's Delight x TFC"
+	quest.0FA68803231F47F4.title: "Cutting Board"
+	quest.114148DE054B472A.quest_desc: ["ArborFirmaCraft adds new tree species and tree tapping. Use tapping tools on suitable trees such as maple or birch, hang buckets and collect sap.", "Boil the sap into maple or birch syrup as a sweetener for cooking or eating. Check the Arbor guide or JEI for tools and tree requirements.", "This gives an early sugar source besides sugarcane and honey."]
+	quest.114148DE054B472A.quest_subtitle: "Syrup from tree sap"
+	quest.114148DE054B472A.title: "ArborFirmaCraft: Tapping Trees"
+	quest.12167F458CE4FEB5.quest_desc: ["Movement, jumping and sneaking work like vanilla Minecraft, but TFC removes punching trees; almost every gathering action needs the right tool.", "Watch your HUD: health, hunger, thirst, body temperature and nutrition all matter. Your inventory has weight limits and being overburdened slows you down.", "Use TFC hotkeys to open the calendar, climate and other tabs; this pack also adds the SeasonHud season display and JourneyMap.", "Quest lines and icons show prerequisites; claim your rewards after completing quests."]
+	quest.12167F458CE4FEB5.quest_subtitle: "Learn your keys and HUD"
+	quest.12167F458CE4FEB5.title: "Controls and Interface"
+	quest.12DBBBBAA650A1DE.quest_desc: ["You now have the basic IE industrial chain:", "build the coke oven and arc furnace with the engineer's hammer (the IE blast furnace and preheater are temporarily disabled in this pack; steelmaking stays on TFC blast furnaces).", "Run the coke oven for coal coke and creosote, and use Create's mechanical crafter for components, coils and engineering blocks.", "Drive the Kinetic Dynamo with an IE Windmill or Water Wheel to generate FE for your first IE machine (Create stress cannot drive the dynamo directly).", "Complete this quest to continue."]
+	quest.12DBBBBAA650A1DE.quest_subtitle: "Immersive Engineering"
+	quest.12DBBBBAA650A1DE.title: "Toward Electricity"
+	quest.13E1F0E354E19CFD.quest_desc: ["TFC barrels can seal food with salt, brine or vinegar to preserve meat, fish and vegetables over time.", "More Cans and Jars, Kuba TFC Additions and Firmalife add salted meat, pickles and vinegar preserves; check JEI and the guides for ratios and times.", "Brined foods can be smoked, canned or jarred for even longer storage."]
+	quest.13E1F0E354E19CFD.quest_subtitle: "Preserve meat and vegetables"
+	quest.13E1F0E354E19CFD.title: "Barrel Brining: Salt, Brine and Vinegar"
+	quest.140B67F84A4E2206.quest_desc: ["Use a standard copper plate (immersiveengineering:plate_copper, 1 ingot) with wirecutters to cut 1 copper wire (Create saw cutting gives 2 wires per plate; the IE metal press gives 2 wires per ingot).", "Standard copper plates come from cutting a 2-ingot / 200 mB TFC copper sheet with wirecutters into 2 plates, or pressing 1 copper ingot into a 1-ingot / 100 mB plate in a Create press or the IE metal press.", "Submit 1 immersiveengineering:wire_copper."]
+	quest.140B67F84A4E2206.quest_subtitle: "First wire"
+	quest.140B67F84A4E2206.title: "Copper Wire"
+	quest.15C567AACA6D6F0E.quest_desc: ["Find wild crops in grasslands (many mature in summer and autumn) and break them for seeds and produce. Use a stone hoe on dirt or grass to make farmland, then plant seeds.", "Crops need the right season, temperature and moisture from rain or nearby water. Check the TFC calendar and climate tabs plus SeasonHud for the season.", "Repeated planting consumes soil nutrients (nitrogen, phosphorus, potassium); replenish them by fallow fields, crop rotation or fertilizers such as compost, bonemeal, wood ash and saltpeter."]
+	quest.15C567AACA6D6F0E.quest_subtitle: "Start from wild crops"
+	quest.15C567AACA6D6F0E.title: "Farming: Seeds, Soil and Seasons"
+	quest.162991D25F21C8DE.quest_desc: ["Combine fruit, a sweetener and an empty jar with lid into a candied fruit jar. Open it later for candied fruit. Submit tfc_cans:candied_fruit_jar."]
+	quest.162991D25F21C8DE.quest_subtitle: "Sweet preservation"
+	quest.162991D25F21C8DE.title: "Candied Fruit Jar"
+	quest.1714F47C45580342.quest_desc: ["Melt loose rocks, cobblestone or raw rock into molten stone (10 / 25 / 30 mB at 1060°C), melt iron-bearing items into molten cast iron (1535°C), mix about 60% molten stone with 40% molten cast iron in a crucible, then cast andesite alloy in an ingot mold. Submit 2 create:andesite_alloy."]
+	quest.1714F47C45580342.quest_subtitle: "Rock and iron"
+	quest.1714F47C45580342.title: "Smelt Andesite Alloy"
+	quest.1A1AEB5F353B9F8A.quest_desc: ["TFC Aged Alcohol adds aged versions of TFC drinks: beer, cider, corn whiskey, mead, rum, rye whiskey, sake, vodka and whiskey.", "Store drinks in sealed barrels to age them into aged alcohol with special effects and better quality. Each drink has its own effects.", "Firmalife wine uses its own bottle and cellar system and is not part of TFC Aged Alcohol. Check JEI for brewing and aging methods; drink in moderation, since drunkenness has drawbacks."]
+	quest.1A1AEB5F353B9F8A.quest_subtitle: "Let drinks improve with time"
+	quest.1A1AEB5F353B9F8A.title: "Aged Alcohol"
+	quest.1DA87CC359FBE763.quest_desc: ["Heat a copper ingot until it can be worked, place it on a copper anvil, pick a tool plan such as pickaxe, prospecting pick, hammer or knife, and hammer following the on-screen target.", "Rules require specific actions at specific positions (for example bend second last). The last three actions must satisfy the rules and the green pointer must reach the target.", "Fewer hammering steps give a better Forging Bonus on tool heads. Reheat the ingot if it cools down."]
+	quest.1DA87CC359FBE763.quest_subtitle: "Metalworking on the anvil"
+	quest.1DA87CC359FBE763.title: "Forge Your First Copper Tool"
+	quest.1DEC777BC800229B.quest_desc: ["Seal milk with rennet from ruminant stomachs in a barrel for about 4 hours to curdle it, then seal with cheesecloth to press curds.", "Curds become dry or wet cheeses, and Firmalife adds goat and yak milk for cheeses such as cheddar and chevre.", "Place cheese wheels in a cellar to age for longer storage and better effects; see the Firmalife guide."]
+	quest.1DEC777BC800229B.quest_subtitle: "From milk to cheese wheels"
+	quest.1DEC777BC800229B.title: "Firmalife Cheese"
+	quest.1E4F903889B88A57.quest_desc: ["The Arc Furnace is an advanced IE multiblock that quickly smelts ores, makes alloys and recycles metals. It needs light and heavy engineering blocks, fire bricks, electrodes and other parts, formed with the engineer hammer.", "It runs on FE and consumes electrodes (graphite electrodes are pressed or cast from coke dust and other materials; see the IE manual for the structure).", "The IE blast furnace and preheater are disabled in this pack, so use TFC blast furnaces for steel; the arc furnace still handles TFC metals and ores."]
+	quest.1E4F903889B88A57.quest_subtitle: "IE alloy and recycling center"
+	quest.1E4F903889B88A57.title: "Arc Furnace and Advanced Smelting"
+	quest.1E7F8B57BE4FE6DD.quest_desc: ["Make brass from copper and zinc in a crucible, then forge a TFC brass sheet on an anvil or with sequenced assembly.", "Note: TFC sheets (2 ingots / 200 mB) and standard plates (1 ingot / 100 mB) are separate tiers; create:brass_sheet is the standard brass plate: manually cut a TFC brass sheet with wirecutters into 2 plates, or press 1 brass ingot in a Create press into 1 plate (TFC anvils only forge TFC sheets and no longer make standard plates directly).", "TFC sheets are for TFC recipes; the precision mechanism and mechanical arm need the standard brass plate (create:brass_sheet). Submit a tfc:metal/sheet/brass."]
+	quest.1E7F8B57BE4FE6DD.quest_subtitle: "Before precision"
+	quest.1E7F8B57BE4FE6DD.title: "Brass Sheet"
+	quest.1EC542BB2A48B0A6.quest_desc: ["TFC-IE Crossover adds hemp and jute as TFC wild crops. Harvest seeds and cultivate them like TFC crops; check the TFC guide or JEI for climate and growth conditions.", "Hemp fiber makes cloth and rope-like materials. The c:fabric_hemp tag accepts both TFC burlap and IE hemp fabric, used for windmill sails, insulated wires and many IE devices.", "Treated wood can also be crafted into treated sticks, used for windmill blades and waterwheel segments."]
+	quest.1EC542BB2A48B0A6.quest_subtitle: "TFC-IE crop additions"
+	quest.1EC542BB2A48B0A6.title: "Hemp and Plant Fiber"
+	quest.1ECEC0591F3E0FD5.quest_desc: ["Watch for small surface ore pieces (native copper, malachite, tetrahedrite and other copper ores). They hint at a vein below.", "Craft a Prospector Pick to scan nearby blocks, or pan gravel near water. Veins only appear in certain rocks; combine TFC Ore Tooltips with JourneyMap integration.", "Bring a pickaxe, torches and support beams when mining. Copper is the first workable TFC metal, so gather copper ore pieces or ore blocks first."]
+	quest.1ECEC0591F3E0FD5.quest_subtitle: "Surface clues and prospecting"
+	quest.1ECEC0591F3E0FD5.title: "Find Your First Copper"
+	quest.1F5F4A6777C52DA8.quest_desc: ["Use JourneyMap and waypoints; open the fullscreen map with its key. The TFC integration shows regional and rock-layer information.", "This pack includes low-risk exploration such as TFC Ruins: small ruins and loot jars can be found in the world, but do not rush into unknown caves.", "Mark waypoints before leaving and carry food, water, torches and a weapon. The TFC world is huge and getting lost is more dangerous than monsters.", "Each quest chapter gives you a clear next goal; when lost, go home and regroup."]
+	quest.1F5F4A6777C52DA8.quest_subtitle: "Low-risk exploration"
+	quest.1F5F4A6777C52DA8.title: "Maps, Exploration and Adventure"
+	quest.223A77DA6AD3D9F6.quest_desc: ["A cellar is a multiblock: enclose a space with sealed bricks and doors, then place a Climate Station against a wall on the first level.", "Food shelves, hangers and jarbnets inside give better decay modifiers, and cooler average environments work even better, so cold regions or underground are ideal.", "Cellars are also needed for aging cheese and wine. A valid station shows water, an invalid one shows ice; right-click to refresh it."]
+	quest.223A77DA6AD3D9F6.quest_subtitle: "A cold room with a Climate Station"
+	quest.223A77DA6AD3D9F6.title: "Firmalife Cellars"
+	quest.224119AD3073D53A.quest_desc: ["Welcome to the TFC progression line. Start from bare hands: craft a firestarter from two sticks, then gather 1 log, 3 sticks and optional kindling, drop them on the same block and use the firestarter to light a firepit.", "Firepits cook food, heat sticks into torches, and heat metals and pottery. Use a stone axe to cut trees and a stone knife for plants and animals.", "Submit a tfc:firestarter."]
+	quest.224119AD3073D53A.quest_subtitle: "Stone, fire and pottery"
+	quest.224119AD3073D53A.title: "First Camp"
+	quest.23228884F632DF60.quest_desc: ["Deployers use TFC-based materials: electron tubes from polished rose quartz and a standard iron plate (#c:plates/iron, 1 ingot), brass hands forged from TFC brass double sheets on an anvil, plus an andesite casing. Submit a create:deployer."]
+	quest.23228884F632DF60.quest_subtitle: "Hands of the line"
+	quest.23228884F632DF60.title: "Deployer"
+	quest.252A8E2D3C63AA72.quest_desc: ["Immersive Engineering focuses on multiblock machines, electricity and automation. Read the Engineer Manual and learn about blueprints and the Engineer Workbench.", "The IE blast furnace and preheater are disabled in this pack; use TFC blast furnaces for steel. The IE coke oven, arc furnace, metal press, crusher and other machines still work.", "The IE kinetic dynamo gets rotational power from IE windmills and water wheels; Create stress networks cannot drive it. Use the engineer hammer to form multiblocks and wirecutters to cut wires."]
+	quest.252A8E2D3C63AA72.quest_subtitle: "Engineer manual and blueprints"
+	quest.252A8E2D3C63AA72.title: "Immersive Engineering Basics"
+	quest.26F663A835302951.quest_desc: ["Melt copper with tin in a small vessel or crucible to make bronze, or try bismuth bronze or black bronze. Check the TFC Field Guide or JEI for the ratios.", "A bronze anvil (Tier II) handles more advanced recipes, and bronze double sheets are needed to build a bloomery.", "Submit a tfc:metal/ingot/bronze."]
+	quest.26F663A835302951.quest_subtitle: "Copper and tin"
+	quest.26F663A835302951.title: "Bronze Age"
+	quest.2EBBBB2E04646152.quest_desc: ["Mechanical Saw cuts logs and stone or makes lumber with tfcreate saw blades; Mechanical Drill mines automatically with tfcreate drill heads. Millstone grinds materials and Crushing Wheels crush ores and recycle items.", "Mechanical Mixer and Basin mix fluids and items, and Mechanical Pump with fluid pipes moves water, lava, creosote and more.", "Deployers and Mechanical Arms automate interactions and sorting, while belts, funnels, chutes and depots handle logistics. Pick one goal and build it step by step with Ponder and JEI."]
+	quest.2EBBBB2E04646152.quest_subtitle: "What to build next"
+	quest.2EBBBB2E04646152.title: "Create Automation Overview"
+	quest.324DEACCBBC981D3.quest_desc: ["Grind wheat grain into flour, mix with water into dough, then bake it on a firepit or oven. Submit a tfc:food/wheat_bread."]
+	quest.324DEACCBBC981D3.quest_subtitle: "From grain to loaf"
+	quest.324DEACCBBC981D3.title: "Fresh Bread"
+	quest.335B05AEFAF25504.quest_desc: ["Heavy engineering blocks are made in a Create mechanical crafter: 4 steel sheetmetal, 4 steel components, 2 electrum ingots and 1 precision mechanism make 5 heavy engineering blocks.", "Steel components use the same recipe as iron components but with steel plates (#c:plates/steel). Electrum can be made in the TFC-IE alloy and casting system.", "Heavy engineering blocks are used in the diesel generator, refinery, arc furnace and other advanced IE structures. Unlock light engineering blocks and prepare steel and electrum first."]
+	quest.335B05AEFAF25504.quest_subtitle: "Framework for advanced multiblocks"
+	quest.335B05AEFAF25504.title: "Heavy Engineering Blocks"
+	quest.359A0766728DABBC.quest_desc: ["A Mechanical Crafter is made from electron tubes, brass casings and crafting tables. Arrange several crafters in the shape of a recipe, insert ingredients, and trigger with a redstone signal to craft automatically.", "Use Ponder to see layout, item input with funnels or belts, and redstone activation. IE components, coils and engineering blocks in this pack require it.", "Submit one create:mechanical_crafter. It unlocks crafting those IE parts."]
+	quest.359A0766728DABBC.quest_subtitle: "Automated crafting grid"
+	quest.359A0766728DABBC.title: "Mechanical Crafter"
+	quest.3609CB6E868B72A7.quest_desc: ["Create runs on rotational power: sources provide speed (RPM) and stress capacity (SU), transmitted through shafts, cogwheels and other blocks. Machines use stress and stop if you exceed capacity.", "Hold the Ponder key while hovering over a Create item to see an animated tutorial, and use JEI for recipes and uses.", "Your first stress sources are the hand crank (manual) and the water wheel (flowing water, automatic). Create stress networks cannot power an IE kinetic dynamo."]
+	quest.3609CB6E868B72A7.quest_subtitle: "Stress, speed and Ponder"
+	quest.3609CB6E868B72A7.title: "Create Basics"
+	quest.377C367CC05DB02D.quest_desc: ["Heat the raw iron bloom and work it on an anvil: raw iron bloom to refined iron bloom, then to wrought iron ingots, following the anvil rules at each step.", "Wrought iron is the backbone of TFC progression: wrought iron anvils (Tier III), tools, armor and sheets, plus Create mechanical presses, goggles and IE tool heads.", "Later you can automate this process with a Create mechanical press and sequenced assembly. Submit a tfc:metal/ingot/wrought_iron."]
+	quest.377C367CC05DB02D.quest_subtitle: "Refine and forge"
+	quest.377C367CC05DB02D.title: "Wrought Iron"
+	quest.37DFB57D7FEB3F87.quest_desc: ["Place a mixing bowl on a heat source and activate it with a spoon to mix items and fluids into butter, dough, pie crust, pizza and more.", "Butter is made from cream and salt (cream comes from milk sealed in a barrel with cheesecloth). Dough with sweetener, fat and herbs makes many Firmalife baked goods.", "Slice baked bread with a knife for sandwiches or toast. Check the Firmalife guide and JEI for recipes and ratios."]
+	quest.37DFB57D7FEB3F87.quest_subtitle: "Butter, dough, pizza and pie"
+	quest.37DFB57D7FEB3F87.title: "Firmalife Mixing Bowl and Baking"
+	quest.39B506087B115139.quest_desc: ["The hand crank is your first stress source: attach it to a shaft and right-click to turn it manually. Use it to test machines or press small batches before you have a water wheel.", "It drains your hunger and cannot run automatically; replace it with a water wheel, windmill or steam engine for real automation.", "Craft and submit a create:hand_crank."]
+	quest.39B506087B115139.quest_subtitle: "Manual stress source"
+	quest.39B506087B115139.title: "Hand Crank"
+	quest.3A05E0D3C4A8DCAE.quest_desc: ["TFC food decays over time. Hover over food to see its expiry date and nutrients. Sealed vessels, barrels, cellars and other containers or environments slow decay.", "Common methods include salting, sugaring, pickling with vinegar, drying, smoking, cold cellars and canning. Different foods suit different methods.", "Do not carry all your food in your inventory; take short-term rations and keep long-term reserves sealed or in a cellar."]
+	quest.3A05E0D3C4A8DCAE.quest_subtitle: "Understand expiry"
+	quest.3A05E0D3C4A8DCAE.title: "Food Preservation Basics"
+	quest.3AA73E5D53D968B9.quest_desc: ["Cut raw TFC beef on a cutting board with a knife to make minced beef for stews and meatballs. Submit farmersdelight:minced_beef."]
+	quest.3AA73E5D53D968B9.quest_subtitle: "Chop some beef"
+	quest.3AA73E5D53D968B9.title: "Mince Meat"
+	quest.3DF3D91CC1A04C51.quest_desc: ["Build a TFC blast furnace from a crucible, wrought iron sheets and fire bricks, with a tuyere and bellows; add reinforced fire brick layers to the chimney for more capacity.", "Feed iron ore, charcoal and flux into the furnace to produce molten pig iron. Forge pig iron ingots into high carbon steel ingots, then into steel ingots on an anvil.", "Weld two steel ingots into a steel double ingot for the Create mechanical press. A steel anvil (Tier IV) forges steel tools and parts; standard steel plates are made by cutting a TFC steel sheet with wirecutters into 2 plates, or pressing 1 steel ingot into 1 plate in a Create press or the IE metal press. Submit a tfc:metal/ingot/steel."]
+	quest.3DF3D91CC1A04C51.quest_subtitle: "Pig iron to steel"
+	quest.3DF3D91CC1A04C51.title: "Blast Furnace and Steel"
+	quest.40E9BDE193A5F724.quest_desc: ["A crucible is needed to melt andesite alloy and other TFC alloys. Knap an unfired crucible from fire clay and fire it in a pit kiln or charcoal forge.", "Place the crucible above a charcoal forge and use bellows to raise the temperature; check JEI for recipes.", "Submit a tfc:crucible."]
+	quest.40E9BDE193A5F724.quest_subtitle: "Light the forge"
+	quest.40E9BDE193A5F724.title: "Fire Clay Crucible"
+	quest.417BA22386C2686B.quest_desc: ["The Kinetic Dynamo needs rotation to make power: craft an IE windmill from 8 windmill blades and 1 iron ingot, or an IE watermill from 4 waterwheel segments and 1 steel ingot.", "Windmill blades and waterwheel segments are made from treated wood planks and treated sticks. Windmill sails boost the windmill; the watermill needs flowing water. Follow the IE manual and assemble the wheel after placing the dynamo.", "Create shafts and stress cannot drive the IE dynamo, and TFC windmill/water wheel recipes are removed in this pack. Submit one IE windmill and one IE watermill."]
+	quest.417BA22386C2686B.quest_subtitle: "Drive the Kinetic Dynamo"
+	quest.417BA22386C2686B.title: "Rotational Power: Windmill and Water Wheel"
+	quest.46C2D60C26BD7D22.quest_desc: ["The Farmer's Delight TFC cooking pot needs 4 cast iron sheets, 1 cast iron double sheet, 2 ceramic handles (farmersdelight_tfc:ceramic_handle) and 1000 mB of water. Place it on a heat source to cook FD meals. Submit farmersdelight:cooking_pot."]
+	quest.46C2D60C26BD7D22.quest_subtitle: "Cast iron and ceramic handles"
+	quest.46C2D60C26BD7D22.title: "Cooking Pot"
+	quest.474B376207838896.quest_desc: ["Cook minced beef, potato, carrot, onion and salt in a cooking pot to make beef stew. Submit farmersdelight:beef_stew."]
+	quest.474B376207838896.quest_subtitle: "Warm and filling"
+	quest.474B376207838896.title: "Beef Stew"
+	quest.4A044095AB24C378.quest_desc: ["Heat two metal ingots to welding temperature, place them on an anvil with at least one flux, and hit the anvil with a hammer to weld them into a double ingot.", "Welding is used for double ingots, copper and bronze anvils, the bronze double sheets for a bloomery, and many later tools.", "Stone anvils can weld Tier I metals; metal anvils can weld one tier higher. Watch the item tooltip for welding temperature."]
+	quest.4A044095AB24C378.quest_subtitle: "Double ingots and tools"
+	quest.4A044095AB24C378.title: "Welding on the Anvil"
+	quest.4A1C27AC51678800.quest_desc: ["Craft shafts from andesite alloy and combine them with planks for cogwheels. Water wheels or hand cranks provide your first stress. Submit a create:shaft."]
+	quest.4A1C27AC51678800.quest_subtitle: "Make it turn"
+	quest.4A1C27AC51678800.title: "Shafts and Stress"
+	quest.4A4F1738948A2E0A.quest_desc: ["Seal TFC lumber (#tfc:lumber) with 50 mB of creosote in a barrel to make treated wood lumber from TFC-IE.", "Arrange 4 lumber in a 2x2 grid to craft IE treated wood planks (treated_wood_horizontal).", "Treated wood is a basic building material for IE structures and machines.", "Submit 1 immersiveengineering:treated_wood_horizontal."]
+	quest.4A4F1738948A2E0A.quest_subtitle: "Preserving wood in a barrel"
+	quest.4A4F1738948A2E0A.title: "Creosote and Treated Wood"
+	quest.4C5900DC1CD0516B.quest_desc: ["A Create water wheel (create:water_wheel) generates stress automatically in flowing water. Connect it to mechanical presses, millstones and other machines with shafts and cogwheels.", "Use Ponder to see proper placement. Wider water flow and more wheels give more stress, but overloading will stall the network.", "This is the Create water wheel, not the TFC or IE one. It only powers Create machines and cannot power an IE kinetic dynamo. Submit a create:water_wheel."]
+	quest.4C5900DC1CD0516B.quest_subtitle: "Your first automatic stress source"
+	quest.4C5900DC1CD0516B.title: "Create Water Wheel"
+	quest.4D77A712F85C252D.quest_desc: ["Build a bloomery from 8 bronze double sheets, then drop iron ore (hematite, limonite or magnetite) and charcoal into the top of the chimney.", "The bloomery converts iron ore into iron blooms over about 12 in-game hours. When it stops burning, mine the bloom pile with a pickaxe to collect raw iron blooms.", "Raw iron blooms must be worked on an anvil to become usable wrought iron. Submit a tfc:raw_iron_bloom."]
+	quest.4D77A712F85C252D.quest_subtitle: "Ore into blooms"
+	quest.4D77A712F85C252D.title: "Bloomery"
+	quest.4F6162B1ABFD105A.quest_desc: ["Forge a cast iron grill from a cast iron double sheet on a copper or bronze anvil (tier 1+). Place it on a firepit to cook 5 items at once. With Firmalife installed it can also be used as a stovetop grill. Submit castirongrill:cast_iron_grill."]
+	quest.4F6162B1ABFD105A.quest_subtitle: "Iron over the fire"
+	quest.4F6162B1ABFD105A.title: "Cast Iron Grill"
+	quest.51E7290CBE1C1310.quest_desc: ["Light engineering blocks are now made in Create's mechanical crafter:", "4 iron sheetmetal, 4 component_iron and 1 precision mechanism make 4 light_engineering.", "Heavy engineering blocks follow the same pattern: 4 steel sheetmetal, 4 component_steel, 2 electrum ingots and 1 precision mechanism make 5.", "Submit 1 immersiveengineering:light_engineering."]
+	quest.51E7290CBE1C1310.quest_subtitle: "Building blocks for machines"
+	quest.51E7290CBE1C1310.title: "Light Engineering Blocks"
+	quest.54422ECD0EFC30F1.quest_desc: ["Craft a Farmer Delight skillet (farmersdelight:skillet) from TFC metals (check JEI). Place it on a firepit, stove or other heat source and right-click to add ingredients and cook.", "Skillet meals cook relatively quickly and are great for daily meals; some add food effects or improve shelf life.", "Check JEI for supported ingredients and recipes. Submit one farmersdelight:skillet."]
+	quest.54422ECD0EFC30F1.quest_subtitle: "Cook directly on a heat source"
+	quest.54422ECD0EFC30F1.title: "Skillet and Quick Meals"
+	quest.5505D3607243EFED.quest_desc: ["TFC + IE Crossover moves basic IE tools onto the TFC anvil:", "forge the hammer head and wirecutter head from wrought iron on a wrought iron anvil (tier 3).", "Assembling the hammer from its head and a wooden rod now also needs 1 Create precision mechanism.", "Combine the wirecutter head with wooden rods to make the wirecutter.", "The hammer forms multiblocks and the wirecutter cuts plates and wires. Submit a hammer and a wirecutter."]
+	quest.5505D3607243EFED.quest_subtitle: "IE tools on a TFC anvil"
+	quest.5505D3607243EFED.title: "Engineer's Tools"
+	quest.55DA2E50C8378F53.quest_desc: ["TFC Better Blast Furnace adds a compact insulation option: craft Blast Furnace Insulation and apply it directly to fire bricks, saving space around the chimney.", "You can add more layers to the blast furnace chimney (8 reinforced fire bricks per layer) for more capacity and better fuel efficiency; keep it ventilated with bellows.", "TFC More Coal adds anthracite, charcoal briquettes and other coals for the blast furnace and general fuel use; check JEI for burn values."]
+	quest.55DA2E50C8378F53.quest_subtitle: "Smelt steel more efficiently"
+	quest.55DA2E50C8378F53.title: "Blast Furnace Tips and Fuels"
+	quest.563C45D67A47E6E5.quest_desc: ["Place a cogwheel against a shaft to transmit rotation; touching cogwheels drive each other, and large plus small cogwheels change speed and stress.", "A gearbox redirects rotation to the side or vertical axis; clutch and gearshift use redstone to stop or change speed; belt connectors link two shafts when tied.", "Craft one cogwheel and one large cogwheel and try meshing them; hold Ponder for more details. Submit one of each."]
+	quest.563C45D67A47E6E5.quest_subtitle: "Move rotation where you need it"
+	quest.563C45D67A47E6E5.title: "Cogwheels and Transmission"
+	quest.57EE2C36443B6356.quest_desc: ["Combine a stripped log with a brass ingot to make a brass casing: right-click a stripped log with brass or let a Deployer do it. Check JEI for the TFC-adapted recipe.", "Brass casings are used for advanced Create machines and are also required for the IE kinetic dynamo in this pack.", "Submit one create:brass_casing."]
+	quest.57EE2C36443B6356.quest_subtitle: "A shell for advanced machines"
+	quest.57EE2C36443B6356.title: "Brass Casing"
+	quest.5933213F7D939B9A.quest_desc: ["Feed livestock such as cows and sheep with wheat to raise familiarity and breed them. Animals have age and sex, and young animals must grow up before breeding or milking.", "Right-click an adult female with a bucket to milk it. Firmalife adds goats and yaks, plus rennet from ruminant stomachs for cheese making.", "Too much breeding or use makes animals old; old animals are only good for meat, so keep young replacements."]
+	quest.5933213F7D939B9A.quest_subtitle: "Cows, sheep, goats and yaks"
+	quest.5933213F7D939B9A.title: "Animal Husbandry: Feed, Breed and Milk"
+	quest.598A22EC09626DF0.quest_desc: ["Use Create's mechanical crafter to make coil_lv from 8 wirecoil_copper (LV wire coils) and 1 wrought iron ingot (#c:ingots/iron).", "Craft a dynamo from a Create brass casing, 2 wrought iron ingots, 2 redstone dust and the coil_lv.", "Power the Kinetic Dynamo with IE's own Windmill or Water Wheel; Create shafts and stress cannot drive it directly (the TFC windmill and water wheel recipes have been removed in this pack).", "Submit 1 immersiveengineering:coil_lv and 1 immersiveengineering:dynamo."]
+	quest.598A22EC09626DF0.quest_subtitle: "First electric power"
+	quest.598A22EC09626DF0.title: "LV Coil and Dynamo"
+	quest.5A22DE6FB20589AD.quest_desc: ["Use the mechanical press with sequenced assembly: press a raw iron bloom three times into a refined iron bloom, then press it three times into a wrought iron ingot. Submit a tfc:refined_iron_bloom."]
+	quest.5A22DE6FB20589AD.quest_subtitle: "Three pressings"
+	quest.5A22DE6FB20589AD.title: "Automated Wrought Iron"
+	quest.5A954EDC3D3F8588.quest_desc: ["Combine a TFC stripped log with andesite alloy to make an andesite casing. Submit a create:andesite_casing."]
+	quest.5A954EDC3D3F8588.quest_subtitle: "Wrap a stripped log"
+	quest.5A954EDC3D3F8588.title: "Andesite Casing"
+	quest.5B80FC2D2F3AFA2A.quest_desc: ["Pick up sticks, twigs and loose rocks or flint from the ground; breaking leaves also gives sticks.", "Hold at least two rocks and right-click in the air to open the knapping screen and make a stone knife, axe, shovel or hoe. Use the stone axe to cut trees for logs.", "Craft a firestarter from two sticks, drop 1 log and 3 sticks (plus optional kindling) on the same block, then use the firestarter to light a firepit.", "Find fresh water and wild crops. Stay near your fire at night and do not fight large animals bare-handed."]
+	quest.5B80FC2D2F3AFA2A.quest_subtitle: "Rocks, sticks and fire"
+	quest.5B80FC2D2F3AFA2A.title: "First Hour Checklist"
+	quest.5FBD1C5B7658BEA1.quest_desc: ["IE components now come from Create mechanical crafting:", "craft component_iron from 4 iron plates (#c:plates/iron) and 1 copper ingot;", "component_steel uses 4 steel plates (#c:plates/steel) and 1 copper ingot.", "The old crafting table and blueprint shortcuts have been removed.", "Submit 1 immersiveengineering:component_iron."]
+	quest.5FBD1C5B7658BEA1.quest_subtitle: "Create mechanical crafting"
+	quest.5FBD1C5B7658BEA1.title: "Engineered Components"
+	quest.61DED62A69444B63.quest_desc: ["Make a hammer and use a raw igneous rock block as a stone anvil (Tier 0). A copper anvil needs copper double ingots, welded from heated copper ingots with flux on the stone anvil.", "The copper anvil is Tier I and works copper tool heads, sheets and parts. Follow the rule sequence on the anvil screen when hammering, and use it for welding too.", "Craft a copper anvil. Bronze (Tier II), wrought iron (Tier III) and steel (Tier IV) anvils handle higher tier metals. Submit a tfc:metal/anvil/copper."]
+	quest.61DED62A69444B63.quest_subtitle: "Forge tool heads"
+	quest.61DED62A69444B63.title: "Copper Anvil"
+	quest.62D9018AB5E6B2EF.quest_desc: ["Goggles now use a TFC lens, a standard gold plate (#c:plates/gold, 1 ingot) and strings. Sails use FD canvas or TFC wool cloth with TFC lumber and wooden rods. Lenses come from TFC glassworking. Submit 1 create:white_sail and 1 create:goggles."]
+	quest.62D9018AB5E6B2EF.quest_subtitle: "New uses for TFC materials"
+	quest.62D9018AB5E6B2EF.title: "Sails and Goggles"
+	quest.646A0A4A3A61FED3.quest_desc: ["Welcome to TFC: Expedition, a survival modpack built around TerraFirmaCraft (TFC).", "Use this quest book and the TFC Field Guide: most mechanics are explained with pictures and text there. For any unknown item, use JEI to check its recipes and uses.", "Progress follows the Beginner Guide, TFC Craft, Create, Immersive Engineering, and Life chapters in order. New players should follow the quest chain step by step.", "Death drops your items, so stay near spawn early on. Learn fire, water and food before travelling far."]
+	quest.646A0A4A3A61FED3.quest_subtitle: "Read me first"
+	quest.646A0A4A3A61FED3.title: "Welcome to TFC: Expedition"
+	quest.64D6A49A1AD207DE.quest_desc: ["Heat copper ore pieces in a ceramic pot or small vessel until molten, then pour the copper into an ingot mold to cool into an ingot, or cast it directly into a tool mold.", "Copper makes anvils, tools, weapons and armor, and is also needed for bronze and for Create andesite alloy in this pack.", "Submit a tfc:metal/ingot/copper."]
+	quest.64D6A49A1AD207DE.quest_subtitle: "The first metal"
+	quest.64D6A49A1AD207DE.title: "Copper Age"
+	quest.65A2FF791FD3945D.quest_desc: ["The mechanical press now requires a shaft, an andesite casing and a TFC steel double ingot. Use it with sequenced assembly to turn TFC ingots into sheets and sheets into double sheets. Submit a create:mechanical_press."]
+	quest.65A2FF791FD3945D.quest_subtitle: "Automate metalworking"
+	quest.65A2FF791FD3945D.title: "Mechanical Press"
+	quest.671B9C0537690B83.quest_desc: ["TFC has five nutrient groups: grains, vegetables, fruit, protein and dairy. Missing a group for too long lowers your max health, so eat a variety. Hover over food to see nutrients and expiry.", "Besides hunger you also have thirst. Right-click clean water (rivers or lakes, not salt water) or drink from a flask.", "This pack includes Water Flasks: craft leather or iron flasks to carry drinking water on long trips. Check JEI for recipes.", "Food decays over time and rotten food can poison you; see the Life chapters for preservation methods."]
+	quest.671B9C0537690B83.quest_subtitle: "Do not eat only one thing"
+	quest.671B9C0537690B83.title: "Food, Nutrition and Water"
+	quest.67DC888201490089.quest_desc: ["Many IE parts use engineer blueprints and the Engineer Workbench. Craft a blueprint for a category such as components or molds, then select it in the workbench to see and craft items.", "This pack removes the iron and steel component blueprint shortcuts; those must be made in a Create mechanical crafter. Other blueprints still work.", "Search blueprints in JEI or check the IE manual for blueprint categories; the engineer hammer can also modify and configure machines."]
+	quest.67DC888201490089.quest_subtitle: "How IE crafting works"
+	quest.67DC888201490089.title: "Blueprints and Workbench"
+	quest.6849EB1CA6BE437E.quest_desc: ["The mechanical arm needs a precision mechanism, a standard brass plate (create:brass_sheet, 1 ingot) and a brass casing. It grabs items, deploys them and operates machines automatically. Submit a create:mechanical_arm."]
+	quest.6849EB1CA6BE437E.quest_subtitle: "Automated logistics"
+	quest.6849EB1CA6BE437E.title: "Mechanical Arm"
+	quest.6896214F1815E511.quest_desc: ["Seal cooked meat with tallow in a barrel to make long-lasting pemmican from Kuba's TFC Additions. Submit kubastfca:pemmican."]
+	quest.6896214F1815E511.quest_subtitle: "Travel rations"
+	quest.6896214F1815E511.title: "Pemmican"
+	quest.69F204F9A0A9F608.quest_desc: ["Standard steel plates (immersiveengineering:plate_steel, 1 ingot) are made manually by cutting a TFC steel sheet with wirecutters into 2 plates, or automatically by pressing 1 steel ingot into 1 plate in a Create press or the IE metal press; TFC anvils no longer make plates, and 2-ingot TFC sheets are not interchangeable with 1-ingot plates.", "IE multiblocks and the metal press rely on steel plates.", "Submit an immersiveengineering:plate_steel."]
+	quest.69F204F9A0A9F608.quest_subtitle: "Step toward the arc furnace"
+	quest.69F204F9A0A9F608.title: "Steel Plate"
+	quest.6B007506826C9C37.quest_desc: ["TFC has four seasons split into early, mid and late months. Temperature, rainfall and crop growth change with the seasons; check the calendar and climate tabs.", "Your body temperature matters: when too cold you shiver and work slower, and rain or water makes it worse. Stay near a firepit, indoors, and wear suitable clothing.", "Watch for heat and dehydration in summer. Climate differs by latitude and altitude, so check the season HUD and temperature warnings.", "Crops also need the right season and temperature; out-of-season crops will die."]
+	quest.6B007506826C9C37.quest_subtitle: "TFC weather is harsh"
+	quest.6B007506826C9C37.title: "Climate, Seasons and Warmth"
+	quest.6B5F3F969933F2A4.quest_desc: ["Wild beehives spawn in forests. Breaking a hive or its tree angers the bees, so wear beekeeper gear or protect yourself.", "Move bees into a wooden beehive and add frames; in suitable temperatures they produce honey. Centrifuging scraped beehive frames (scraped_beehive_frame) or wild honeycomb yields raw honey (raw_honey); sugared beehive frames yield sugar.", "Use a knife on a filled beehive frame (firmalife:filled_beehive_frame) to scrape off beeswax (firmalife:beeswax). Beeswax makes Firmalife blocks such as sealed bricks and candles, and bees help pollinate nearby crops."]
+	quest.6B5F3F969933F2A4.quest_subtitle: "Hives, frames and beeswax"
+	quest.6B5F3F969933F2A4.title: "Firmalife Beekeeping"
+	quest.6E9B3482827AC7FB.quest_desc: ["Knap and fire a ceramic jug (tfc:ceramic/jug). It holds water or milk; right-click a water source to fill it and use it to drink.", "TFC has thirst, so always carry water on long trips. Later, Water Flasks adds more durable leather and iron flasks.", "Submit a tfc:ceramic/jug."]
+	quest.6E9B3482827AC7FB.quest_subtitle: "Carry water with you"
+	quest.6E9B3482827AC7FB.title: "Clay Jug and Water"
+	quest.70AC00F0F7A33B5E.quest_desc: ["Build an enclosed shelter from wood and stone; doors and roofs keep out rain and wind. Firepits give light and warmth, but do not burn your wooden house down.", "Heat sticks in a firepit or charcoal forge to make torches. Used-up torches become dead torches and can be relit or heated again.", "A TFC thatch bed sets your spawn point but does not skip the night. At dusk, stay inside to sort loot and craft tools.", "Store food and valuables before going inside; large animals and night predators will attack you."]
+	quest.70AC00F0F7A33B5E.quest_subtitle: "A safe home first"
+	quest.70AC00F0F7A33B5E.title: "Shelter, Light and Sleep"
+	quest.7192FB718A918705.quest_desc: ["Firmalife adds red and white grapes: plant them on trellises built from posts and jute fiber, then harvest when ripe.", "Stomp grapes in a Stomping Barrel to get juice, bottle it and seal with a cork. Store bottles in a cellar to age; flavor reflects terrain, soil and climate.", "Open the cork with a knife to drink. Firmalife wine is aged by its own bottle and cellar system, not by TFC Aged Alcohol. Winemaking is mostly for fun and roleplay, so drink in moderation."]
+	quest.7192FB718A918705.quest_subtitle: "Trellises, stomping barrels and bottles"
+	quest.7192FB718A918705.title: "Firmalife Winemaking"
+	quest.744E11D97FC8C487.quest_desc: ["Use a standard brass plate (create:brass_sheet, 1 ingot) as the base in sequenced assembly: deploy cogwheels, a large cogwheel, iron nuggets and zinc nuggets, then press; loop twice to make a precision mechanism. Submit a create:precision_mechanism."]
+	quest.744E11D97FC8C487.quest_subtitle: "The key to automation"
+	quest.744E11D97FC8C487.title: "Precision Mechanism"
+	quest.7499AF96017A1D1C.quest_desc: ["Combine meat, salt and an empty jar with lid (tfc:empty_jar_with_lid) to make a salted meat jar. Sterilize it in a pot or Firmalife vat to make it shelf-stable. Submit tfc_cans:salted_meat_jar."]
+	quest.7499AF96017A1D1C.quest_subtitle: "Salt and jars"
+	quest.7499AF96017A1D1C.title: "Salted Meat Jar"
+	quest.750C93BF6DDBA3CF.quest_desc: ["Blast furnaces produce pig iron. Use sequenced assembly: press a pig iron ingot three times into high carbon steel, then press it three times more into steel. Submit a tfc:metal/ingot/high_carbon_steel."]
+	quest.750C93BF6DDBA3CF.quest_subtitle: "Pig iron to steel"
+	quest.750C93BF6DDBA3CF.title: "Automated Steel"
+	quest.79A0101B6305BF46.quest_desc: ["Clay often appears near water or clay-indicating plants. Gather at least 5 clay, right-click in the air to open the shaping screen, and knap an unfired pot, ingot mold, jug or bowl.", "Dig a 1x1 pit kiln: place up to 4 unfired pieces, cover with 8 straw or 2 thatch blocks, add 8 logs, then light it with a firestarter or torch. Wait for firing to finish.", "A ceramic pot on a firepit cooks food and melts ore into metal. Submit a tfc:ceramic/pot."]
+	quest.79A0101B6305BF46.quest_subtitle: "Containers first"
+	quest.79A0101B6305BF46.title: "Clay Pot and Molds"
+	quest.7B460DC3481AB72D.quest_desc: ["Carry On lets you pick up chests and workbenches, but its blacklist blocks TFC animals and TFC, Firmalife, CastIronGrill and TFC-IE containers.", "TFC Support Indicator shows block support in Jade; TFC Hot or Not makes hot or cold items need gloves or tongs; TFC Hammer Time gives 3x3 hammer and shovel mining; Stackable Piles lets items stack on the ground.", "TFC Vessel Tooltip previews alloys in vessels; TFC Tool Stats shows tool numbers; SeasonHud shows the season; TFC Scraping Knives speeds up scraping.", "Use JEI for recipes and the TFC Field Guide for mechanics; check quest descriptions when unsure what to do next."]
+	quest.7B460DC3481AB72D.quest_subtitle: "Check the guide and JEI"
+	quest.7B460DC3481AB72D.title: "Pack QoL Tips"
+	quest.7B62D739D9D8AA62.quest_desc: ["Farmer Delight adds cabbage, tomato, onion, rice and other crops plus wild versions and seeds. Check JEI for seed sources and recipes.", "The cutting board, knife, cooking pot and skillet are its core tools. TFC ingredients work on the cutting board, and FD meals use TFC nutrition and decay.", "Chop vegetables and meat on the cutting board, then make soups and stews in the pot or saute in the skillet for varied nutrition. Some dishes need oil or specific seasoning."]
+	quest.7B62D739D9D8AA62.quest_subtitle: "Cabbage, tomato, onion and rice"
+	quest.7B62D739D9D8AA62.title: "Farmer Delight Crops and Ingredients"
+	quest.7BD0AA24B5AA0D9A.quest_desc: ["Firmalife ovens are multiblocks made of a bottom oven, top oven and chimney. They start as clay blocks and must be cured by heating before use; insulate them with bricks or other heat-insulating blocks.", "Ovens bake bread, pizza, pies and more, and baked food decays more slowly. Always use a peel to remove hot food or you will get burned.", "Make clay oven blocks, cure them and build a minimal oven, then bake dough or bread. The Firmalife guide explains recipes and layouts."]
+	quest.7BD0AA24B5AA0D9A.quest_subtitle: "Cure clay ovens into brick ovens"
+	quest.7BD0AA24B5AA0D9A.title: "Firmalife Ovens"
+	quest.7C5B1177C0BEA64C.quest_desc: ["A charcoal pit produces charcoal in bulk. Build log piles, surround them with solid non-flammable blocks, and leave a way to light one pile.", "Light one log pile and cover it, then wait until the smoke stops and dig the charcoal piles. Charcoal fuels bloomeries, charcoal forges and torches.", "Charcoal pits are extremely flammable; keep them away from buildings and forests. Log piles need a solid block underneath."]
+	quest.7C5B1177C0BEA64C.quest_subtitle: "Charcoal from wood piles"
+	quest.7C5B1177C0BEA64C.title: "Charcoal Pit"
+	quest.7F07EF37C1926464.quest_desc: ["Craft coke bricks from TFC mortar, TFC fire bricks and a Create brass plate (create:brass_sheet, 1-ingot standard plate, 3 per craft).", "Use the engineer's hammer to form a 3x3x3 coke oven from 27 coke bricks.", "It turns TFC bituminous coal or lignite into coal coke and yields creosote.", "Submit 1 immersiveengineering:cokebrick and 1 immersiveengineering:coal_coke."]
+	quest.7F07EF37C1926464.quest_subtitle: "Your first coke oven"
+	quest.7F07EF37C1926464.title: "Coke Bricks and Coal Coke"
+}

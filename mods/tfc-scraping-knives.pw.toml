@@ -1,0 +1,13 @@
+name = "tfc scraping knives"
+filename = "tfcscraping-2.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/dA4svMJG/versions/jqmOjXSW/tfcscraping-2.0.0.jar"
+hash-format = "sha512"
+hash = "a4811027b34fd03934e83133babc6489c7b74637dc1241286b4d4331b24e88e6c1fada3291394225d9a27d12cdba8d898479faeda6592f26b670247d38383cbf"
+
+[update]
+[update.modrinth]
+mod-id = "dA4svMJG"
+version = "jqmOjXSW"

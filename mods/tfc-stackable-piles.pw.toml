@@ -1,0 +1,13 @@
+name = "TFC Stackable Piles"
+filename = "tfc_stackable_piles-1.0.2-beta.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/cGCQ7z6P/versions/Wm16PIZb/tfc_stackable_piles-1.0.2-beta.jar"
+hash-format = "sha512"
+hash = "942aed65da6ce106acb5ce10dcf8e34679fa3a17ed9a42944ef30debde9e62a82bfe18e358f327bc7b55e44c42244651a1eb9f1dfd624b2347d6e30f697254b4"
+
+[update]
+[update.modrinth]
+mod-id = "cGCQ7z6P"
+version = "Wm16PIZb"

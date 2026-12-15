@@ -1,0 +1,193 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tfce_guide_start"
+	group: "15642836F275E029"
+	id: "46A8CAA3EDE99E81"
+	images: [ ]
+	order_index: 0
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "646A0A4A3A61FED3"
+			rewards: [{
+				id: "1785B00C07FA7EE2"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [
+				{
+					id: "3B29DB1798600B94"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["646A0A4A3A61FED3"]
+			icon: {
+				id: "minecraft:compass"
+			}
+			id: "12167F458CE4FEB5"
+			rewards: [{
+				id: "5444B37481177595"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [
+				{
+					id: "24DC83795FE3E4A1"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["12167F458CE4FEB5"]
+			icon: {
+				id: "tfc:rock/loose/andesite"
+			}
+			id: "5B80FC2D2F3AFA2A"
+			rewards: [{
+				id: "6EB772B577649884"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [
+				{
+					id: "71C3131BAFD7191A"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5B80FC2D2F3AFA2A"]
+			icon: {
+				id: "waterflasks:leather_flask"
+			}
+			id: "671B9C0537690B83"
+			rewards: [{
+				id: "4930FEC4EE1DBE4A"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [
+				{
+					id: "4BE79CCDBF3E116E"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["12167F458CE4FEB5"]
+			icon: {
+				id: "tfc:thermometer"
+			}
+			id: "6B007506826C9C37"
+			rewards: [{
+				id: "1815A5CC3DB5D1CB"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [
+				{
+					id: "1FA9062A07EE209B"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["5B80FC2D2F3AFA2A"]
+			icon: {
+				id: "tfc:torch"
+			}
+			id: "70AC00F0F7A33B5E"
+			rewards: [{
+				id: "42F49F4BCE47A6A5"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [
+				{
+					id: "6DA09D2ECD1F12FB"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["70AC00F0F7A33B5E"]
+			icon: {
+				id: "tfc:metal/propick/copper"
+			}
+			id: "0946C9A37C125AC3"
+			rewards: [{
+				id: "656424D21C417ACB"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [
+				{
+					id: "15A19A52FBD32971"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0946C9A37C125AC3"]
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "1F5F4A6777C52DA8"
+			rewards: [{
+				id: "19E2E26156ADEA16"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [
+				{
+					id: "76EFB94B5AFC0CB0"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1F5F4A6777C52DA8"]
+			icon: {
+				id: "tfc:wood/tool_rack/oak"
+			}
+			id: "7B460DC3481AB72D"
+			rewards: [{
+				id: "143CE1479E39C33C"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [
+				{
+					id: "59DE001B100E1D15"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: 3.0d
+		}
+	]
+}

@@ -1,0 +1,13 @@
+name = "TFC more coal"
+filename = "tfc_more_coal-1.0.6-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZCc0r0a4/versions/IfsEBONC/tfc_more_coal-1.0.6-1.21.1.jar"
+hash-format = "sha512"
+hash = "a3561509ca4f8a5a5ebf3383676c1f7beeb7144155967a97f24f9ec47a838a6f0756086047555e5b86b750ca5ff72b36bedf6c2bfccebe332e278ccf05a648b4"
+
+[update]
+[update.modrinth]
+mod-id = "ZCc0r0a4"
+version = "IfsEBONC"

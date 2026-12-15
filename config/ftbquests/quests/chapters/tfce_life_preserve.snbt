@@ -1,0 +1,334 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tfce_life_preserve"
+	group: "60F303A4D1DE62F3"
+	id: "1031363E4C35ECBE"
+	images: [ ]
+	order_index: 1
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["474B376207838896"]
+			icon: {
+				id: "tfc:food/cooked_beef"
+			}
+			id: "3A05E0D3C4A8DCAE"
+			rewards: [{
+				id: "26E32F195D2AFFF1"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [
+				{
+					id: "42DA7C24F2E1E4AF"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3A05E0D3C4A8DCAE"]
+			icon: {
+				id: "minecraft:glass_bottle"
+			}
+			id: "069087591D125691"
+			rewards: [{
+				id: "01F9A93C0D76CF14"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [
+				{
+					id: "108E3E43B9292368"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3A05E0D3C4A8DCAE"]
+			icon: {
+				id: "tfc:wood/barrel/oak"
+			}
+			id: "13E1F0E354E19CFD"
+			rewards: [{
+				id: "2015A529198E7304"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [
+				{
+					id: "48F574710D07736B"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3A05E0D3C4A8DCAE"]
+			icon: {
+				id: "firmalife:drying_mat"
+			}
+			id: "097A0E31C3C296DC"
+			rewards: [{
+				id: "6806475DE288C2B9"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					id: "7C1008AE426D18B0"
+					type: "checkmark"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5933213F7D939B9A"]
+			icon: {
+				id: "firmalife:cheddar_wheel"
+			}
+			id: "1DEC777BC800229B"
+			rewards: [{
+				id: "154BC26904741850"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					id: "3A2EBAF9F219AE4B"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3A05E0D3C4A8DCAE"]
+			icon: {
+				id: "firmalife:climate_station"
+			}
+			id: "223A77DA6AD3D9F6"
+			rewards: [{
+				id: "3071FADDD67AE485"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					id: "596C5D1FBACE2A11"
+					type: "checkmark"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["223A77DA6AD3D9F6"]
+			icon: {
+				id: "firmalife:empty_olivine_wine_bottle"
+			}
+			id: "7192FB718A918705"
+			rewards: [{
+				id: "73A3C85ECF434120"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					id: "6942117ECA20FCB4"
+					type: "checkmark"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["08FFB6B5E26487C4"]
+			icon: {
+				id: "firmalife:beeswax"
+			}
+			id: "6B5F3F969933F2A4"
+			rewards: [{
+				id: "339D64193DC7A928"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [
+				{
+					id: "71E66FDAC895D719"
+					type: "checkmark"
+				}
+			]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3A05E0D3C4A8DCAE"]
+			icon: {
+				id: "tfcagedalcohol:bucket/aged_cider"
+			}
+			id: "1A1AEB5F353B9F8A"
+			rewards: [{
+				id: "67DA8A9AB0F5867E"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [
+				{
+					id: "49DDB825CA96A37D"
+					type: "checkmark"
+				}
+			]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3A05E0D3C4A8DCAE"]
+			icon: {
+				id: "jammies:aluminium_lid"
+			}
+			id: "034AC97B50CE3470"
+			rewards: [{
+				id: "00E7090D7557F205"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [
+				{
+					id: "45EA9A44CD2603BF"
+					type: "checkmark"
+				}
+			]
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["474B376207838896"]
+			icon: {
+				id: "castirongrill:cast_iron_grill"
+			}
+			id: "4F6162B1ABFD105A"
+			rewards: [{
+				id: "7A1C21A6527A2FA1"
+				type: "xp"
+				xp: 45
+			}]
+			tasks: [
+				{
+					id: "4487B09CD7753B9D"
+					item: {
+						count: 1
+						id: "castirongrill:cast_iron_grill"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4F6162B1ABFD105A"]
+			icon: {
+				id: "kubastfca:pemmican"
+			}
+			id: "6896214F1815E511"
+			rewards: [{
+				id: "7EEFC011F72A880C"
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [
+				{
+					id: "66317A4B6F520D3D"
+					item: {
+						count: 1
+						id: "kubastfca:pemmican"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6896214F1815E511"]
+			icon: {
+				id: "tfc_cans:salted_meat_jar"
+			}
+			id: "7499AF96017A1D1C"
+			rewards: [{
+				id: "114298D7EF09E7C5"
+				type: "xp"
+				xp: 45
+			}]
+			tasks: [
+				{
+					id: "467C489B713FE00E"
+					item: {
+						count: 1
+						id: "tfc_cans:salted_meat_jar"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7499AF96017A1D1C"]
+			icon: {
+				id: "tfc_cans:candied_fruit_jar"
+			}
+			id: "162991D25F21C8DE"
+			rewards: [{
+				id: "337DFC21FA1B73AB"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [
+				{
+					id: "4F8E18B609AFBC94"
+					item: {
+						count: 1
+						id: "tfc_cans:candied_fruit_jar"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["162991D25F21C8DE"]
+			icon: {
+				id: "firmalife:jar/honey"
+			}
+			id: "08FFB6B5E26487C4"
+			rewards: [{
+				id: "7DBA7754E2BB411F"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [
+				{
+					id: "746D02C3CA07470B"
+					item: {
+						count: 1
+						id: "firmalife:jar/honey"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 3.0d
+		}
+	]
+}

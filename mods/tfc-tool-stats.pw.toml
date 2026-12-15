@@ -1,0 +1,13 @@
+name = "TFC Tool Stats"
+filename = "tfc-tool-stats-tooltip-0.2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vEGGRlkC/versions/9Ms7xFHv/tfc-tool-stats-tooltip-0.2.1.jar"
+hash-format = "sha512"
+hash = "f84da84102373a6305ac8387b7e0ddaa00cafd6d066a9bdf94fc6a71091b89299f6c23a077a9954958c3bc5aacc1710411edbb54bdc1ea4c2ae87dfee3d021ec"
+
+[update]
+[update.modrinth]
+mod-id = "vEGGRlkC"
+version = "9Ms7xFHv"

@@ -1,0 +1,349 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tfce_tfc_start"
+	group: "0EE3E4AE2D5CC8D0"
+	id: "1A9DDC67F541ED10"
+	images: [ ]
+	order_index: 0
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "tfc:firepit"
+			}
+			id: "224119AD3073D53A"
+			rewards: [{
+				id: "4B29DB85AA868B5C"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [
+				{
+					id: "71446FD67D135C8D"
+					item: {
+						count: 1
+						id: "tfc:firestarter"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["224119AD3073D53A"]
+			icon: {
+				id: "tfc:rock/loose/andesite"
+			}
+			id: "07E7EF3B65528312"
+			rewards: [{
+				id: "20B685D83440B3C6"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					id: "7074CCFD945D636A"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["07E7EF3B65528312"]
+			icon: {
+				id: "tfc:ceramic/pot"
+			}
+			id: "79A0101B6305BF46"
+			rewards: [{
+				id: "1BC55AA73BA5A2F8"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [
+				{
+					id: "4287E850C97B6674"
+					item: {
+						count: 1
+						id: "tfc:ceramic/pot"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["79A0101B6305BF46"]
+			icon: {
+				id: "tfc:ceramic/jug"
+			}
+			id: "6E9B3482827AC7FB"
+			rewards: [{
+				id: "52090B148D6BBAC0"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					id: "7B20F85C876ACD38"
+					item: {
+						count: 1
+						id: "tfc:ceramic/jug"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6E9B3482827AC7FB"]
+			icon: {
+				id: "tfc:metal/propick/copper"
+			}
+			id: "1ECEC0591F3E0FD5"
+			rewards: [{
+				id: "76D0DEF522A83755"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					id: "2BEA9BDDC56B6C1B"
+					type: "checkmark"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1ECEC0591F3E0FD5"]
+			icon: {
+				id: "tfc:metal/ingot/copper"
+			}
+			id: "64D6A49A1AD207DE"
+			rewards: [{
+				id: "26CC1D87A48B5C90"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [
+				{
+					id: "219D99AEDB954C8A"
+					item: {
+						count: 1
+						id: "tfc:metal/ingot/copper"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["64D6A49A1AD207DE"]
+			icon: {
+				id: "tfc:metal/anvil/copper"
+			}
+			id: "61DED62A69444B63"
+			rewards: [{
+				id: "1A6C76A84045C5E6"
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [
+				{
+					id: "23F0EF2E8886BCE5"
+					item: {
+						count: 1
+						id: "tfc:metal/anvil/copper"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["61DED62A69444B63"]
+			icon: {
+				id: "tfc:metal/anvil/bronze"
+			}
+			id: "4A044095AB24C378"
+			rewards: [{
+				id: "79273EB5833E0A7B"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					id: "18835F49BC8463CC"
+					type: "checkmark"
+				}
+			]
+			x: 12.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["4A044095AB24C378"]
+			icon: {
+				id: "tfc:metal/pickaxe/copper"
+			}
+			id: "1DA87CC359FBE763"
+			rewards: [{
+				id: "738C031CCB79242D"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					id: "6FA8BBE2C191B8D4"
+					type: "checkmark"
+				}
+			]
+			x: 14.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["61DED62A69444B63"]
+			icon: {
+				id: "tfc:metal/ingot/bronze"
+			}
+			id: "26F663A835302951"
+			rewards: [{
+				id: "0FF0CAF63DE794B9"
+				type: "xp"
+				xp: 45
+			}]
+			tasks: [
+				{
+					id: "2D69C4A6C6AB2AFA"
+					item: {
+						count: 1
+						id: "tfc:metal/ingot/bronze"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["26F663A835302951"]
+			icon: {
+				id: "minecraft:charcoal"
+			}
+			id: "7C5B1177C0BEA64C"
+			rewards: [{
+				id: "6E96A416CA7A71FC"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					id: "692A3D11DD0C91B1"
+					type: "checkmark"
+				}
+			]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7C5B1177C0BEA64C"]
+			icon: {
+				id: "tfc:raw_iron_bloom"
+			}
+			id: "4D77A712F85C252D"
+			rewards: [{
+				id: "144169836C6E3398"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [
+				{
+					id: "28D87BAABB3345A1"
+					item: {
+						count: 1
+						id: "tfc:raw_iron_bloom"
+					}
+					type: "item"
+				}
+			]
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4D77A712F85C252D"]
+			icon: {
+				id: "tfc:metal/ingot/wrought_iron"
+			}
+			id: "377C367CC05DB02D"
+			rewards: [{
+				id: "6400C5C9623877FF"
+				type: "xp"
+				xp: 55
+			}]
+			tasks: [
+				{
+					id: "1890D27B8A4E536A"
+					item: {
+						count: 1
+						id: "tfc:metal/ingot/wrought_iron"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["377C367CC05DB02D"]
+			icon: {
+				id: "tfc:metal/ingot/steel"
+			}
+			id: "3DF3D91CC1A04C51"
+			rewards: [{
+				id: "65F797AE345C0C6C"
+				type: "xp"
+				xp: 70
+			}]
+			tasks: [
+				{
+					id: "148C008D8AA3EB8A"
+					item: {
+						count: 1
+						id: "tfc:metal/ingot/steel"
+					}
+					type: "item"
+				}
+			]
+			x: 22.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3DF3D91CC1A04C51"]
+			icon: {
+				id: "tfc:metal/anvil/steel"
+			}
+			id: "55DA2E50C8378F53"
+			rewards: [{
+				id: "4DFEB509ADD52150"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					id: "61132CDCDE515985"
+					type: "checkmark"
+				}
+			]
+			x: 22.0d
+			y: 3.0d
+		}
+	]
+}

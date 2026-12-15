@@ -1,0 +1,13 @@
+name = "kuba's tfc additions"
+filename = "kubastfca-2.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/wV8Os5Ja/versions/lY5tD1VH/kubastfca-2.4.jar"
+hash-format = "sha512"
+hash = "6e8cd97ec7dac6c0ec523711a64b8d9d2d0c30ea3a56abaab8caa4661533204edfc965440d2accd12ce9f19934ec7cfdc5db7285a1c0d984ea837b9c46f626d8"
+
+[update]
+[update.modrinth]
+mod-id = "wV8Os5Ja"
+version = "lY5tD1VH"
