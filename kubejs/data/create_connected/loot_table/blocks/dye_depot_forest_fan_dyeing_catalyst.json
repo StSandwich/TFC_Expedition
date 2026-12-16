@@ -1,0 +1,5 @@
+{
+  "type": "minecraft:block",
+  "pools": [],
+  "random_sequence": "create_connected:blocks/dye_depot_forest_fan_dyeing_catalyst"
+}

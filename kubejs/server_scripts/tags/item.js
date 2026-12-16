@@ -12,8 +12,28 @@ ServerEvents.tags('item', event => {
   // 标准金属板标签统一口径（1 锭 = 100 mB）：
   //   - c:plates/<metal> 只允许标准板：IE plate_<metal>（铁=plate_iron）+ create:brass_sheet；
   //   - TFC 薄板（2 锭）属于 c:sheets/*，不再加入 c:plates/*；
-  //   - Create 的铜板/铁板/金板已退出标准板体系，从 c:plates 标签移除。
+  //   - Create 的铜板/铁板/金板已退出标准板体系：同时从子标签 c:plates/<metal>
+  //     与父标签 c:plates 的直接条目中移除（Create 在父标签里也直接列出了这三项）。
   event.remove('c:plates/copper', 'create:copper_sheet')
   event.remove('c:plates/iron', 'create:iron_sheet')
   event.remove('c:plates/gold', 'create:golden_sheet')
+  event.remove('c:plates', 'create:copper_sheet')
+  event.remove('c:plates', 'create:iron_sheet')
+  event.remove('c:plates', 'create:golden_sheet')
+
+  // ============================================================
+  // Create 相关群峦适配（2026-12-16）：
+  //   - Create 面团/食物使用 c:flours/wheat 与 c:sands/*；TFC 面粉/沙子需要补入标签
+  //   - Create 纸浆标签加入 TFC/AFC 树苗与 IE 木粉，避免纸板链依赖原版甘蔗/竹子
+  //   - c:barrels/wooden 由数据包补入 #tfc:barrels（见 kubejs/data/c/tags/item/barrels/wooden.json）
+  // ============================================================
+  event.add('c:flours', 'tfc:food/wheat_flour')
+  event.add('c:flours/wheat', 'tfc:food/wheat_flour')
+  event.add('c:sands/colorless', [
+    'tfc:sand/white', 'tfc:sand/yellow', 'tfc:sand/brown',
+    'tfc:sand/black', 'tfc:sand/green', 'tfc:sand/pink'
+  ])
+  event.add('c:sands/red', 'tfc:sand/red')
+  // TFC/AFC 树苗已由 #minecraft:saplings 自动进入 create:pulpifiable，无需重复逐项添加
+  event.add('create:pulpifiable', 'immersiveengineering:dust_wood')
 })

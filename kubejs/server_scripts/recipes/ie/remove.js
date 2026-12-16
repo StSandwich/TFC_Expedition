@@ -51,7 +51,7 @@ ServerEvents.recipes(event => {
     'tfc_ie_addon:anvil/plate_uranium'
   ]
 
-  // IE 的「锭 -> 9 粒」与「9 粒 -> 锭」合成配方：禁用，改为 Create 搅拌/捶打（见 recipes/tfc/nuggets.js）
+  // IE 的「锭 -> 9 粒」与「9 粒 -> 锭」合成配方：禁用，改为 Create 搅拌 / TFC 焊接（见 recipes/tfc/nuggets.js）
   const nuggetIds = [
     'immersiveengineering:crafting/copper_ingot_to_nugget_copper',
     'immersiveengineering:crafting/ingot_aluminum_to_nugget_aluminum',

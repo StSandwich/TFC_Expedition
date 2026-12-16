@@ -1,8 +1,9 @@
 ServerEvents.recipes(event => {
   // ============================================================
-  // 金属粒不再使用任何合成配方，只能通过 Create 机械加工获得：
-  //   1. 搅拌（Mixing）：1 个金属锭 -> 8 个金属粒（每粒 12.5 mB / 100 mB 锭）
-  //   2. 捶打（Pressing）：1 个金属锭 -> 6 个金属粒
+  // 金属粒不再使用任何合成配方，只能通过机械/焊接加工获得：
+  //   1. Create 搅拌（Mixing）：1 个金属锭 -> 8 个金属粒（每粒 12.5 mB / 100 mB 锭）
+  //   2. TFC 焊接（Welding）：两枚同种金属锭 -> 6 个金属粒
+  //      （TFC 砧焊接固定有两个输入槽，因此两侧都要求同种金属锭，实际消耗 2 锭）
   // 原版 / TFC-IE / IE / Create 自带的锭 <-> 粒合成配方已在各 remove.js 中禁用。
   // ============================================================
   const NUGGETS = [
@@ -33,9 +34,11 @@ ServerEvents.recipes(event => {
     }).id(`tfce:mixing/nugget_${key}`)
 
     event.custom({
-      type: 'create:pressing',
-      ingredients: [ingredient],
-      results: [{ count: 6, id: nugget }]
-    }).id(`tfce:pressing/nugget_${key}`)
+      type: 'tfc:welding',
+      first_input: ingredient,
+      second_input: ingredient,
+      result: { count: 6, id: nugget },
+      tier: -1
+    }).id(`tfce:welding/nugget_${key}`)
   })
 })

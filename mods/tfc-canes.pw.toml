@@ -1,0 +1,13 @@
+name = "TFC Canes"
+filename = "TFC Canes-1.21.1-3.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZELi9Nbx/versions/ZyDdXRPV/TFC%20Canes-1.21.1-3.0.0.jar"
+hash-format = "sha512"
+hash = "2da57c19ed036e180ddd52c6eb52162c78dd2cb22e24b681490ec566ae7d100aee2036f1527b1f9cdaef02e0974d4d790ed4781e08f4d8181d93bff0cbaeea82"
+
+[update]
+[update.modrinth]
+mod-id = "ZELi9Nbx"
+version = "ZyDdXRPV"

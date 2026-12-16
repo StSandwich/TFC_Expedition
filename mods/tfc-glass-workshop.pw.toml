@@ -1,0 +1,13 @@
+name = "TFC Glass Workshop"
+filename = "tfc_glass_workshop-0.0.3+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/5CSlRI4Y/versions/W2vRxFfW/tfc_glass_workshop-0.0.3%2B1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "4f7331412957cedb23056c7435d8a2c04c26d2fb6310f85385916b2dd5222ed9f27fa4891bd706cbb193651e7f1f5d610f0026c6b3985b34296ed810609fddb4"
+
+[update]
+[update.modrinth]
+mod-id = "5CSlRI4Y"
+version = "W2vRxFfW"

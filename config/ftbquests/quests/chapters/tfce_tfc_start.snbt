@@ -3,6 +3,7 @@
 	default_quest_shape: ""
 	filename: "tfce_tfc_start"
 	group: "0EE3E4AE2D5CC8D0"
+	icon: "tfc:metal/anvil/steel"
 	id: "1A9DDC67F541ED10"
 	images: [ ]
 	order_index: 0
@@ -54,7 +55,7 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["07E7EF3B65528312"]
+			dependencies: ["1721012CF6D08DA8"]
 			icon: {
 				id: "tfc:ceramic/pot"
 			}
@@ -74,7 +75,7 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
+			x: 6.0d
 			y: 0.0d
 		}
 		{
@@ -98,11 +99,11 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
+			x: 8.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["6E9B3482827AC7FB"]
+			dependencies: ["010876808E73F1A7"]
 			icon: {
 				id: "tfc:metal/propick/copper"
 			}
@@ -118,7 +119,7 @@
 					type: "checkmark"
 				}
 			]
-			x: 8.0d
+			x: 12.0d
 			y: 0.0d
 		}
 		{
@@ -142,7 +143,7 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
+			x: 14.0d
 			y: 0.0d
 		}
 		{
@@ -166,11 +167,11 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
+			x: 16.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["61DED62A69444B63"]
+			dependencies: ["2D510546063721C6"]
 			icon: {
 				id: "tfc:metal/anvil/bronze"
 			}
@@ -186,11 +187,11 @@
 					type: "checkmark"
 				}
 			]
-			x: 12.0d
-			y: 3.0d
+			x: 22.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["4A044095AB24C378"]
+			dependencies: ["61DED62A69444B63"]
 			icon: {
 				id: "tfc:metal/pickaxe/copper"
 			}
@@ -202,11 +203,15 @@
 			}]
 			tasks: [
 				{
-					id: "6FA8BBE2C191B8D4"
-					type: "checkmark"
+					id: "3CE18F9DB641D927"
+					item: {
+						count: 1
+						id: "tfc:metal/pickaxe/copper"
+					}
+					type: "item"
 				}
 			]
-			x: 14.0d
+			x: 16.0d
 			y: 3.0d
 		}
 		{
@@ -230,7 +235,7 @@
 					type: "item"
 				}
 			]
-			x: 14.0d
+			x: 18.0d
 			y: 0.0d
 		}
 		{
@@ -250,11 +255,11 @@
 					type: "checkmark"
 				}
 			]
-			x: 16.0d
-			y: 0.0d
+			x: 20.0d
+			y: 3.0d
 		}
 		{
-			dependencies: ["7C5B1177C0BEA64C"]
+			dependencies: ["7C5B1177C0BEA64C", "1344352343BC27B1"]
 			icon: {
 				id: "tfc:raw_iron_bloom"
 			}
@@ -274,7 +279,7 @@
 					type: "item"
 				}
 			]
-			x: 18.0d
+			x: 26.0d
 			y: 0.0d
 		}
 		{
@@ -298,11 +303,11 @@
 					type: "item"
 				}
 			]
-			x: 20.0d
+			x: 28.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["377C367CC05DB02D"]
+			dependencies: ["377C367CC05DB02D", "7C187EABBB4A94A8"]
 			icon: {
 				id: "tfc:metal/ingot/steel"
 			}
@@ -310,7 +315,7 @@
 			rewards: [{
 				id: "65F797AE345C0C6C"
 				type: "xp"
-				xp: 70
+				xp: 75
 			}]
 			tasks: [
 				{
@@ -322,7 +327,7 @@
 					type: "item"
 				}
 			]
-			x: 22.0d
+			x: 32.0d
 			y: 0.0d
 		}
 		{
@@ -342,7 +347,267 @@
 					type: "checkmark"
 				}
 			]
-			x: 22.0d
+			x: 36.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["224119AD3073D53A"]
+			icon: {
+				id: "tfc:torch"
+			}
+			id: "1942C9CCE09730A6"
+			rewards: [{
+				id: "200DEE142E1AEB29"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [
+				{
+					id: "5CEDD347340F4FAB"
+					item: {
+						count: 1
+						id: "tfc:torch"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["07E7EF3B65528312"]
+			icon: {
+				id: "tfc:thatch"
+			}
+			id: "1721012CF6D08DA8"
+			rewards: [{
+				id: "4E4AB03A08669902"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [
+				{
+					id: "2946673D39D499E2"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["79A0101B6305BF46"]
+			icon: {
+				id: "tfc:ceramic/ingot_mold"
+			}
+			id: "010876808E73F1A7"
+			rewards: [{
+				id: "5BF8A06D24A64A51"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					id: "37117BED1A59DB4D"
+					item: {
+						count: 1
+						id: "tfc:ceramic/ingot_mold"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["26F663A835302951"]
+			icon: {
+				id: "tfc:metal/anvil/bronze"
+			}
+			id: "2D510546063721C6"
+			rewards: [{
+				id: "173E25241E4B1800"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [
+				{
+					id: "39094A1BFE42B022"
+					item: {
+						count: 1
+						id: "tfc:metal/anvil/bronze"
+					}
+					type: "item"
+				}
+			]
+			x: 20.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4A044095AB24C378"]
+			icon: {
+				id: "tfc:metal/double_sheet/bronze"
+			}
+			id: "1344352343BC27B1"
+			rewards: [{
+				id: "3EFEAFBF95B25509"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "127333663E35F58D"
+					item: {
+						count: 1
+						id: "tfc:metal/double_sheet/bronze"
+					}
+					type: "item"
+				}
+			]
+			x: 24.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["377C367CC05DB02D"]
+			icon: {
+				id: "tfc:metal/sheet/wrought_iron"
+			}
+			id: "5F1D7876F8CE1987"
+			rewards: [{
+				id: "0FC57B1BC4853C78"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [
+				{
+					id: "37DEE079DC14726E"
+					item: {
+						count: 1
+						id: "tfc:metal/sheet/wrought_iron"
+					}
+					type: "item"
+				}
+			]
+			x: 30.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["377C367CC05DB02D"]
+			icon: {
+				id: "tfc:metal/anvil/wrought_iron"
+			}
+			id: "68809E1859BCA4EF"
+			rewards: [{
+				id: "5272F9C73A7FA173"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [
+				{
+					id: "3EB3D94E1B7FD1AE"
+					item: {
+						count: 1
+						id: "tfc:metal/anvil/wrought_iron"
+					}
+					type: "item"
+				}
+			]
+			x: 30.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7C5B1177C0BEA64C"]
+			icon: {
+				id: "tfc:fire_bricks"
+			}
+			id: "7C187EABBB4A94A8"
+			rewards: [{
+				id: "3A86DAA3D774E83D"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					id: "673B4A3F49C591EA"
+					item: {
+						count: 1
+						id: "tfc:fire_bricks"
+					}
+					type: "item"
+				}
+			]
+			x: 26.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3DF3D91CC1A04C51"]
+			icon: {
+				id: "tfc:metal/sheet/steel"
+			}
+			id: "63A6450D9EEC3C9D"
+			rewards: [{
+				id: "44E53E132A7510A8"
+				type: "xp"
+				xp: 35
+			}]
+			tasks: [
+				{
+					id: "21ED9D112E325924"
+					item: {
+						count: 1
+						id: "tfc:metal/sheet/steel"
+					}
+					type: "item"
+				}
+			]
+			x: 34.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3DF3D91CC1A04C51"]
+			icon: {
+				id: "tfc:metal/anvil/steel"
+			}
+			id: "55EF2A1AABB14ABC"
+			rewards: [{
+				id: "45C5FA9C6F22CB6D"
+				type: "xp"
+				xp: 45
+			}]
+			tasks: [
+				{
+					id: "2735628E1E34244E"
+					item: {
+						count: 1
+						id: "tfc:metal/anvil/steel"
+					}
+					type: "item"
+				}
+			]
+			x: 36.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["55DA2E50C8378F53"]
+			icon: {
+				id: "tfcbetterbf:insulation"
+			}
+			id: "4C37CF636A039889"
+			rewards: [{
+				id: "2C8D19AB1FB69E4C"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "37560086A7342A2F"
+					item: {
+						count: 1
+						id: "tfcbetterbf:insulation"
+					}
+					type: "item"
+				}
+			]
+			x: 38.0d
 			y: 3.0d
 		}
 	]

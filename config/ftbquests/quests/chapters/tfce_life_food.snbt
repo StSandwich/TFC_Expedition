@@ -3,6 +3,7 @@
 	default_quest_shape: ""
 	filename: "tfce_life_food"
 	group: "60F303A4D1DE62F3"
+	icon: "farmersdelight:cooking_pot"
 	id: "4D34F024A948B7A3"
 	images: [ ]
 	order_index: 0
@@ -71,7 +72,7 @@
 				}
 			]
 			x: 0.0d
-			y: 3.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["0FA68803231F47F4"]
@@ -95,7 +96,7 @@
 				}
 			]
 			x: 2.0d
-			y: 3.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["3AA73E5D53D968B9"]
@@ -110,15 +111,19 @@
 			}]
 			tasks: [
 				{
-					id: "661B425E68B7B0FB"
-					type: "checkmark"
+					id: "523BFC48FA78FE69"
+					item: {
+						count: 1
+						id: "farmersdelight:cabbage"
+					}
+					type: "item"
 				}
 			]
 			x: 4.0d
-			y: 0.0d
+			y: 6.0d
 		}
 		{
-			dependencies: ["3AA73E5D53D968B9"]
+			dependencies: ["616ED26BA168A921"]
 			icon: {
 				id: "tfc:food/wheat_bread"
 			}
@@ -163,7 +168,7 @@
 				}
 			]
 			x: 6.0d
-			y: 3.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["46C2D60C26BD7D22"]
@@ -187,7 +192,7 @@
 				}
 			]
 			x: 8.0d
-			y: 3.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["46C2D60C26BD7D22"]
@@ -211,7 +216,7 @@
 				}
 			]
 			x: 10.0d
-			y: 3.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["324DEACCBBC981D3"]
@@ -226,12 +231,16 @@
 			}]
 			tasks: [
 				{
-					id: "275DAE182D637BD7"
-					type: "checkmark"
+					id: "029385235AB6342A"
+					item: {
+						count: 1
+						id: "firmalife:clay_oven_bottom"
+					}
+					type: "item"
 				}
 			]
 			x: 6.0d
-			y: 0.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["7BD0AA24B5AA0D9A"]
@@ -246,12 +255,16 @@
 			}]
 			tasks: [
 				{
-					id: "0D9D5227B9356A0D"
-					type: "checkmark"
+					id: "0965EF2E2E8E89F6"
+					item: {
+						count: 1
+						id: "firmalife:mixing_bowl"
+					}
+					type: "item"
 				}
 			]
 			x: 8.0d
-			y: 0.0d
+			y: 3.0d
 		}
 		{
 			dependencies: ["15C567AACA6D6F0E"]
@@ -270,8 +283,128 @@
 					type: "checkmark"
 				}
 			]
-			x: 10.0d
+			x: 6.0d
 			y: 0.0d
+		}
+		{
+			dependencies: ["15C567AACA6D6F0E"]
+			icon: {
+				id: "farmersdelight:organic_compost"
+			}
+			id: "70864552E491AA2E"
+			rewards: [{
+				id: "2CFB0AF3865F83C2"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					id: "4EDF5A6B787AB8E3"
+					item: {
+						count: 1
+						id: "farmersdelight:organic_compost"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["15C567AACA6D6F0E"]
+			icon: {
+				id: "tfc:food/wheat_flour"
+			}
+			id: "6DB80ED015502554"
+			rewards: [{
+				id: "70E8AE86DE99E52F"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					id: "749FCFC9CBFED8C6"
+					item: {
+						count: 1
+						id: "tfc:food/wheat_flour"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["6DB80ED015502554"]
+			icon: {
+				id: "tfc:food/wheat_dough"
+			}
+			id: "616ED26BA168A921"
+			rewards: [{
+				id: "0A5D8877388E9924"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					id: "4846296238E1C7B0"
+					item: {
+						count: 1
+						id: "tfc:food/wheat_dough"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["37DFB57D7FEB3F87"]
+			icon: {
+				id: "firmalife:food/butter"
+			}
+			id: "244CF1ADB02C3D2C"
+			rewards: [{
+				id: "733C05E47B5C721B"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					id: "42B74086DA1D5F8E"
+					item: {
+						count: 1
+						id: "firmalife:food/butter"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["46C2D60C26BD7D22"]
+			icon: {
+				id: "farmersdelight:stove"
+			}
+			id: "3780CFEDFACDF3C8"
+			rewards: [{
+				id: "12C3A7D8DD103077"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "35559B7C34A48ECE"
+					item: {
+						count: 1
+						id: "farmersdelight:stove"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 6.0d
 		}
 	]
 }

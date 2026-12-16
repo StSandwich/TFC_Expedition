@@ -1,0 +1,499 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tfce_create_addons"
+	group: "0EE3E4AE2D5CC8D0"
+	icon: "create_connected:control_chip"
+	id: "3603BE13681E8F07"
+	images: [ ]
+	order_index: 4
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3609CB6E868B72A7"]
+			icon: {
+				id: "create_connected:control_chip"
+			}
+			id: "722A1843743A138A"
+			rewards: [{
+				id: "094C18A765401F5B"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [
+				{
+					id: "57F8AFEF1314A606"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["722A1843743A138A"]
+			icon: {
+				id: "create_connected:control_chip"
+			}
+			id: "7B603E1C02BA5058"
+			rewards: [{
+				id: "551C3F1844DFBF80"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "2D477BDB6831CEB9"
+					item: {
+						count: 1
+						id: "create_connected:control_chip"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7B603E1C02BA5058"]
+			icon: {
+				id: "create_connected:brake"
+			}
+			id: "036D68F1179420EB"
+			rewards: [{
+				id: "3CC191BA86F5E9D3"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "5BB4F233C9DAB464"
+					item: {
+						count: 1
+						id: "create_connected:brake"
+					}
+					type: "item"
+				}
+				{
+					id: "2894B21A116680CB"
+					item: {
+						count: 1
+						id: "create_connected:centrifugal_clutch"
+					}
+					type: "item"
+				}
+				{
+					id: "4946DCEDB6C6F931"
+					item: {
+						count: 1
+						id: "create_connected:overstress_clutch"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["036D68F1179420EB"]
+			icon: {
+				id: "create_connected:six_way_gearbox"
+			}
+			id: "5BFB198174FF757F"
+			rewards: [{
+				id: "1A9E307B9B124ADF"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "5D2662964F284E67"
+					item: {
+						count: 1
+						id: "create_connected:brass_gearbox"
+					}
+					type: "item"
+				}
+				{
+					id: "359A7B0ED3632307"
+					item: {
+						count: 1
+						id: "create_connected:six_way_gearbox"
+					}
+					type: "item"
+				}
+				{
+					id: "554F0F71E0304EC9"
+					item: {
+						count: 1
+						id: "create_connected:cross_connector"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["722A1843743A138A"]
+			icon: {
+				id: "create_connected:item_silo"
+			}
+			id: "7DC293824C9C5B73"
+			rewards: [{
+				id: "626E76BD189E3C7F"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					id: "64E7922ADACD10A2"
+					item: {
+						count: 1
+						id: "create_connected:item_silo"
+					}
+					type: "item"
+				}
+				{
+					id: "20EADC48EF8F73B0"
+					item: {
+						count: 1
+						id: "create_connected:fluid_vessel"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7DC293824C9C5B73"]
+			icon: {
+				id: "create_connected:inventory_bridge"
+			}
+			id: "3715696F44960409"
+			rewards: [{
+				id: "6325C96E5C96FC33"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					id: "5B8263EF4A489E9D"
+					item: {
+						count: 1
+						id: "create_connected:inventory_bridge"
+					}
+					type: "item"
+				}
+				{
+					id: "3C78A8ADBD9008B6"
+					item: {
+						count: 2
+						id: "create_connected:inventory_access_port"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5BFB198174FF757F"]
+			icon: {
+				id: "create_connected:kinetic_battery"
+			}
+			id: "773E50B18F2E3378"
+			rewards: [{
+				id: "3E97D24167463A12"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "1E155370B65C49FA"
+					item: {
+						count: 1
+						id: "create_connected:kinetic_battery"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7B603E1C02BA5058"]
+			icon: {
+				id: "create_connected:empty_fan_catalyst"
+			}
+			id: "4817AE3A19F2E3A9"
+			rewards: [{
+				id: "6DBFB612044BE7AF"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "5496B776B0104102"
+					item: {
+						count: 1
+						id: "create_connected:empty_fan_catalyst"
+					}
+					type: "item"
+				}
+				{
+					id: "4D3BF5EE866D80F0"
+					item: {
+						count: 1
+						id: "create_connected:fan_splashing_catalyst"
+					}
+					type: "item"
+				}
+				{
+					id: "146F80A408ED3E20"
+					item: {
+						count: 1
+						id: "create_connected:fan_blasting_catalyst"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["7B603E1C02BA5058"]
+			icon: {
+				id: "create_connected:sequenced_pulse_generator"
+			}
+			id: "0059152B06D3DE5A"
+			rewards: [{
+				id: "0662396114F91206"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "064740D442CD1777"
+					item: {
+						count: 1
+						id: "create_connected:sequenced_pulse_generator"
+					}
+					type: "item"
+				}
+				{
+					id: "4F34BD79859A5F63"
+					item: {
+						count: 1
+						id: "create_connected:linked_transmitter"
+					}
+					type: "item"
+				}
+				{
+					id: "03541FC6A1293C37"
+					item: {
+						count: 1
+						id: "create_connected:redstone_link_wildcard"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["722A1843743A138A"]
+			icon: {
+				id: "copycats:copycat_block"
+			}
+			id: "6E31B8AEC385FF5A"
+			rewards: [{
+				id: "2969F9E62A78DCD3"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					id: "1C50BAFFA3F12271"
+					item: {
+						count: 1
+						id: "copycats:copycat_block"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6E31B8AEC385FF5A"]
+			icon: {
+				id: "copycats:copycat_cogwheel"
+			}
+			id: "40E7495E4E0633F7"
+			rewards: [{
+				id: "0F0AB88E3D95EAAD"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "2BBC7152B0EAF99D"
+					item: {
+						count: 1
+						id: "copycats:copycat_cogwheel"
+					}
+					type: "item"
+				}
+				{
+					id: "01569FB0BC4F85D7"
+					item: {
+						count: 1
+						id: "copycats:copycat_fluid_pipe"
+					}
+					type: "item"
+				}
+				{
+					id: "1190673AF9C2E9E4"
+					item: {
+						count: 1
+						id: "copycats:copycat_shaft"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6E31B8AEC385FF5A"]
+			icon: {
+				id: "copycats:copycat_slope"
+			}
+			id: "2D6AA5710C26DEEC"
+			rewards: [{
+				id: "2667BA9C1B533688"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					id: "39D986AC9CE59AFC"
+					item: {
+						count: 1
+						id: "copycats:copycat_slope"
+					}
+					type: "item"
+				}
+				{
+					id: "43E9CEE21B5FD728"
+					item: {
+						count: 1
+						id: "copycats:copycat_door"
+					}
+					type: "item"
+				}
+				{
+					id: "2765F28715FF8E8C"
+					item: {
+						count: 1
+						id: "copycats:copycat_ladder"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["722A1843743A138A"]
+			icon: {
+				id: "create:large_water_wheel"
+			}
+			id: "76B1250ACFD20968"
+			rewards: [{
+				id: "54A949965391FF0C"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "16AE419F9E0D696E"
+					item: {
+						count: 1
+						id: "create:large_water_wheel"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["76B1250ACFD20968"]
+			icon: {
+				id: "create:windmill_bearing"
+			}
+			id: "6F66C9486F11F072"
+			rewards: [{
+				id: "352A87B8BEB363FF"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "5E52A71E08E932F5"
+					item: {
+						count: 1
+						id: "create:windmill_bearing"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4817AE3A19F2E3A9"]
+			icon: {
+				id: "create:blaze_burner"
+			}
+			id: "3FE835BE04FE5C1B"
+			rewards: [{
+				id: "2F897BE3B8DB5C6F"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [
+				{
+					id: "4BB1766D9ACAFFDB"
+					type: "checkmark"
+				}
+			]
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["722A1843743A138A"]
+			icon: {
+				id: "create:schematic_and_quill"
+			}
+			id: "2B69C135A2E08E32"
+			rewards: [{
+				id: "59DA05B0BE5D02DF"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [
+				{
+					id: "07E278BD2C0E9E1F"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+	]
+}

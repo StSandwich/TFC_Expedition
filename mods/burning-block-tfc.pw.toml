@@ -1,0 +1,13 @@
+name = "Burning Block TFC"
+filename = "burningblocktfc-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DYLwQFLa/versions/AUOl90mU/burningblocktfc-1.0.0.jar"
+hash-format = "sha512"
+hash = "b9bfd9ecbedbd33faa0c356a90989a9d8219e5990281731c83ff3a736b6a79e6ffa4ab34d2d7e70794799d8b560c1e1b440c13c4ada0b4606b5f13e1e4e2e3e8"
+
+[update]
+[update.modrinth]
+mod-id = "DYLwQFLa"
+version = "AUOl90mU"

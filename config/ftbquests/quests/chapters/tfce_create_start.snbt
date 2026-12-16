@@ -3,6 +3,7 @@
 	default_quest_shape: ""
 	filename: "tfce_create_start"
 	group: "0EE3E4AE2D5CC8D0"
+	icon: "create:gearbox"
 	id: "76B097DE7C1C9F4F"
 	images: [ ]
 	order_index: 1
@@ -206,7 +207,7 @@
 			y: 6.0d
 		}
 		{
-			dependencies: ["4A1C27AC51678800"]
+			dependencies: ["08F62125E40079E3"]
 			icon: {
 				id: "create:goggles"
 			}
@@ -217,14 +218,6 @@
 				xp: 30
 			}]
 			tasks: [
-				{
-					id: "15E7F470E2D548E9"
-					item: {
-						count: 1
-						id: "create:white_sail"
-					}
-					type: "item"
-				},
 				{
 					id: "251C2CD646FC90BE"
 					item: {
@@ -238,7 +231,7 @@
 			y: 6.0d
 		}
 		{
-			dependencies: ["3DF3D91CC1A04C51"]
+			dependencies: ["3A2097C3D21B8C0F"]
 			icon: {
 				id: "create:mechanical_press"
 			}
@@ -334,7 +327,7 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["1E7F8B57BE4FE6DD"]
+			dependencies: ["7D5FB2F508507158", "4B7E48A51C5DBC3C", "5A954EDC3D3F8588"]
 			icon: {
 				id: "create:deployer"
 			}
@@ -358,7 +351,7 @@
 			y: 3.0d
 		}
 		{
-			dependencies: ["23228884F632DF60"]
+			dependencies: ["23228884F632DF60", "10A1BCF6841949B8"]
 			icon: {
 				id: "create:precision_mechanism"
 			}
@@ -414,12 +407,16 @@
 			rewards: [{
 				id: "3FE99F14C348FA6E"
 				type: "xp"
-				xp: 20
+				xp: 25
 			}]
 			tasks: [
 				{
-					id: "3190764D7D23234F"
-					type: "checkmark"
+					id: "04D511A68893B43F"
+					item: {
+						count: 1
+						id: "create:mechanical_saw"
+					}
+					type: "item"
 				}
 			]
 			x: 12.0d
@@ -450,7 +447,7 @@
 			y: 6.0d
 		}
 		{
-			dependencies: ["744E11D97FC8C487"]
+			dependencies: ["744E11D97FC8C487", "57EE2C36443B6356"]
 			icon: {
 				id: "create:mechanical_arm"
 			}
@@ -472,6 +469,150 @@
 			]
 			x: 18.0d
 			y: 6.0d
+		}
+		{
+			dependencies: ["4A1C27AC51678800"]
+			icon: {
+				id: "create:gearbox"
+			}
+			id: "2C0DAC921A27EC1C"
+			rewards: [{
+				id: "26239D2F30CBE2A8"
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [
+				{
+					id: "4547FB2021FD1439"
+					item: {
+						count: 1
+						id: "create:gearbox"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["4A1C27AC51678800"]
+			icon: {
+				id: "create:white_sail"
+			}
+			id: "08F62125E40079E3"
+			rewards: [{
+				id: "58325A08D0148E5C"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "1071EAC1DE9B5587"
+					item: {
+						count: 1
+						id: "create:white_sail"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["3DF3D91CC1A04C51"]
+			icon: {
+				id: "tfc:metal/double_ingot/steel"
+			}
+			id: "3A2097C3D21B8C0F"
+			rewards: [{
+				id: "34377E9972DE06E1"
+				type: "xp"
+				xp: 30
+			}]
+			tasks: [
+				{
+					id: "55F4B1B381FCE78F"
+					item: {
+						count: 1
+						id: "tfc:metal/double_ingot/steel"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["377C367CC05DB02D"]
+			icon: {
+				id: "create:electron_tube"
+			}
+			id: "7D5FB2F508507158"
+			rewards: [{
+				id: "4AF6D63F1DF76057"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "705B5E29B548C99D"
+					item: {
+						count: 1
+						id: "create:electron_tube"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1E7F8B57BE4FE6DD"]
+			icon: {
+				id: "create:brass_hand"
+			}
+			id: "4B7E48A51C5DBC3C"
+			rewards: [{
+				id: "104E3EF0B3972525"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "4A6E1C06FC4216FA"
+					item: {
+						count: 1
+						id: "create:brass_hand"
+					}
+					type: "item"
+				}
+			]
+			x: 16.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1E7F8B57BE4FE6DD"]
+			icon: {
+				id: "create:brass_sheet"
+			}
+			id: "10A1BCF6841949B8"
+			rewards: [{
+				id: "4DB5AE1B4854FBB1"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "05A66E051988025D"
+					item: {
+						count: 1
+						id: "create:brass_sheet"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
+			y: 0.0d
 		}
 	]
 }

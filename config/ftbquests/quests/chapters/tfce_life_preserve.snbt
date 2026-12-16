@@ -3,6 +3,7 @@
 	default_quest_shape: ""
 	filename: "tfce_life_preserve"
 	group: "60F303A4D1DE62F3"
+	icon: "firmalife:jar/honey"
 	id: "1031363E4C35ECBE"
 	images: [ ]
 	order_index: 1
@@ -39,12 +40,16 @@
 			rewards: [{
 				id: "01F9A93C0D76CF14"
 				type: "xp"
-				xp: 15
+				xp: 20
 			}]
 			tasks: [
 				{
-					id: "108E3E43B9292368"
-					type: "checkmark"
+					id: "25698A65EB93AFE3"
+					item: {
+						count: 1
+						id: "tfc:empty_jar_with_lid"
+					}
+					type: "item"
 				}
 			]
 			x: 2.0d
@@ -83,15 +88,19 @@
 			}]
 			tasks: [
 				{
-					id: "7C1008AE426D18B0"
-					type: "checkmark"
+					id: "47F562FAF18E46C2"
+					item: {
+						count: 1
+						id: "firmalife:drying_mat"
+					}
+					type: "item"
 				}
 			]
 			x: 6.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["5933213F7D939B9A"]
+			dependencies: ["3E8843C52B06F5ED"]
 			icon: {
 				id: "firmalife:cheddar_wheel"
 			}
@@ -99,12 +108,16 @@
 			rewards: [{
 				id: "154BC26904741850"
 				type: "xp"
-				xp: 20
+				xp: 25
 			}]
 			tasks: [
 				{
-					id: "3A2EBAF9F219AE4B"
-					type: "checkmark"
+					id: "3FCE5FFC889A94FF"
+					item: {
+						count: 1
+						id: "firmalife:cheddar_wheel"
+					}
+					type: "item"
 				}
 			]
 			x: 8.0d
@@ -113,18 +126,22 @@
 		{
 			dependencies: ["3A05E0D3C4A8DCAE"]
 			icon: {
-				id: "firmalife:climate_station"
+				id: "firmalife:sealed_bricks"
 			}
 			id: "223A77DA6AD3D9F6"
 			rewards: [{
 				id: "3071FADDD67AE485"
 				type: "xp"
-				xp: 20
+				xp: 25
 			}]
 			tasks: [
 				{
-					id: "596C5D1FBACE2A11"
-					type: "checkmark"
+					id: "3426EEB41A6E8044"
+					item: {
+						count: 8
+						id: "firmalife:sealed_bricks"
+					}
+					type: "item"
 				}
 			]
 			x: 10.0d
@@ -139,19 +156,23 @@
 			rewards: [{
 				id: "73A3C85ECF434120"
 				type: "xp"
-				xp: 20
+				xp: 25
 			}]
 			tasks: [
 				{
-					id: "6942117ECA20FCB4"
-					type: "checkmark"
+					id: "2531A0EED448A465"
+					item: {
+						count: 1
+						id: "firmalife:empty_olivine_wine_bottle"
+					}
+					type: "item"
 				}
 			]
 			x: 12.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["08FFB6B5E26487C4"]
+			dependencies: ["5404FE37FE83F637"]
 			icon: {
 				id: "firmalife:beeswax"
 			}
@@ -159,12 +180,16 @@
 			rewards: [{
 				id: "339D64193DC7A928"
 				type: "xp"
-				xp: 15
+				xp: 20
 			}]
 			tasks: [
 				{
-					id: "71E66FDAC895D719"
-					type: "checkmark"
+					id: "66173A50EB923367"
+					item: {
+						count: 1
+						id: "firmalife:beeswax"
+					}
+					type: "item"
 				}
 			]
 			x: 14.0d
@@ -328,6 +353,74 @@
 				}
 			]
 			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["13E1F0E354E19CFD"]
+			icon: {
+				id: "tfc:food/cooked_pork"
+			}
+			id: "02E6393CA6F8E6DB"
+			rewards: [{
+				id: "7B083FACD8AB8F1B"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					id: "3A82C746BC113167"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["5933213F7D939B9A"]
+			icon: {
+				id: "firmalife:food/milk_curd"
+			}
+			id: "3E8843C52B06F5ED"
+			rewards: [{
+				id: "59250065536DF220"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					id: "6F47547E7DD84369"
+					item: {
+						count: 1
+						id: "firmalife:food/milk_curd"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["08FFB6B5E26487C4"]
+			icon: {
+				id: "firmalife:beehive"
+			}
+			id: "5404FE37FE83F637"
+			rewards: [{
+				id: "0EAE2F8728F08757"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					id: "3F8492BB3553694A"
+					item: {
+						count: 1
+						id: "firmalife:beehive"
+					}
+					type: "item"
+				}
+			]
+			x: 14.0d
 			y: 3.0d
 		}
 	]

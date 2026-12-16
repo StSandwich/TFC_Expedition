@@ -1,0 +1,13 @@
+name = "FirmaLifeHardCore"
+filename = "firmalifehardcore-neoforge-0.3.4-beta.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/diur6Jqx/versions/XAFuUiiA/firmalifehardcore-neoforge-0.3.4-beta.jar"
+hash-format = "sha512"
+hash = "b47d46392fb41e8ff02adc7ca0862d7cf203c7c8912e67a42e9e0e92f2eaef967182c855faa6f26107b07e3d57ac81dfc26e68c0d85e69218915d9783ceaa97b"
+
+[update]
+[update.modrinth]
+mod-id = "diur6Jqx"
+version = "XAFuUiiA"

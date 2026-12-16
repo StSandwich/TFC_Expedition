@@ -1,0 +1,13 @@
+name = "Burning Block"
+filename = "burningblock-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Vk3AZQ84/versions/8WOFNmMi/burningblock-1.0.0.jar"
+hash-format = "sha512"
+hash = "0aea7f36bb9dfc5d90c7f77482f05498fe5c6d40d03a56ef704466d82c25b4a72b9cedef8c489bd0699053f9d72ce516e986c5dbd7920dd2f33a4ae72e68a0d4"
+
+[update]
+[update.modrinth]
+mod-id = "Vk3AZQ84"
+version = "8WOFNmMi"

@@ -15,7 +15,7 @@ ServerEvents.recipes(event => {
     'tfc:crafting/lattice_windmill_blade'
   ].forEach(id => event.remove({ id: id }))
 
-  // TFC-IE Crossover 改写的「锭 -> 9 粒」合成配方：禁用，改为 Create 搅拌/捶打（见 recipes/tfc/nuggets.js）
+  // TFC-IE Crossover 改写的「锭 -> 9 粒」合成配方：禁用，改为 Create 搅拌 / TFC 焊接（见 recipes/tfc/nuggets.js）
   event.remove({ id: 'minecraft:iron_nugget' })
   event.remove({ id: 'minecraft:gold_nugget' })
 })

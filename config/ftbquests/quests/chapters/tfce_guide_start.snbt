@@ -3,6 +3,7 @@
 	default_quest_shape: ""
 	filename: "tfce_guide_start"
 	group: "15642836F275E029"
+	icon: "minecraft:book"
 	id: "46A8CAA3EDE99E81"
 	images: [ ]
 	order_index: 0

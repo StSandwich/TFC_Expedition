@@ -1,0 +1,454 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tfce_computercraft"
+	group: "0EE3E4AE2D5CC8D0"
+	icon: "computercraft:computer_normal"
+	id: "3E47FB3B6375C2B3"
+	images: [ ]
+	order_index: 5
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "computercraft:computer_normal"
+			}
+			id: "409AA6C2F0888A7E"
+			rewards: [{
+				id: "795B5A08CEDD7EB4"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					id: "0DAB037B6D975BB7"
+					item: {
+						count: 1
+						id: "computercraft:computer_normal"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["409AA6C2F0888A7E"]
+			icon: {
+				id: "computercraft:disk_drive"
+			}
+			id: "4BEBC8C2731B8ADF"
+			rewards: [{
+				id: "1677C25ABDCF5974"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					id: "30C884FDD589B41F"
+					item: {
+						count: 1
+						id: "computercraft:disk_drive"
+					}
+					type: "item"
+				}
+				{
+					id: "3AC89431AD3CC356"
+					item: {
+						count: 1
+						id: "computercraft:disk"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["409AA6C2F0888A7E"]
+			icon: {
+				id: "computercraft:monitor_normal"
+			}
+			id: "2FEDCE9CA704B7D3"
+			rewards: [{
+				id: "45F8D814A457756B"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "27859F0D19C49936"
+					item: {
+						count: 1
+						id: "computercraft:monitor_normal"
+					}
+					type: "item"
+				}
+				{
+					id: "75C77B632AD6641F"
+					item: {
+						count: 1
+						id: "computercraft:monitor_advanced"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4BEBC8C2731B8ADF"]
+			icon: {
+				id: "computercraft:printer"
+			}
+			id: "41B92168B2A54508"
+			rewards: [{
+				id: "17AF41E2059524C8"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					id: "2CE3AEF152F2B82D"
+					item: {
+						count: 1
+						id: "computercraft:printer"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["409AA6C2F0888A7E"]
+			icon: {
+				id: "computercraft:pocket_computer_normal"
+			}
+			id: "775815F7418020AD"
+			rewards: [{
+				id: "4D15BE80FF8A137B"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "1E5A71464151EA84"
+					item: {
+						count: 1
+						id: "computercraft:pocket_computer_normal"
+					}
+					type: "item"
+				}
+				{
+					id: "26AEFA87B80A6EBC"
+					item: {
+						count: 1
+						id: "computercraft:pocket_computer_advanced"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4BEBC8C2731B8ADF"]
+			icon: {
+				id: "computercraft:turtle_normal"
+			}
+			id: "39684F94A635440D"
+			rewards: [{
+				id: "244BD3DF716B977B"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "2BAD69978CF292B8"
+					item: {
+						count: 1
+						id: "computercraft:turtle_normal"
+					}
+					type: "item"
+				}
+			]
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["39684F94A635440D"]
+			icon: {
+				id: "tfc:metal/pickaxe/red_steel"
+			}
+			id: "4F55418872871D91"
+			rewards: [{
+				id: "3781F8B9BD19F723"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "6446A20137F59FF7"
+					item: {
+						count: 1
+						id: "tfc:metal/pickaxe/red_steel"
+					}
+					type: "item"
+				}
+			]
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4F55418872871D91"]
+			icon: {
+				id: "tfc:metal/pickaxe/blue_steel"
+			}
+			id: "1187AECE8EC85D73"
+			rewards: [{
+				id: "20C885B56ACDAA1F"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "0E44A577595E20F9"
+					item: {
+						count: 1
+						id: "tfc:metal/pickaxe/blue_steel"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["409AA6C2F0888A7E"]
+			icon: {
+				id: "computercraft:wired_modem"
+			}
+			id: "3740D936CBA96B4B"
+			rewards: [{
+				id: "2024A826950418F6"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "5A18FF1FCDB73276"
+					item: {
+						count: 1
+						id: "computercraft:cable"
+					}
+					type: "item"
+				}
+				{
+					id: "20CFDB9F401B42DD"
+					item: {
+						count: 1
+						id: "computercraft:wired_modem"
+					}
+					type: "item"
+				}
+				{
+					id: "0B2080E6E3F9CED0"
+					item: {
+						count: 1
+						id: "computercraft:speaker"
+					}
+					type: "item"
+				}
+			]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3740D936CBA96B4B"]
+			icon: {
+				id: "computercraft:wireless_modem_normal"
+			}
+			id: "6BE4ACA07E2DE824"
+			rewards: [{
+				id: "13994700355A0316"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "0555841704C6BF0F"
+					item: {
+						count: 1
+						id: "computercraft:wireless_modem_normal"
+					}
+					type: "item"
+				}
+				{
+					id: "17DD37918E02ADB8"
+					item: {
+						count: 1
+						id: "computercraft:wireless_modem_advanced"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3740D936CBA96B4B"]
+			icon: {
+				id: "cccbridge:source_block"
+			}
+			id: "3E0317CAE60BBC15"
+			rewards: [{
+				id: "296FE3F8C8BAB93F"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "3596B167B5CD1F62"
+					item: {
+						count: 1
+						id: "cccbridge:source_block"
+					}
+					type: "item"
+				}
+				{
+					id: "7C7134A6D7CF4433"
+					item: {
+						count: 1
+						id: "cccbridge:target_block"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3E0317CAE60BBC15"]
+			icon: {
+				id: "cccbridge:redrouter_block"
+			}
+			id: "26F65EAEE6652F74"
+			rewards: [{
+				id: "346F802614B47575"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "3C03A1D0301A55F5"
+					item: {
+						count: 1
+						id: "cccbridge:redrouter_block"
+					}
+					type: "item"
+				}
+				{
+					id: "2EB06F680FC002FF"
+					item: {
+						count: 1
+						id: "cccbridge:scroller_block"
+					}
+					type: "item"
+				}
+				{
+					id: "309E6229B3F97E2C"
+					item: {
+						count: 1
+						id: "cccbridge:animatronic_block"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3740D936CBA96B4B"]
+			icon: {
+				id: "dashpanels:control_panel"
+			}
+			id: "459EBC0125B7D699"
+			rewards: [{
+				id: "362345DD352A5381"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "0D58FC0B2C0A8F73"
+					item: {
+						count: 1
+						id: "dashpanels:control_panel"
+					}
+					type: "item"
+				}
+				{
+					id: "3F93852B010BF3CE"
+					item: {
+						count: 1
+						id: "dashpanels:switch"
+					}
+					type: "item"
+				}
+				{
+					id: "78E656618A46915C"
+					item: {
+						count: 1
+						id: "dashpanels:indicator_bulb"
+					}
+					type: "item"
+				}
+			]
+			x: 10.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["459EBC0125B7D699"]
+			icon: {
+				id: "dashpanels:cable"
+			}
+			id: "0DC04AB586E0452C"
+			rewards: [{
+				id: "0B9F3D29D3F4715A"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "4682854430B4C87B"
+					item: {
+						count: 6
+						id: "dashpanels:cable"
+					}
+					type: "item"
+				}
+				{
+					id: "1EE777A1272980BF"
+					item: {
+						count: 1
+						id: "dashpanels:seven_segment"
+					}
+					type: "item"
+				}
+				{
+					id: "26A34F9D56A35F71"
+					item: {
+						count: 1
+						id: "dashpanels:cable_stripper"
+					}
+					type: "item"
+				}
+			]
+			x: 12.0d
+			y: 4.0d
+		}
+	]
+}

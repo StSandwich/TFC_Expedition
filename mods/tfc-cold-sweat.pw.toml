@@ -1,0 +1,13 @@
+name = "TFC Cold Sweat"
+filename = "tfc_coldsweat-2.1.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/1PksCAAh/versions/c0bfCuvb/tfc_coldsweat-2.1.3.jar"
+hash-format = "sha512"
+hash = "e3168dcbd2c0fa895bc59a12bf7d3937be93bdd10bc3035c3d23b48384b282116421da5062922e6cf7c366056675c5f1c9c82356d73d396892b9495bd340f233"
+
+[update]
+[update.modrinth]
+mod-id = "1PksCAAh"
+version = "c0bfCuvb"

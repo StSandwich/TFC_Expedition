@@ -1,0 +1,167 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tfce_environment"
+	group: "6F77A28DE6B124B3"
+	icon: "burningblock:burnt_log"
+	id: "7AD7DAD75DBEE059"
+	images: [ ]
+	order_index: 1
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3C79BAC3B7074869"]
+			icon: {
+				id: "burningblock:burnt_log"
+			}
+			id: "76736ED46B757B52"
+			rewards: [{
+				id: "1FCED9F16B443A2B"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					id: "305056D8C3EB6E24"
+					item: {
+						count: 1
+						id: "burningblock:burnt_log"
+					}
+					type: "item"
+				}
+			]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["76736ED46B757B52"]
+			icon: {
+				id: "burningblock:burnt_planks"
+			}
+			id: "5582F0F677E62C74"
+			rewards: [{
+				id: "2AEC3686F7E6F59E"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					id: "4EE57FD0ED0E96F5"
+					item: {
+						count: 1
+						id: "burningblock:burnt_planks"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["76736ED46B757B52"]
+			icon: {
+				id: "burningblock:ash"
+			}
+			id: "01CEB34D1FD5248D"
+			rewards: [{
+				id: "6ABED130524543AF"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					id: "4489005314D3D400"
+					item: {
+						count: 1
+						id: "burningblock:ash"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["3A05E0D3C4A8DCAE"]
+			icon: {
+				id: "firmalife:sealed_bricks"
+			}
+			id: "6BA1A3F93977EE8A"
+			rewards: [{
+				id: "4AF419269F6864B0"
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [
+				{
+					id: "7AFC83E9CE5077B0"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6BA1A3F93977EE8A"]
+			icon: {
+				id: "firmalifehardcore:reinforced_entisol"
+			}
+			id: "0C10AF67C633E03D"
+			rewards: [{
+				id: "256306B4C8B290F7"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					id: "555B6773F234B689"
+					type: "checkmark"
+				}
+			]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["6BA1A3F93977EE8A"]
+			icon: {
+				id: "firmalife:treated_wood_greenhouse_roof"
+			}
+			id: "66AF755691EB3056"
+			rewards: [{
+				id: "7E69CC87A712A4FB"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					id: "32F7D3F2D301F46C"
+					type: "checkmark"
+				}
+			]
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["66AF755691EB3056"]
+			icon: {
+				id: "firmalife:pumping_station"
+			}
+			id: "57D23A963930467F"
+			rewards: [{
+				id: "324434855058DC83"
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [
+				{
+					id: "22CB9D45997002C8"
+					type: "checkmark"
+				}
+			]
+			x: 4.0d
+			y: 4.0d
+		}
+	]
+}
