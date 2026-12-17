@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "has_double_sheet": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#tfce:any_bronze_double_sheet"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_double_sheet"
+    ]
+  ]
+}

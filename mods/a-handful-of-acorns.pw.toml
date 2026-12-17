@@ -1,0 +1,13 @@
+name = "A handful of acorns"
+filename = "ahandfulofacorns-1.21.1-1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/OzQemAB9/versions/jyT5XPcO/ahandfulofacorns-1.21.1-1.2.jar"
+hash-format = "sha512"
+hash = "9cd7d22376664e1090b40808d5f0ee4f8c4a42fba20340b6593274c2af6cae92a19177cc58d873aacaeb2d193fa350e89bdaa5b67ed96a203f99a6ce44d0eaf9"
+
+[update]
+[update.modrinth]
+mod-id = "OzQemAB9"
+version = "jyT5XPcO"

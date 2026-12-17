@@ -36,3 +36,13 @@
   - `c/tags/item/barrels/wooden.json`
     追加 `#tfc:barrels`，使 `create_connected` 的筒仓/储液罐等使用 `c:barrels/wooden` 的配方可用 TFC 木桶。
   - 其余物品标签（`c:flours`、`c:flours/wheat`、`c:sands/colorless`、`c:sands/red`、`create:pulpifiable`、`create:pickywheels` 群系标签、CC 海龟升级数据）由 KubeJS/数据包生成，详见 `docs/audit/CREATE_RECIPE_AUDIT.md`。
+
+- 第四轮 TFC 附属、Carry On 与自定义 IE 钢脚手架（2026-12-17）：
+  - `tfce/tfc/support/steel_scaffolding.json`：参考 TFC:LTT，为 `immersiveengineering:steel_scaffolding_{standard,grate_top,wooden_top}` 定义 TFC 支撑数据（`support_up/down = 3`，`support_horizontal = 16`，水平覆盖 33×33 格，完整包含 32×32 区域）。
+  - `tfc/tags/block/support_beams.json`：把上述三种 IE 钢脚手架追加到 TFC 支撑梁方块标签（`replace: false`），与 TFC/AFC/Beneath/FirmaLifeHardCore 的标签合并，作为支撑锚点使用。
+  - `carryon/tags/entity_type/entity_whitelist.json`：Carry On 白名单实体标签；配合 `config/carryon-common.toml` 的 `useWhitelistEntities = true` / `useWhitelistBlocks = true` / `pickupPlayers = false`，仅允许搬运非敌对生物（含 TFC `#tfc:farm_animals`、`#tfc:wild_prey_animals`、`#tfc:water_ambient`、`#tfc:water_creatures`、`#tfc:pets`、`#tfc:pests` 及 Beneath 红鹿、Cold Sweat 变色龙、Firmalife 蜜蜂等），禁止所有方块、敌对生物、玩家与物品/矿车等非生物实体。
+  - `tfc_items/recipe/heating/{brass,blue_steel}/nugget.json`：修正 TFC More Items 1.2.1 的配方笔误（`brass/nugget` 原料误写 `c:nuggets/blue_steel`；`blue_steel/nugget` 条件误查 `c:nuggets/black_steel`）。同时 `kubejs/server_scripts/tags/item.js` 把 TFC More Items 放入 `c:sheets/*` 的 IE/Create 标准板全部移除（保留 TFC 200 mB 薄板），防止用 100 mB 标准板冒充 200 mB TFC 薄板；并补 `c:gems/{opal,ruby,sapphire,topaz}` 指向 TFC 宝石。
+  - `tfc_lumberjack/recipe/compat/immersiveengineering/sawmill/support/spruce.json`：修正 TFC Lumberjack 1.0.4 云杉配方中的 `spruca` 拼写错误。
+  - `tfcsuperhammer/recipe/heating/wrought_iron_{superhammer,supershovel}_head.json`：禁用 TFC Alloy Extension 0.1.0 随包附带、但可选模组 TFC Super Hammer 未安装的两条配方。
+  - `tfcthings/recipe/crafting/sling_ammo_fire.json`：把 TerraFirmaThings 2.0.1-beta 的非法标签 `#c:tools/igniter` 修正为 `c:tools/igniter`。
+  - `tfcthings/recipe/{anvil,crafting}/crown/platinum_*.json` 与 `gold_{agate,beryl,garnet,jade,jasper,tourmaline}.json`：禁用依赖不存在的铂金属/宝石的无法完成配方（保留可用 TFC 宝石的 7 种金王冠配方）；`textile/curios/entities/textile_slots.json` 移除 TFC Textile 2.0.0-b3.2 引用但未注册的 `gloves` Curios 槽位，消除 Curios 报错。

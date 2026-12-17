@@ -16,11 +16,13 @@
 				id: "computercraft:computer_normal"
 			}
 			id: "409AA6C2F0888A7E"
-			rewards: [{
-				id: "795B5A08CEDD7EB4"
-				type: "xp"
-				xp: 20
-			}]
+			rewards: [
+				{
+					id: "795B5A08CEDD7EB4"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "0DAB037B6D975BB7"
@@ -40,11 +42,13 @@
 				id: "computercraft:disk_drive"
 			}
 			id: "4BEBC8C2731B8ADF"
-			rewards: [{
-				id: "1677C25ABDCF5974"
-				type: "xp"
-				xp: 20
-			}]
+			rewards: [
+				{
+					id: "1677C25ABDCF5974"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "30C884FDD589B41F"
@@ -64,7 +68,7 @@
 				}
 			]
 			x: 2.0d
-			y: 0.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["409AA6C2F0888A7E"]
@@ -72,11 +76,13 @@
 				id: "computercraft:monitor_normal"
 			}
 			id: "2FEDCE9CA704B7D3"
-			rewards: [{
-				id: "45F8D814A457756B"
-				type: "xp"
-				xp: 25
-			}]
+			rewards: [
+				{
+					id: "45F8D814A457756B"
+					type: "xp"
+					xp: 25
+				}
+			]
 			tasks: [
 				{
 					id: "27859F0D19C49936"
@@ -95,20 +101,22 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 0.0d
+			x: -2.0d
+			y: 2.0d
 		}
 		{
-			dependencies: ["4BEBC8C2731B8ADF"]
+			dependencies: ["409AA6C2F0888A7E"]
 			icon: {
 				id: "computercraft:printer"
 			}
 			id: "41B92168B2A54508"
-			rewards: [{
-				id: "17AF41E2059524C8"
-				type: "xp"
-				xp: 20
-			}]
+			rewards: [
+				{
+					id: "17AF41E2059524C8"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "2CE3AEF152F2B82D"
@@ -119,8 +127,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 0.0d
+			x: 4.0d
+			y: -4.0d
 		}
 		{
 			dependencies: ["409AA6C2F0888A7E"]
@@ -128,11 +136,13 @@
 				id: "computercraft:pocket_computer_normal"
 			}
 			id: "775815F7418020AD"
-			rewards: [{
-				id: "4D15BE80FF8A137B"
-				type: "xp"
-				xp: 25
-			}]
+			rewards: [
+				{
+					id: "4D15BE80FF8A137B"
+					type: "xp"
+					xp: 25
+				}
+			]
 			tasks: [
 				{
 					id: "1E5A71464151EA84"
@@ -151,20 +161,25 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 2.0d
+			x: -2.0d
+			y: -2.0d
 		}
 		{
-			dependencies: ["4BEBC8C2731B8ADF"]
+			dependencies: [
+				"409AA6C2F0888A7E"
+				"377C367CC05DB02D"
+			]
 			icon: {
 				id: "computercraft:turtle_normal"
 			}
 			id: "39684F94A635440D"
-			rewards: [{
-				id: "244BD3DF716B977B"
-				type: "xp"
-				xp: 25
-			}]
+			rewards: [
+				{
+					id: "244BD3DF716B977B"
+					type: "xp"
+					xp: 25
+				}
+			]
 			tasks: [
 				{
 					id: "2BAD69978CF292B8"
@@ -176,7 +191,7 @@
 				}
 			]
 			x: 4.0d
-			y: 2.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["39684F94A635440D"]
@@ -184,11 +199,13 @@
 				id: "tfc:metal/pickaxe/red_steel"
 			}
 			id: "4F55418872871D91"
-			rewards: [{
-				id: "3781F8B9BD19F723"
-				type: "xp"
-				xp: 25
-			}]
+			rewards: [
+				{
+					id: "3781F8B9BD19F723"
+					type: "xp"
+					xp: 25
+				}
+			]
 			tasks: [
 				{
 					id: "6446A20137F59FF7"
@@ -200,7 +217,7 @@
 				}
 			]
 			x: 6.0d
-			y: 2.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["4F55418872871D91"]
@@ -208,11 +225,13 @@
 				id: "tfc:metal/pickaxe/blue_steel"
 			}
 			id: "1187AECE8EC85D73"
-			rewards: [{
-				id: "20C885B56ACDAA1F"
-				type: "xp"
-				xp: 25
-			}]
+			rewards: [
+				{
+					id: "20C885B56ACDAA1F"
+					type: "xp"
+					xp: 25
+				}
+			]
 			tasks: [
 				{
 					id: "0E44A577595E20F9"
@@ -224,7 +243,7 @@
 				}
 			]
 			x: 8.0d
-			y: 2.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["409AA6C2F0888A7E"]
@@ -232,11 +251,13 @@
 				id: "computercraft:wired_modem"
 			}
 			id: "3740D936CBA96B4B"
-			rewards: [{
-				id: "2024A826950418F6"
-				type: "xp"
-				xp: 25
-			}]
+			rewards: [
+				{
+					id: "2024A826950418F6"
+					type: "xp"
+					xp: 25
+				}
+			]
 			tasks: [
 				{
 					id: "5A18FF1FCDB73276"
@@ -263,20 +284,25 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 0.0d
+			x: 2.0d
+			y: 2.0d
 		}
 		{
-			dependencies: ["3740D936CBA96B4B"]
+			dependencies: [
+				"409AA6C2F0888A7E"
+				"6D984364DA17217D"
+			]
 			icon: {
 				id: "computercraft:wireless_modem_normal"
 			}
 			id: "6BE4ACA07E2DE824"
-			rewards: [{
-				id: "13994700355A0316"
-				type: "xp"
-				xp: 25
-			}]
+			rewards: [
+				{
+					id: "13994700355A0316"
+					type: "xp"
+					xp: 25
+				}
+			]
 			tasks: [
 				{
 					id: "0555841704C6BF0F"
@@ -295,20 +321,26 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
+			x: 4.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["3740D936CBA96B4B"]
+			dependencies: [
+				"409AA6C2F0888A7E"
+				"5F1D7876F8CE1987"
+				"40E9BDE193A5F724"
+			]
 			icon: {
 				id: "cccbridge:source_block"
 			}
 			id: "3E0317CAE60BBC15"
-			rewards: [{
-				id: "296FE3F8C8BAB93F"
-				type: "xp"
-				xp: 25
-			}]
+			rewards: [
+				{
+					id: "296FE3F8C8BAB93F"
+					type: "xp"
+					xp: 25
+				}
+			]
 			tasks: [
 				{
 					id: "3596B167B5CD1F62"
@@ -327,20 +359,25 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
+			x: 4.0d
 			y: 2.0d
 		}
 		{
-			dependencies: ["3E0317CAE60BBC15"]
+			dependencies: [
+				"2FEDCE9CA704B7D3"
+				"744E11D97FC8C487"
+			]
 			icon: {
 				id: "cccbridge:redrouter_block"
 			}
 			id: "26F65EAEE6652F74"
-			rewards: [{
-				id: "346F802614B47575"
-				type: "xp"
-				xp: 25
-			}]
+			rewards: [
+				{
+					id: "346F802614B47575"
+					type: "xp"
+					xp: 25
+				}
+			]
 			tasks: [
 				{
 					id: "3C03A1D0301A55F5"
@@ -367,20 +404,22 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
+			x: 6.0d
 			y: 2.0d
 		}
 		{
-			dependencies: ["3740D936CBA96B4B"]
+			dependencies: ["377C367CC05DB02D"]
 			icon: {
 				id: "dashpanels:control_panel"
 			}
 			id: "459EBC0125B7D699"
-			rewards: [{
-				id: "362345DD352A5381"
-				type: "xp"
-				xp: 25
-			}]
+			rewards: [
+				{
+					id: "362345DD352A5381"
+					type: "xp"
+					xp: 25
+				}
+			]
 			tasks: [
 				{
 					id: "0D58FC0B2C0A8F73"
@@ -407,7 +446,7 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
+			x: 4.0d
 			y: 4.0d
 		}
 		{
@@ -416,11 +455,13 @@
 				id: "dashpanels:cable"
 			}
 			id: "0DC04AB586E0452C"
-			rewards: [{
-				id: "0B9F3D29D3F4715A"
-				type: "xp"
-				xp: 25
-			}]
+			rewards: [
+				{
+					id: "0B9F3D29D3F4715A"
+					type: "xp"
+					xp: 25
+				}
+			]
 			tasks: [
 				{
 					id: "4682854430B4C87B"
@@ -447,7 +488,7 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
+			x: 6.0d
 			y: 4.0d
 		}
 	]

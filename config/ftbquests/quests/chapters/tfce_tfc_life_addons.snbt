@@ -14,14 +14,16 @@
 		{
 			dependencies: ["224119AD3073D53A"]
 			icon: {
-				id: "tfccanes:walking_cane"
+				id: "tfc_glass_workshop:ceramic_lens_mold"
 			}
 			id: "2D8A5D54A2805513"
-			rewards: [{
-				id: "1192D7D5D3A32C37"
-				type: "xp"
-				xp: 15
-			}]
+			rewards: [
+				{
+					id: "1192D7D5D3A32C37"
+					type: "xp"
+					xp: 15
+				}
+			]
 			tasks: [
 				{
 					id: "7D0A122381559BDD"
@@ -32,16 +34,18 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["2D8A5D54A2805513"]
+			dependencies: ["64D6A49A1AD207DE"]
 			icon: {
 				id: "tfccanes:walking_cane"
 			}
 			id: "0A54F1E6B3EB7EE2"
-			rewards: [{
-				id: "6BF85095B8A800BF"
-				type: "xp"
-				xp: 20
-			}]
+			rewards: [
+				{
+					id: "6BF85095B8A800BF"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "3BF94174F5653811"
@@ -53,19 +57,21 @@
 				}
 			]
 			x: 2.0d
-			y: 0.0d
+			y: -2.0d
 		}
 		{
-			dependencies: ["0A54F1E6B3EB7EE2"]
+			dependencies: ["5F1D7876F8CE1987"]
 			icon: {
 				id: "tfccanes:refined_walking_cane"
 			}
 			id: "1C33B030D9E6F106"
-			rewards: [{
-				id: "0E4650DC3A8A6819"
-				type: "xp"
-				xp: 20
-			}]
+			rewards: [
+				{
+					id: "0E4650DC3A8A6819"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "64A19199D90CC158"
@@ -77,19 +83,21 @@
 				}
 			]
 			x: 4.0d
-			y: 0.0d
+			y: -2.0d
 		}
 		{
-			dependencies: ["2D8A5D54A2805513"]
+			dependencies: ["07E7EF3B65528312"]
 			icon: {
 				id: "coralstfc:coral_powder"
 			}
 			id: "7245C0FEE1BB5BD7"
-			rewards: [{
-				id: "0632F1ACF0C06188"
-				type: "xp"
-				xp: 20
-			}]
+			rewards: [
+				{
+					id: "0632F1ACF0C06188"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "1E77AFFB6D8B647F"
@@ -104,16 +112,21 @@
 			y: 2.0d
 		}
 		{
-			dependencies: ["7245C0FEE1BB5BD7"]
+			dependencies: [
+				"7245C0FEE1BB5BD7"
+				"64D6A49A1AD207DE"
+			]
 			icon: {
 				id: "tfc:mortar"
 			}
 			id: "6BDEF0082542470E"
-			rewards: [{
-				id: "07C5B19EDCAA126E"
-				type: "xp"
-				xp: 20
-			}]
+			rewards: [
+				{
+					id: "07C5B19EDCAA126E"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "072D9A0E47B685AD"
@@ -125,19 +138,24 @@
 				}
 			]
 			x: 4.0d
-			y: 2.0d
+			y: 4.0d
 		}
 		{
-			dependencies: ["2D8A5D54A2805513"]
+			dependencies: [
+				"5F1D7876F8CE1987"
+				"40E9BDE193A5F724"
+			]
 			icon: {
 				id: "tfc_glass_workshop:glass_press"
 			}
 			id: "61176E91640A3E71"
-			rewards: [{
-				id: "44B6923598D16F85"
-				type: "xp"
-				xp: 25
-			}]
+			rewards: [
+				{
+					id: "44B6923598D16F85"
+					type: "xp"
+					xp: 25
+				}
+			]
 			tasks: [
 				{
 					id: "2F6EE6411B7D973B"
@@ -148,8 +166,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 2.0d
+			x: 2.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["61176E91640A3E71"]
@@ -157,11 +175,13 @@
 				id: "tfc_glass_workshop:bottle_mold"
 			}
 			id: "2435E2612EF0E39F"
-			rewards: [{
-				id: "7780720B557089EA"
-				type: "xp"
-				xp: 25
-			}]
+			rewards: [
+				{
+					id: "7780720B557089EA"
+					type: "xp"
+					xp: 25
+				}
+			]
 			tasks: [
 				{
 					id: "6C6590EAC7979763"
@@ -180,20 +200,22 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 4.0d
+			x: 4.0d
+			y: 2.0d
 		}
 		{
-			dependencies: ["61176E91640A3E71", "2435E2612EF0E39F"]
+			dependencies: ["2435E2612EF0E39F"]
 			icon: {
 				id: "tfc:lens"
 			}
 			id: "6D984364DA17217D"
-			rewards: [{
-				id: "30ED6584BA12930D"
-				type: "xp"
-				xp: 25
-			}]
+			rewards: [
+				{
+					id: "30ED6584BA12930D"
+					type: "xp"
+					xp: 25
+				}
+			]
 			tasks: [
 				{
 					id: "42E8B5F4B1B57729"
@@ -204,20 +226,22 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 4.0d
+			x: 6.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["2D8A5D54A2805513"]
+			dependencies: ["07E7EF3B65528312"]
 			icon: {
 				id: "rnr:crushed_base_course"
 			}
 			id: "23E42DD3C502756A"
-			rewards: [{
-				id: "23794D93AA31181C"
-				type: "xp"
-				xp: 20
-			}]
+			rewards: [
+				{
+					id: "23794D93AA31181C"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "41CDD75F12BBBE7C"
@@ -228,20 +252,22 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 0.0d
+			x: -2.0d
+			y: 2.0d
 		}
 		{
-			dependencies: ["2D8A5D54A2805513"]
+			dependencies: ["61DED62A69444B63"]
 			icon: {
 				id: "rnr:metal/mattock/copper"
 			}
 			id: "362BDE2AF48BE316"
-			rewards: [{
-				id: "1049004822C663EB"
-				type: "xp"
-				xp: 20
-			}]
+			rewards: [
+				{
+					id: "1049004822C663EB"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "4B29A3B49197C7AB"
@@ -252,20 +278,25 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 2.0d
+			x: -2.0d
+			y: -2.0d
 		}
 		{
-			dependencies: ["23E42DD3C502756A", "362BDE2AF48BE316"]
+			dependencies: [
+				"23E42DD3C502756A"
+				"362BDE2AF48BE316"
+			]
 			icon: {
 				id: "rnr:base_course"
 			}
 			id: "3C0B1DECB730237E"
-			rewards: [{
-				id: "79774BB88CB33FB3"
-				type: "xp"
-				xp: 25
-			}]
+			rewards: [
+				{
+					id: "79774BB88CB33FB3"
+					type: "xp"
+					xp: 25
+				}
+			]
 			tasks: [
 				{
 					id: "1D019E1D2FD142DF"
@@ -276,8 +307,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 2.0d
+			x: -4.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3C0B1DECB730237E"]
@@ -285,11 +316,13 @@
 				id: "rnr:flagstone/andesite"
 			}
 			id: "5B44B4209513C403"
-			rewards: [{
-				id: "4706F67E8520DC51"
-				type: "xp"
-				xp: 25
-			}]
+			rewards: [
+				{
+					id: "4706F67E8520DC51"
+					type: "xp"
+					xp: 25
+				}
+			]
 			tasks: [
 				{
 					id: "56D5C9448F1F3539"
@@ -300,8 +333,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 2.0d
+			x: -6.0d
+			y: 0.0d
 		}
 		{
 			dependencies: ["3C0B1DECB730237E"]
@@ -309,11 +342,13 @@
 				id: "rnr:hoggin_mix"
 			}
 			id: "5DF25FE3BDBB9B4F"
-			rewards: [{
-				id: "5DAC96E5A063489A"
-				type: "xp"
-				xp: 25
-			}]
+			rewards: [
+				{
+					id: "5DAC96E5A063489A"
+					type: "xp"
+					xp: 25
+				}
+			]
 			tasks: [
 				{
 					id: "48457EB57DF0995F"
@@ -324,20 +359,22 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 4.0d
+			x: -4.0d
+			y: 2.0d
 		}
 		{
-			dependencies: ["2D8A5D54A2805513"]
+			dependencies: ["64D6A49A1AD207DE"]
 			icon: {
 				id: "rnr:ceramic_roof_tile"
 			}
 			id: "78AC8621C52ED24B"
-			rewards: [{
-				id: "145A64F1B4DD1562"
-				type: "xp"
-				xp: 25
-			}]
+			rewards: [
+				{
+					id: "145A64F1B4DD1562"
+					type: "xp"
+					xp: 25
+				}
+			]
 			tasks: [
 				{
 					id: "43E9C5FA8CDA4AFC"
@@ -356,7 +393,7 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
+			x: 0.0d
 			y: 4.0d
 		}
 	]

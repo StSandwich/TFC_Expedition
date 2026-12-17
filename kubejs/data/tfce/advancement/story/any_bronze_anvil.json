@@ -1,0 +1,19 @@
+{
+  "criteria": {
+    "has_anvil": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "#tfce:any_bronze_anvil"
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_anvil"
+    ]
+  ]
+}

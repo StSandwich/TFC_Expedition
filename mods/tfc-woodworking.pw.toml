@@ -1,0 +1,13 @@
+name = "TFC Woodworking"
+filename = "tfcwoodwork-1.21.1-1.2.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/5p35khY3/versions/zPXq0cTK/tfcwoodwork-1.21.1-1.2.4.jar"
+hash-format = "sha512"
+hash = "72b520619fc8f911c94ceaaed10459579a12f107013c102a36896e085d040461f4e52a620c7b099e5384afa0c8cb7e69b58ac744aff8274777dc036e0191b7e6"
+
+[update]
+[update.modrinth]
+mod-id = "5p35khY3"
+version = "zPXq0cTK"

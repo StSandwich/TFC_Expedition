@@ -14,18 +14,22 @@
 		{
 			dependencies: ["474B376207838896"]
 			icon: {
-				id: "tfc:food/cooked_beef"
+				id: "tfc:jar/strawberry"
 			}
 			id: "3A05E0D3C4A8DCAE"
-			rewards: [{
-				id: "26E32F195D2AFFF1"
-				type: "xp"
-				xp: 15
-			}]
+			rewards: [
+				{
+					id: "26E32F195D2AFFF1"
+					type: "xp"
+					xp: 15
+				}
+			]
 			tasks: [
 				{
+					advancement: "tfc:story/preserves"
+					criterion: ""
 					id: "42DA7C24F2E1E4AF"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: 0.0d
@@ -37,11 +41,13 @@
 				id: "minecraft:glass_bottle"
 			}
 			id: "069087591D125691"
-			rewards: [{
-				id: "01F9A93C0D76CF14"
-				type: "xp"
-				xp: 20
-			}]
+			rewards: [
+				{
+					id: "01F9A93C0D76CF14"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "25698A65EB93AFE3"
@@ -61,19 +67,25 @@
 				id: "tfc:wood/barrel/oak"
 			}
 			id: "13E1F0E354E19CFD"
-			rewards: [{
-				id: "2015A529198E7304"
-				type: "xp"
-				xp: 15
-			}]
+			rewards: [
+				{
+					id: "2015A529198E7304"
+					type: "xp"
+					xp: 15
+				}
+			]
 			tasks: [
 				{
 					id: "48F574710D07736B"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "tfc:wood/barrel/oak"
+					}
+					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 0.0d
+			x: 2.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["3A05E0D3C4A8DCAE"]
@@ -81,11 +93,13 @@
 				id: "firmalife:drying_mat"
 			}
 			id: "097A0E31C3C296DC"
-			rewards: [{
-				id: "6806475DE288C2B9"
-				type: "xp"
-				xp: 20
-			}]
+			rewards: [
+				{
+					id: "6806475DE288C2B9"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "47F562FAF18E46C2"
@@ -96,7 +110,7 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
+			x: -2.0d
 			y: 0.0d
 		}
 		{
@@ -105,11 +119,13 @@
 				id: "firmalife:cheddar_wheel"
 			}
 			id: "1DEC777BC800229B"
-			rewards: [{
-				id: "154BC26904741850"
-				type: "xp"
-				xp: 25
-			}]
+			rewards: [
+				{
+					id: "154BC26904741850"
+					type: "xp"
+					xp: 25
+				}
+			]
 			tasks: [
 				{
 					id: "3FCE5FFC889A94FF"
@@ -120,20 +136,25 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 0.0d
+			x: 2.0d
+			y: -6.0d
 		}
 		{
-			dependencies: ["3A05E0D3C4A8DCAE"]
+			dependencies: [
+				"3A05E0D3C4A8DCAE"
+				"6B5F3F969933F2A4"
+			]
 			icon: {
 				id: "firmalife:sealed_bricks"
 			}
 			id: "223A77DA6AD3D9F6"
-			rewards: [{
-				id: "3071FADDD67AE485"
-				type: "xp"
-				xp: 25
-			}]
+			rewards: [
+				{
+					id: "3071FADDD67AE485"
+					type: "xp"
+					xp: 25
+				}
+			]
 			tasks: [
 				{
 					id: "3426EEB41A6E8044"
@@ -144,8 +165,8 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 0.0d
+			x: 2.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["223A77DA6AD3D9F6"]
@@ -153,11 +174,13 @@
 				id: "firmalife:empty_olivine_wine_bottle"
 			}
 			id: "7192FB718A918705"
-			rewards: [{
-				id: "73A3C85ECF434120"
-				type: "xp"
-				xp: 25
-			}]
+			rewards: [
+				{
+					id: "73A3C85ECF434120"
+					type: "xp"
+					xp: 25
+				}
+			]
 			tasks: [
 				{
 					id: "2531A0EED448A465"
@@ -168,8 +191,8 @@
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: 0.0d
+			x: 4.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["5404FE37FE83F637"]
@@ -177,11 +200,13 @@
 				id: "firmalife:beeswax"
 			}
 			id: "6B5F3F969933F2A4"
-			rewards: [{
-				id: "339D64193DC7A928"
-				type: "xp"
-				xp: 20
-			}]
+			rewards: [
+				{
+					id: "339D64193DC7A928"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "66173A50EB923367"
@@ -192,60 +217,77 @@
 					type: "item"
 				}
 			]
-			x: 14.0d
-			y: 0.0d
+			x: 12.0d
+			y: 6.0d
 		}
 		{
-			dependencies: ["3A05E0D3C4A8DCAE"]
+			dependencies: ["13E1F0E354E19CFD"]
 			icon: {
-				id: "tfcagedalcohol:bucket/aged_cider"
+				id: "tfc:wood/barrel/oak"
 			}
 			id: "1A1AEB5F353B9F8A"
-			rewards: [{
-				id: "67DA8A9AB0F5867E"
-				type: "xp"
-				xp: 15
-			}]
+			rewards: [
+				{
+					id: "67DA8A9AB0F5867E"
+					type: "xp"
+					xp: 15
+				}
+			]
 			tasks: [
 				{
 					id: "49DDB825CA96A37D"
-					type: "checkmark"
+					item: {
+						count: 2
+						id: "tfc:wood/barrel/oak"
+					}
+					type: "item"
 				}
 			]
-			x: 16.0d
-			y: 0.0d
+			x: -2.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["3A05E0D3C4A8DCAE"]
 			icon: {
-				id: "jammies:aluminium_lid"
+				id: "tfc:jar_lid"
 			}
 			id: "034AC97B50CE3470"
-			rewards: [{
-				id: "00E7090D7557F205"
-				type: "xp"
-				xp: 15
-			}]
+			rewards: [
+				{
+					id: "00E7090D7557F205"
+					type: "xp"
+					xp: 15
+				}
+			]
 			tasks: [
 				{
 					id: "45EA9A44CD2603BF"
-					type: "checkmark"
+					item: {
+						count: 1
+						id: "tfc:jar_lid"
+					}
+					type: "item"
 				}
 			]
-			x: 18.0d
-			y: 0.0d
+			x: -2.0d
+			y: -2.0d
 		}
 		{
-			dependencies: ["474B376207838896"]
+			dependencies: [
+				"40E9BDE193A5F724"
+				"61DED62A69444B63"
+			]
 			icon: {
 				id: "castirongrill:cast_iron_grill"
 			}
 			id: "4F6162B1ABFD105A"
-			rewards: [{
-				id: "7A1C21A6527A2FA1"
-				type: "xp"
-				xp: 45
-			}]
+			rewards: [
+				{
+					id: "7A1C21A6527A2FA1"
+					type: "xp"
+					xp: 45
+				}
+			]
 			tasks: [
 				{
 					id: "4487B09CD7753B9D"
@@ -257,19 +299,21 @@
 				}
 			]
 			x: 0.0d
-			y: 3.0d
+			y: 6.0d
 		}
 		{
-			dependencies: ["4F6162B1ABFD105A"]
+			dependencies: ["13E1F0E354E19CFD"]
 			icon: {
 				id: "kubastfca:pemmican"
 			}
 			id: "6896214F1815E511"
-			rewards: [{
-				id: "7EEFC011F72A880C"
-				type: "xp"
-				xp: 50
-			}]
+			rewards: [
+				{
+					id: "7EEFC011F72A880C"
+					type: "xp"
+					xp: 50
+				}
+			]
 			tasks: [
 				{
 					id: "66317A4B6F520D3D"
@@ -281,19 +325,21 @@
 				}
 			]
 			x: 2.0d
-			y: 3.0d
+			y: 6.0d
 		}
 		{
-			dependencies: ["6896214F1815E511"]
+			dependencies: ["069087591D125691"]
 			icon: {
 				id: "tfc_cans:salted_meat_jar"
 			}
 			id: "7499AF96017A1D1C"
-			rewards: [{
-				id: "114298D7EF09E7C5"
-				type: "xp"
-				xp: 45
-			}]
+			rewards: [
+				{
+					id: "114298D7EF09E7C5"
+					type: "xp"
+					xp: 45
+				}
+			]
 			tasks: [
 				{
 					id: "467C489B713FE00E"
@@ -305,19 +351,21 @@
 				}
 			]
 			x: 4.0d
-			y: 3.0d
+			y: 6.0d
 		}
 		{
-			dependencies: ["7499AF96017A1D1C"]
+			dependencies: ["069087591D125691"]
 			icon: {
 				id: "tfc_cans:candied_fruit_jar"
 			}
 			id: "162991D25F21C8DE"
-			rewards: [{
-				id: "337DFC21FA1B73AB"
-				type: "xp"
-				xp: 40
-			}]
+			rewards: [
+				{
+					id: "337DFC21FA1B73AB"
+					type: "xp"
+					xp: 40
+				}
+			]
 			tasks: [
 				{
 					id: "4F8E18B609AFBC94"
@@ -329,19 +377,24 @@
 				}
 			]
 			x: 6.0d
-			y: 3.0d
+			y: 6.0d
 		}
 		{
-			dependencies: ["162991D25F21C8DE"]
+			dependencies: [
+				"069087591D125691"
+				"6B5F3F969933F2A4"
+			]
 			icon: {
 				id: "firmalife:jar/honey"
 			}
 			id: "08FFB6B5E26487C4"
-			rewards: [{
-				id: "7DBA7754E2BB411F"
-				type: "xp"
-				xp: 40
-			}]
+			rewards: [
+				{
+					id: "7DBA7754E2BB411F"
+					type: "xp"
+					xp: 40
+				}
+			]
 			tasks: [
 				{
 					id: "746D02C3CA07470B"
@@ -353,7 +406,7 @@
 				}
 			]
 			x: 8.0d
-			y: 3.0d
+			y: 6.0d
 		}
 		{
 			dependencies: ["13E1F0E354E19CFD"]
@@ -361,31 +414,40 @@
 				id: "tfc:food/cooked_pork"
 			}
 			id: "02E6393CA6F8E6DB"
-			rewards: [{
-				id: "7B083FACD8AB8F1B"
-				type: "xp"
-				xp: 20
-			}]
+			rewards: [
+				{
+					id: "7B083FACD8AB8F1B"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
+					advancement: "firmalife:story/smoker"
+					criterion: ""
 					id: "3A82C746BC113167"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: 4.0d
-			y: 6.0d
+			y: -2.0d
 		}
 		{
-			dependencies: ["5933213F7D939B9A"]
+			dependencies: [
+				"5933213F7D939B9A"
+				"13E1F0E354E19CFD"
+			]
 			icon: {
 				id: "firmalife:food/milk_curd"
 			}
 			id: "3E8843C52B06F5ED"
-			rewards: [{
-				id: "59250065536DF220"
-				type: "xp"
-				xp: 20
-			}]
+			rewards: [
+				{
+					id: "59250065536DF220"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "6F47547E7DD84369"
@@ -396,20 +458,22 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 6.0d
+			x: 0.0d
+			y: -6.0d
 		}
 		{
-			dependencies: ["08FFB6B5E26487C4"]
+			dependencies: ["64D6A49A1AD207DE"]
 			icon: {
 				id: "firmalife:beehive"
 			}
 			id: "5404FE37FE83F637"
-			rewards: [{
-				id: "0EAE2F8728F08757"
-				type: "xp"
-				xp: 20
-			}]
+			rewards: [
+				{
+					id: "0EAE2F8728F08757"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "3F8492BB3553694A"
@@ -420,8 +484,8 @@
 					type: "item"
 				}
 			]
-			x: 14.0d
-			y: 3.0d
+			x: 10.0d
+			y: 6.0d
 		}
 	]
 }

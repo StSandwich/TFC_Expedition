@@ -1,0 +1,13 @@
+name = "TFC Lumberjack"
+filename = "tfc-lumberjack-1.21.1-neoforge-1.0.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/MonWgf7D/versions/YYvJAZmv/tfc-lumberjack-1.21.1-neoforge-1.0.4.jar"
+hash-format = "sha512"
+hash = "5be330a0e6ba885cef15e5dabe181a92ca484b9061f88970f37c25227bada3e76c1a9489c4e534a4c22444233c7149460bfbd899d8c544359e3a2f503bf4d587"
+
+[update]
+[update.modrinth]
+mod-id = "MonWgf7D"
+version = "YYvJAZmv"

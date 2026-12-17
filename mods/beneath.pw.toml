@@ -1,0 +1,13 @@
+name = "Beneath"
+filename = "Beneath-NeoForge-1.21.1-2.0.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/6VieRZiz/versions/oZpTimLy/Beneath-NeoForge-1.21.1-2.0.5.jar"
+hash-format = "sha512"
+hash = "185880c9e91ead655d3b2526eb858da5db96befacf51fe1ed8e3019a8fb167acc9e143fbe580af846a6ec4998e5d845ecba48dc515858ed817dcf7ab5f119d3e"
+
+[update]
+[update.modrinth]
+mod-id = "6VieRZiz"
+version = "oZpTimLy"

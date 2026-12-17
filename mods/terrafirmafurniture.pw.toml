@@ -1,0 +1,13 @@
+name = "TerraFirmaFurniture"
+filename = "tff-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yPjjetym/versions/7EKXiyL1/tff-1.1.0.jar"
+hash-format = "sha512"
+hash = "406050fbff88dad0f75ad9696b81655f2843f7bd44e3704ab4eadc664079a6904cf9cddbf2625f72a63f7c7eeebaf3cc12830da3ca3f8cebf08fce85e31abf32"
+
+[update]
+[update.modrinth]
+mod-id = "yPjjetym"
+version = "7EKXiyL1"

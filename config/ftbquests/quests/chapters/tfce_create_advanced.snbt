@@ -12,16 +12,18 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["3609CB6E868B72A7"]
+			dependencies: ["4A1C27AC51678800"]
 			icon: {
-				id: "create:crushing_wheel"
+				id: "create:wrench"
 			}
 			id: "77DD1268E5AD694D"
-			rewards: [{
-				id: "2E36811F10150C13"
-				type: "xp"
-				xp: 15
-			}]
+			rewards: [
+				{
+					id: "2E36811F10150C13"
+					type: "xp"
+					xp: 15
+				}
+			]
 			tasks: [
 				{
 					id: "16FE39E8A5398E0B"
@@ -32,16 +34,21 @@
 			y: 0.0d
 		}
 		{
-			dependencies: ["77DD1268E5AD694D"]
+			dependencies: [
+				"77DD1268E5AD694D"
+				"5F1D7876F8CE1987"
+			]
 			icon: {
 				id: "create:fluid_pipe"
 			}
 			id: "0C269122993B9050"
-			rewards: [{
-				id: "046883351BCBADB5"
-				type: "xp"
-				xp: 20
-			}]
+			rewards: [
+				{
+					id: "046883351BCBADB5"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "751909FE0791C322"
@@ -61,11 +68,13 @@
 				id: "create:fluid_tank"
 			}
 			id: "5FBADF38034CD80F"
-			rewards: [{
-				id: "693AAF15DBABFDD5"
-				type: "xp"
-				xp: 20
-			}]
+			rewards: [
+				{
+					id: "693AAF15DBABFDD5"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "04BC104BEE2AF93D"
@@ -85,19 +94,24 @@
 				}
 			]
 			x: 4.0d
-			y: 0.0d
+			y: -2.0d
 		}
 		{
-			dependencies: ["0C269122993B9050"]
+			dependencies: [
+				"5A954EDC3D3F8588"
+				"5F1D7876F8CE1987"
+			]
 			icon: {
 				id: "create:mechanical_mixer"
 			}
 			id: "347A6A87E72C7A9B"
-			rewards: [{
-				id: "24C41F7E2B13BF9F"
-				type: "xp"
-				xp: 25
-			}]
+			rewards: [
+				{
+					id: "24C41F7E2B13BF9F"
+					type: "xp"
+					xp: 25
+				}
+			]
 			tasks: [
 				{
 					id: "6401A83450414C86"
@@ -117,19 +131,24 @@
 				}
 			]
 			x: 4.0d
-			y: 2.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["0C269122993B9050"]
+			dependencies: [
+				"5A954EDC3D3F8588"
+				"5F1D7876F8CE1987"
+			]
 			icon: {
 				id: "create:item_drain"
 			}
 			id: "5D4029C8B0009F34"
-			rewards: [{
-				id: "299AB118366D3680"
-				type: "xp"
-				xp: 20
-			}]
+			rewards: [
+				{
+					id: "299AB118366D3680"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "2A894DB57073F5FD"
@@ -148,20 +167,25 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
+			x: 4.0d
 			y: 2.0d
 		}
 		{
-			dependencies: ["347A6A87E72C7A9B"]
+			dependencies: [
+				"347A6A87E72C7A9B"
+				"359A0766728DABBC"
+			]
 			icon: {
 				id: "create:millstone"
 			}
 			id: "50D3FBC89E62F5E0"
-			rewards: [{
-				id: "11A5975298610A88"
-				type: "xp"
-				xp: 25
-			}]
+			rewards: [
+				{
+					id: "11A5975298610A88"
+					type: "xp"
+					xp: 25
+				}
+			]
 			tasks: [
 				{
 					id: "589A26E9B4965A12"
@@ -181,19 +205,24 @@
 				}
 			]
 			x: 6.0d
-			y: 2.0d
+			y: 0.0d
 		}
 		{
-			dependencies: ["50D3FBC89E62F5E0"]
+			dependencies: [
+				"63A6450D9EEC3C9D"
+				"5A954EDC3D3F8588"
+			]
 			icon: {
 				id: "create:mechanical_drill"
 			}
 			id: "27AE1C7B27A282E3"
-			rewards: [{
-				id: "19D8C819D495CD97"
-				type: "xp"
-				xp: 25
-			}]
+			rewards: [
+				{
+					id: "19D8C819D495CD97"
+					type: "xp"
+					xp: 25
+				}
+			]
 			tasks: [
 				{
 					id: "7283B644F80A3693"
@@ -221,19 +250,25 @@
 				}
 			]
 			x: 8.0d
-			y: 2.0d
+			y: -2.0d
 		}
 		{
-			dependencies: ["27AE1C7B27A282E3"]
+			dependencies: [
+				"5A954EDC3D3F8588"
+				"4A1C27AC51678800"
+				"5F1D7876F8CE1987"
+			]
 			icon: {
 				id: "create:mechanical_bearing"
 			}
 			id: "6B3CE9B7C55F3A7C"
-			rewards: [{
-				id: "06EFB060788F9955"
-				type: "xp"
-				xp: 25
-			}]
+			rewards: [
+				{
+					id: "06EFB060788F9955"
+					type: "xp"
+					xp: 25
+				}
+			]
 			tasks: [
 				{
 					id: "71EF9D71329E8566"
@@ -260,20 +295,26 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 4.0d
+			x: 10.0d
+			y: -2.0d
 		}
 		{
-			dependencies: ["6B3CE9B7C55F3A7C"]
+			dependencies: [
+				"5A954EDC3D3F8588"
+				"57EE2C36443B6356"
+				"5F1D7876F8CE1987"
+			]
 			icon: {
 				id: "create:rope_pulley"
 			}
 			id: "3523D7CDA1309392"
-			rewards: [{
-				id: "145D7C4D284287F1"
-				type: "xp"
-				xp: 25
-			}]
+			rewards: [
+				{
+					id: "145D7C4D284287F1"
+					type: "xp"
+					xp: 25
+				}
+			]
 			tasks: [
 				{
 					id: "42A5FFF9D0078566"
@@ -300,20 +341,25 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 4.0d
+			x: 12.0d
+			y: -2.0d
 		}
 		{
-			dependencies: ["3523D7CDA1309392"]
+			dependencies: [
+				"65A2FF791FD3945D"
+				"50D3FBC89E62F5E0"
+			]
 			icon: {
 				id: "create:track_station"
 			}
 			id: "7EC4EC69FBE99895"
-			rewards: [{
-				id: "456654C862F7DB84"
-				type: "xp"
-				xp: 30
-			}]
+			rewards: [
+				{
+					id: "456654C862F7DB84"
+					type: "xp"
+					xp: 30
+				}
+			]
 			tasks: [
 				{
 					id: "7489F2C8C91AE05C"
@@ -340,8 +386,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 4.0d
+			x: 14.0d
+			y: -2.0d
 		}
 		{
 			dependencies: ["7EC4EC69FBE99895"]
@@ -349,11 +395,13 @@
 				id: "create:schedule"
 			}
 			id: "3ED12FCB54217213"
-			rewards: [{
-				id: "08B605EDF5F9B51C"
-				type: "xp"
-				xp: 25
-			}]
+			rewards: [
+				{
+					id: "08B605EDF5F9B51C"
+					type: "xp"
+					xp: 25
+				}
+			]
 			tasks: [
 				{
 					id: "6695BF81F08CAFEF"
@@ -380,20 +428,25 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 4.0d
+			x: 16.0d
+			y: -2.0d
 		}
 		{
-			dependencies: ["50D3FBC89E62F5E0"]
+			dependencies: [
+				"5A954EDC3D3F8588"
+				"7D5FB2F508507158"
+			]
 			icon: {
 				id: "create:belt_connector"
 			}
 			id: "144D107B7F62BAEF"
-			rewards: [{
-				id: "30BA4692CDD47800"
-				type: "xp"
-				xp: 25
-			}]
+			rewards: [
+				{
+					id: "30BA4692CDD47800"
+					type: "xp"
+					xp: 25
+				}
+			]
 			tasks: [
 				{
 					id: "6128B279CBBB69EE"
@@ -420,20 +473,25 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 6.0d
+			x: 8.0d
+			y: 2.0d
 		}
 		{
-			dependencies: ["144D107B7F62BAEF"]
+			dependencies: [
+				"10A1BCF6841949B8"
+				"7D5FB2F508507158"
+			]
 			icon: {
 				id: "create:item_vault"
 			}
 			id: "0208C8ACE2BEA666"
-			rewards: [{
-				id: "6F45BCD266BA17D9"
-				type: "xp"
-				xp: 25
-			}]
+			rewards: [
+				{
+					id: "6F45BCD266BA17D9"
+					type: "xp"
+					xp: 25
+				}
+			]
 			tasks: [
 				{
 					id: "7254D5F4D94D1C2C"
@@ -460,20 +518,25 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 6.0d
+			x: 10.0d
+			y: 2.0d
 		}
 		{
-			dependencies: ["0208C8ACE2BEA666"]
+			dependencies: [
+				"7D5FB2F508507158"
+				"57EE2C36443B6356"
+			]
 			icon: {
 				id: "create:brass_tunnel"
 			}
 			id: "0D91C86F2DFF06B6"
-			rewards: [{
-				id: "362105C2F387E764"
-				type: "xp"
-				xp: 25
-			}]
+			rewards: [
+				{
+					id: "362105C2F387E764"
+					type: "xp"
+					xp: 25
+				}
+			]
 			tasks: [
 				{
 					id: "23E1C21FB2E53940"
@@ -500,20 +563,26 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 6.0d
+			x: 12.0d
+			y: 2.0d
 		}
 		{
-			dependencies: ["0D91C86F2DFF06B6"]
+			dependencies: [
+				"7D5FB2F508507158"
+				"57EE2C36443B6356"
+				"5A954EDC3D3F8588"
+			]
 			icon: {
 				id: "create:display_board"
 			}
 			id: "48DA69825EF251BD"
-			rewards: [{
-				id: "75556F3F08BC60A1"
-				type: "xp"
-				xp: 25
-			}]
+			rewards: [
+				{
+					id: "75556F3F08BC60A1"
+					type: "xp"
+					xp: 25
+				}
+			]
 			tasks: [
 				{
 					id: "72BFEDCF47D04979"
@@ -548,20 +617,25 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 6.0d
+			x: 14.0d
+			y: 2.0d
 		}
 		{
-			dependencies: ["0208C8ACE2BEA666"]
+			dependencies: [
+				"0208C8ACE2BEA666"
+				"65A2FF791FD3945D"
+			]
 			icon: {
 				id: "create:packager"
 			}
 			id: "31FA959625F112AE"
-			rewards: [{
-				id: "6473B9BE2B0BFA3F"
-				type: "xp"
-				xp: 25
-			}]
+			rewards: [
+				{
+					id: "6473B9BE2B0BFA3F"
+					type: "xp"
+					xp: 25
+				}
+			]
 			tasks: [
 				{
 					id: "37ABEA2CA701E24C"
@@ -580,20 +654,22 @@
 					type: "item"
 				}
 			]
-			x: 10.0d
-			y: 6.0d
+			x: 12.0d
+			y: 4.0d
 		}
 		{
-			dependencies: ["77DD1268E5AD694D"]
+			dependencies: ["65A2FF791FD3945D"]
 			icon: {
 				id: "create:schematicannon"
 			}
 			id: "118F92FBFE242024"
-			rewards: [{
-				id: "7DDDB111D0C1D5B7"
-				type: "xp"
-				xp: 25
-			}]
+			rewards: [
+				{
+					id: "7DDDB111D0C1D5B7"
+					type: "xp"
+					xp: 25
+				}
+			]
 			tasks: [
 				{
 					id: "6CBF7CCC27447B88"
@@ -612,7 +688,7 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
+			x: 2.0d
 			y: 4.0d
 		}
 	]

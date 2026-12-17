@@ -1,0 +1,30 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "immersiveengineering"
+    }
+  ],
+  "type": "immersiveengineering:sawmill",
+  "secondaryOutputs": [
+    {
+      "item": "tfc_lumberjack:sawdust"
+    },
+    {
+      "item": "tfc_lumberjack:sawdust"
+    }
+  ],
+  "result": {
+    "id": "tfc:wood/support/spruce",
+    "count": 4
+  },
+  "energy": 1600,
+  "input": [
+    {
+      "item": "tfc:wood/stripped_log/spruce"
+    },
+    {
+      "item": "tfc:wood/stripped_wood/spruce"
+    }
+  ]
+}

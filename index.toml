@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/carryon-common.toml"
+hash = "6442a517c013d9309defe922c64a69f535a71834e55496fe018f1bbec8842dcc"
+
+[[files]]
 file = "config/coldsweat/main.toml"
 hash = "b2b898aa08952e4821ef9dabc9da84355f20acd849aa40d35f16688ff0c1975b"
 
@@ -10,55 +14,55 @@ hash = "e8b779ca0ee236524579659793e6f399380ec408b9d4ab2387b20323cda72f59"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tfce_cold_sweat.snbt"
-hash = "180e78fa64eba7081cabbf9096d588bf2a31a1c835e250bad957332fedc9a29c"
+hash = "16c17681eb6245388084b6f66ac203b60a62de3d03e5d6cc99d1b2923a3f3835"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tfce_computercraft.snbt"
-hash = "89fef183588ef7d007c7c937d4672160427899d0677f66910eed5720c7d88a3f"
+hash = "fec6d384c9a68a0a26cc72032c936a1a69a6474c70150135c8335064e960416f"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tfce_create_addons.snbt"
-hash = "0fa7312d5b7890f395302f4c2844b1e6ebbef5c919140b086d938a853221ccbd"
+hash = "5e97c4648a890ac59367f030b2461231d0e9a248805281bdc278cc3c556b7d7a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tfce_create_advanced.snbt"
-hash = "a12442d141e5eb5f48b91acdc146c81f03e635292c5f8aed91f51a342033e6db"
+hash = "81ab0926a766b62625d8be2d5a0dad110faa9e0d19136341c02042d8194b33fe"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tfce_create_start.snbt"
-hash = "91e5f8d4f34b964d46420847cc3d11790b99d8ddde6e35fb1fe64ff7047b745e"
+hash = "038349cebefbe14024345e706bfe8589751c0d94e10e7285972a6612458bb5dc"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tfce_environment.snbt"
-hash = "e7ddd98d47b52ddf295658a8ab323b3b003565a56633a96573308169aa825187"
+hash = "6e2a8cacb6d173f4f5ad50ab58beda784814f9c83829c4c204767def7f8e6a3a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tfce_guide_start.snbt"
-hash = "1fa8311f1a8bcc1ceb145f4c8643a7bad294ae9eeed7837668079f07ecc55e25"
+hash = "9cce1ce4e0312716d954ea38c7d4d0bab878ec8ea2537df4a3c7741cb6563c5b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tfce_ie_start.snbt"
-hash = "806e6750c79d3d2c036a099d3a0650209dcc7f2459a7a93af484dab944b8af71"
+hash = "1a9d3e680cb265b5656ea15d4caee41269b344ffa9daac85a413d3edf41207ea"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tfce_life_food.snbt"
-hash = "5a3672e597b3b5db5ecc0ac17b170cdb2efb211f3166c2b1fb70683f1fe30599"
+hash = "2ecb7c5db77760937d826a91dd26bc7bd266d09e9e7ee2d02231221ad7b1e09c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tfce_life_preserve.snbt"
-hash = "a0c8451d13fad14091f4ebe54a39323dde6fed15301e1a5f746e2a574466db18"
+hash = "ac3d8b172a8d6b2b1dc1c91d69055f7f81854b83bd413692fea1ed02635f4792"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tfce_tfc_life_addons.snbt"
-hash = "bccd4215c5026b0d1d22f6dda3b4d084b2883304e463d7bef04c52d51fd3358b"
+hash = "5279485b1e9adfc53e0e1fb3ae9889677ef6abfea7e14bb55b97a268b54b192b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tfce_tfc_start.snbt"
-hash = "b3f90c95c791ef9496025b0b9c66e65aeacbeae6ff47a9fa6a11e1047ba6a725"
+hash = "4a423bcf2d21750b21fc37988f68ab4899a600cd72ec42091c0c49685247f9c6"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tfce_tfc_tech_addons.snbt"
-hash = "2699b3419e65f980ab521fcbe63e9e21f302115482a98461158f92e1678bbe9e"
+hash = "edf8d2a314b1bcea7c3fe36f003dd50f2a631756398cb93a366714498626786e"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
@@ -66,15 +70,11 @@ hash = "da77e416b557850f5cb1ab68d71de78f9fbc3cf3845e50cdb4dba3a8164f6e7f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "617bb136005bafde2ac57a7a0a6b4f7ae2c91d19c2191c85b12a49369e2bad2e"
+hash = "aa9fec64a2e3fd7260d84682e1fb246ab0b5bfc61cebce60b0837eb931713446"
 
 [[files]]
 file = "config/ftbquests/quests/lang/zh_cn.snbt"
-hash = "ecb1683b813f544a674ed8c5602321addf6ddcf2287485ea85d99deebfe9716e"
-
-[[files]]
-file = "defaultconfigs/carryon-common.toml"
-hash = "4e61b0635c7b0455e7ad783e5633c4281268c3b09530747e4fc6bee1638b2e58"
+hash = "a7eee527113859aa61c45f866a960d169d5d98317395d1fa37e2ab051f9a3e33"
 
 [[files]]
 file = "kubejs/assets/tfce/lang/en_us.json"
@@ -127,6 +127,10 @@ hash = "e2108bdf46d7de22b0434f5d62d22c58723f553761dfe1be868f05a332467be1"
 [[files]]
 file = "kubejs/data/c/tags/item/tools/sharp.json"
 hash = "de3b8e7edb2d962c28db33642be5065c674c6e770cb8422a9c4d1cda944a510a"
+
+[[files]]
+file = "kubejs/data/carryon/tags/entity_type/entity_whitelist.json"
+hash = "28ef7a0243306dd6a157c602067b43f56d55adb67d90a9d060536ffe48594dcd"
 
 [[files]]
 file = "kubejs/data/cold_sweat/recipe/compat/create/waterskin_filling.json"
@@ -285,6 +289,10 @@ file = "kubejs/data/farmersdelight/recipe/pie_crust_with_pie_dough.json"
 hash = "92fcb14d6f981f75aad9252222b2b2b8a6f43ba89d1cc5c82779fdb01f309754"
 
 [[files]]
+file = "kubejs/data/textile/curios/entities/textile_slots.json"
+hash = "b608a57faebeac2a13dcbe6859595445cc828489fd7628c7e7f411ffa1a1c2d7"
+
+[[files]]
 file = "kubejs/data/tfc/loot_table/blocks/rock/magma/andesite.json"
 hash = "4935b0fad74b34b1f2b8071181de0cab441adb12408bad319ad3f4edbd3092a5"
 
@@ -311,6 +319,22 @@ hash = "42e5f58f1e804e645a2b60e04cffd5a4cfb1737687c7bfc4fa9f6350bafbd680"
 [[files]]
 file = "kubejs/data/tfc/loot_table/blocks/rock/magma/rhyolite.json"
 hash = "228f5c6c633b471fa07320829360226e6d71f7a7f82d697f9f66281572821f22"
+
+[[files]]
+file = "kubejs/data/tfc/tags/block/support_beams.json"
+hash = "d560df864d05f968c72c29cd07da554e3d3d0dd7d28b744978704f8236b1ac5f"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/blue_steel/nugget.json"
+hash = "ef33bb1ffa22131774f4d36e1ee3920fff95a1b7a26fb5c117a5845bd0663650"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/brass/nugget.json"
+hash = "74c7e77e7089dfcf1acf4b185203f387303397491df304d5fb88a832e9cb527d"
+
+[[files]]
+file = "kubejs/data/tfc_lumberjack/recipe/compat/immersiveengineering/sawmill/support/spruce.json"
+hash = "e743a9342eb170d8d369189d9913ea94b9ec125a499af4c3aee517a621739091"
 
 [[files]]
 file = "kubejs/data/tfc_more_coal/recipe/mineral/bituminous_coal.json"
@@ -367,6 +391,102 @@ hash = "997d3dbd01682c69079cd8db0ecb5ae8a80b951882d13b1820b067b48f8e8e26"
 [[files]]
 file = "kubejs/data/tfce/tfc/item_heat/andesite_alloy.json"
 hash = "642faf20b038feaadb9893924a29e773290042fe1d5932afdfee7a073e356185"
+
+[[files]]
+file = "kubejs/data/tfce/tfc/support/steel_scaffolding.json"
+hash = "629c03bb99a03f4c2d7d49b03df8dccd19dc01c45b958340374512df2ae27a3a"
+
+[[files]]
+file = "kubejs/data/tfcsuperhammer/recipe/heating/wrought_iron_superhammer_head.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/tfcsuperhammer/recipe/heating/wrought_iron_supershovel_head.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/tfcthings/recipe/anvil/crown/platinum_empty.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/tfcthings/recipe/crafting/crown/gold_agate.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/tfcthings/recipe/crafting/crown/gold_beryl.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/tfcthings/recipe/crafting/crown/gold_garnet.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/tfcthings/recipe/crafting/crown/gold_jade.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/tfcthings/recipe/crafting/crown/gold_jasper.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/tfcthings/recipe/crafting/crown/gold_tourmaline.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/tfcthings/recipe/crafting/crown/platinum_agate.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/tfcthings/recipe/crafting/crown/platinum_amethyst.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/tfcthings/recipe/crafting/crown/platinum_beryl.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/tfcthings/recipe/crafting/crown/platinum_diamond.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/tfcthings/recipe/crafting/crown/platinum_emerald.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/tfcthings/recipe/crafting/crown/platinum_garnet.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/tfcthings/recipe/crafting/crown/platinum_jade.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/tfcthings/recipe/crafting/crown/platinum_jasper.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/tfcthings/recipe/crafting/crown/platinum_opal.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/tfcthings/recipe/crafting/crown/platinum_ruby.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/tfcthings/recipe/crafting/crown/platinum_sapphire.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/tfcthings/recipe/crafting/crown/platinum_topaz.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/tfcthings/recipe/crafting/crown/platinum_tourmaline.json"
+hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/tfcthings/recipe/crafting/sling_ammo_fire.json"
+hash = "08ebc10924dbd5d066f61e048a582ab078f9f88d3850e3e17fa592d06a0be64b"
 
 [[files]]
 file = "kubejs/server_scripts/00_bootstrap.js"
@@ -442,7 +562,7 @@ hash = "e4b8497213ea3859bcea635d08c88fa7f4295ae46b3fb55ecb517b282707ac3e"
 
 [[files]]
 file = "kubejs/server_scripts/tags/item.js"
-hash = "9abc6046494db14f6252e8a11415b522403c90cbfa1cfbae908ca0304a4882fc"
+hash = "deeefb8ffde68106946383b23a708f6956a7603c9372639eedbcba168db4f1a2"
 
 [[files]]
 file = "kubejs/startup_scripts/00_bootstrap.js"
@@ -451,6 +571,11 @@ hash = "35f5640657f18ec7d26fb28a347523971de0e71ff8bcb48732834322dce5a0c3"
 [[files]]
 file = "kubejs/startup_scripts/registry/fluids.js"
 hash = "506e825f454207d02f05603a19ae99c9ec01ed9733389eca35acdbbe2c14cf29"
+
+[[files]]
+file = "mods/a-handful-of-acorns.pw.toml"
+hash = "59ab8705df3f1e60a5093ed96670f1eafce6e76734447dda5d227a4c147a3b10"
+metafile = true
 
 [[files]]
 file = "mods/advanced-tfc-tech-unofficial.pw.toml"
@@ -475,6 +600,11 @@ metafile = true
 [[files]]
 file = "mods/barrels-2012.pw.toml"
 hash = "11bf26e24ae18d9161d889a5ad0c6fceddd01ff9b44605021cab251fd8c2c573"
+metafile = true
+
+[[files]]
+file = "mods/beneath.pw.toml"
+hash = "6c553aac880b6ae0fea89770de5e4c63175d14ca4a92cdd0a564007fbfb6aebe"
 metafile = true
 
 [[files]]
@@ -594,7 +724,7 @@ metafile = true
 
 [[files]]
 file = "mods/createbetterfps.pw.toml"
-hash = "b48d7a05a72aafa2cf84933cbfe89777e7d64d73c919380a6ae1984f15192736"
+hash = "fc8bd339da642f099cf0c964940e9b69d0059440f0ccd925e800179326b659a8"
 metafile = true
 
 [[files]]
@@ -678,6 +808,11 @@ hash = "a5d8d95f1b4cf8420e7e44ba3f607db4b2de41c8bde6084fc28cf3ad1552fcd2"
 metafile = true
 
 [[files]]
+file = "mods/geckolib.pw.toml"
+hash = "496f96a4d4ed8abaf356094ca3622022c1666453c32248262d7ef79973b10329"
+metafile = true
+
+[[files]]
 file = "mods/globalpacks.pw.toml"
 hash = "a7f2ae8ea415e95ce1a3518b66edcaf124d8903ff9101d07331f7fec92b3400f"
 metafile = true
@@ -704,7 +839,7 @@ metafile = true
 
 [[files]]
 file = "mods/iris.pw.toml"
-hash = "db1c1e6382878b78e994dba1b9026935f8d1c5ca685c89d2437858e0a0dcab58"
+hash = "b11b108db94486152457fef8ae05699963324e3132e03211f160928857c8a338"
 metafile = true
 
 [[files]]
@@ -793,6 +928,16 @@ hash = "bfd585d193a73549fd3276833f477a2405a2da45c8764f9ca38c6d3bc65a6b79"
 metafile = true
 
 [[files]]
+file = "mods/more-lava-tfc.pw.toml"
+hash = "a8c9cb6b5149d2ea29dae47dc25d1bcf2deca393d8247732c1b6edbb96467774"
+metafile = true
+
+[[files]]
+file = "mods/musket-mod.pw.toml"
+hash = "359f98f5d3028b8f9383258479cd2852054ad3475e18621b63b50864ff5852eb"
+metafile = true
+
+[[files]]
 file = "mods/patchouli.pw.toml"
 hash = "d7f360ebb9f009d6dc0b368cd8fa399bdff70c0f6ef931687b2a35137f72715d"
 metafile = true
@@ -805,6 +950,11 @@ metafile = true
 [[files]]
 file = "mods/precision-prospecting.pw.toml"
 hash = "46803bb00ae1d56348da4079f516a34e035c60836532948b40276d83b386707c"
+metafile = true
+
+[[files]]
+file = "mods/primitivecreatures.pw.toml"
+hash = "deee89790980e84c2c732f2a7e24f113f033b91a2a57ba5246dad201134c0211"
 metafile = true
 
 [[files]]
@@ -824,7 +974,7 @@ metafile = true
 
 [[files]]
 file = "mods/reeses-sodium-options.pw.toml"
-hash = "48a99b61df2a0b57c1cc34cd06a3abcefcb01dad07a8c441c55e05b2e719a849"
+hash = "195f7b3fc29f010350348c0a89166fff363880e93cb3a0fa5873ef7fce7b5faf"
 metafile = true
 
 [[files]]
@@ -849,12 +999,12 @@ metafile = true
 
 [[files]]
 file = "mods/sodium-extra.pw.toml"
-hash = "7a30ecc75cffce478cfc5def3a8be5beb4d1cfebab075c4639f579e530e79b24"
+hash = "b2652a820301e1f47c3e6f37e217a30e9b2560f50823412ac73af7092bcd2233"
 metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
-hash = "6bc897a30555022634678322b8b27e3405005767c6f30175e27520d276ec9c5d"
+hash = "fd7473a15dd771e7a7f53159840799afffc62dda2abc4ee95d7ee0cbeac569b2"
 metafile = true
 
 [[files]]
@@ -868,8 +1018,23 @@ hash = "4d8bc6e266874039264f079d8fa1915cac07d70a26c58ecb81c5e9c9417f49e9"
 metafile = true
 
 [[files]]
+file = "mods/terrafirmafurniture.pw.toml"
+hash = "83218fae853dc055b278e96194e2ca50df0c49624056e3ac9e99134e9f962d4a"
+metafile = true
+
+[[files]]
+file = "mods/terrafirmathings-continued.pw.toml"
+hash = "e3db825b24f2870b8e6534647bd3ba5aa0b509b1611bf8f21d83ab5427e5423c"
+metafile = true
+
+[[files]]
 file = "mods/tfc-aged-alcohol.pw.toml"
 hash = "787eb913713258097d1c29d57db65c74e3a87e444e3182e15157897e16b725b1"
+metafile = true
+
+[[files]]
+file = "mods/tfc-alloy-extension.pw.toml"
+hash = "c6e9bfcc91224ae7fc5f307323ec261787ae535c2b2a038197e7c7d66d3109b5"
 metafile = true
 
 [[files]]
@@ -880,6 +1045,11 @@ metafile = true
 [[files]]
 file = "mods/tfc-better-blast-furnace.pw.toml"
 hash = "684c5ace6c3e22044bc07c9af9efbffa9121a51987a50bcd9c18cf778b44ab94"
+metafile = true
+
+[[files]]
+file = "mods/tfc-black-powder-weapons.pw.toml"
+hash = "2ef9d0b98406da47cdd5cab72530a5fabb20c3d31a9038184e0f39cc9307f891"
 metafile = true
 
 [[files]]
@@ -895,6 +1065,11 @@ metafile = true
 [[files]]
 file = "mods/tfc-cold-sweat.pw.toml"
 hash = "faf5f6cc5fb6dc6d74472c14fc5d6fc1645e7777a8e736300bed2d6d0f8660f7"
+metafile = true
+
+[[files]]
+file = "mods/tfc-debark.pw.toml"
+hash = "796e92651eff0ecbcff557cfeed452dfcfe4c493b179c7529d757dbbccfe1a21"
 metafile = true
 
 [[files]]
@@ -918,6 +1093,21 @@ hash = "d755e8490f0cb53eb2c9e8b95ac830ff5c12aa323fd354a6dcfe9a56b2c3b5e3"
 metafile = true
 
 [[files]]
+file = "mods/tfc-info-integration.pw.toml"
+hash = "82af43935829b39caa1775e38dfd9f256f21852c7c0df7b9eb5c61ad31e1ac4b"
+metafile = true
+
+[[files]]
+file = "mods/tfc-lumberjack.pw.toml"
+hash = "69e285dafaba0ec18145daae112b4755b87653b4f1c37973c8472b9351cf4a75"
+metafile = true
+
+[[files]]
+file = "mods/tfc-metal-tools.pw.toml"
+hash = "8d61e20794d8fd9ccf1bdf847c59e2b0e28f9ce067752e9c1cbe5ec5b4158f12"
+metafile = true
+
+[[files]]
 file = "mods/tfc-more-cans-and-jars.pw.toml"
 hash = "22f105f2d5ae3696af15ba053fdbda6997c47925aa247881916678eea5ef5d75"
 metafile = true
@@ -928,8 +1118,18 @@ hash = "815d783bb45a522bfd1e599dba3c22f8dc196f2b03e1596a6b2c66dbf33b513d"
 metafile = true
 
 [[files]]
+file = "mods/tfc-more-items.pw.toml"
+hash = "b11bb5262eceaae7d360f097bfa20c5ae63145860198875671895de2be8537e8"
+metafile = true
+
+[[files]]
 file = "mods/tfc-ore-tooltips.pw.toml"
 hash = "69f3234118180f02f04b103566b88be3e53745496889e7691a2db116926b513c"
+metafile = true
+
+[[files]]
+file = "mods/tfc-real-world.pw.toml"
+hash = "a861e95242503bb8aab6820d6390bb8199ef35d2f9a3bd46cce6945c29117e8b"
 metafile = true
 
 [[files]]
@@ -958,6 +1158,11 @@ hash = "10bd34de2a963b7bf8d7dc711ca9c560521ae789e28eb81d40d983d6fc18eb4b"
 metafile = true
 
 [[files]]
+file = "mods/tfc-textile-cold-sweat-edition.pw.toml"
+hash = "9fd8232f27948a44d1c5bf02ed8bb6f449e31172e3e2c63a70416721ab32a9f5"
+metafile = true
+
+[[files]]
 file = "mods/tfc-tool-stats.pw.toml"
 hash = "2979a810c5e6eb853d7c200b69ef5e797c00c6fddb1005671072b96d1eb1f363"
 metafile = true
@@ -965,6 +1170,21 @@ metafile = true
 [[files]]
 file = "mods/tfc-vessel-tooltip.pw.toml"
 hash = "4e9142d9fc1d7d1a056d77380bd625436233f9b0253a09990c037e9b31772a83"
+metafile = true
+
+[[files]]
+file = "mods/tfc-volcanoes.pw.toml"
+hash = "344e490302ea94a4b2ab39f65d3b68abfd6ff2a29a3b3c4b93928aec7f7739b2"
+metafile = true
+
+[[files]]
+file = "mods/tfc-weld-button.pw.toml"
+hash = "cacf5fe4448dd60c0f572004aa1f34a0685c7c177202a8b8f0e61d238c4749d4"
+metafile = true
+
+[[files]]
+file = "mods/tfc-woodworking.pw.toml"
+hash = "d7333447a09581a3eb307d5f5eea0cd84b790b895d6e3745fe903a5bf899131e"
 metafile = true
 
 [[files]]

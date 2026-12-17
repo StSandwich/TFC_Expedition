@@ -27,6 +27,18 @@ ServerEvents.tags('item', event => {
   //   - Create 纸浆标签加入 TFC/AFC 树苗与 IE 木粉，避免纸板链依赖原版甘蔗/竹子
   //   - c:barrels/wooden 由数据包补入 #tfc:barrels（见 kubejs/data/c/tags/item/barrels/wooden.json）
   // ============================================================
+  // TFC More Items 把 IE/Create 标准板写进了 c:sheets/*；标准板（100 mB）与 TFC 薄板（200 mB）
+  // 属于不同层级，必须从 c:sheets/* 移除，避免 TFC 砧/焊接配方用标准板冒充 TFC 薄板。
+  TFCE_PLATE_METALS.forEach(([metal, ingotTag, plate]) => {
+    event.remove(`c:sheets/${metal}`, plate)
+  })
+
+  // TFC 矿物宝石补齐通用 c:gems/* 标签（TFCR2 生态的 TerraFirmaThings 王冠等配方需要）。
+  event.add('c:gems/opal', 'tfc:gem/opal')
+  event.add('c:gems/ruby', 'tfc:gem/ruby')
+  event.add('c:gems/sapphire', 'tfc:gem/sapphire')
+  event.add('c:gems/topaz', 'tfc:gem/topaz')
+
   event.add('c:flours', 'tfc:food/wheat_flour')
   event.add('c:flours/wheat', 'tfc:food/wheat_flour')
   event.add('c:sands/colorless', [

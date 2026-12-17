@@ -12,16 +12,18 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["252A8E2D3C63AA72"]
+			dependencies: ["12DBBBBAA650A1DE"]
 			icon: {
 				id: "advancedtfctech:power_loom"
 			}
 			id: "5B5D973ED4D1951A"
-			rewards: [{
-				id: "19DBA166B6142B1C"
-				type: "xp"
-				xp: 15
-			}]
+			rewards: [
+				{
+					id: "19DBA166B6142B1C"
+					type: "xp"
+					xp: 15
+				}
+			]
 			tasks: [
 				{
 					id: "6A8CF9DA82089940"
@@ -37,11 +39,13 @@
 				id: "advancedtfctech:pirn"
 			}
 			id: "516584C579812D81"
-			rewards: [{
-				id: "1CB6C09F6042C6FE"
-				type: "xp"
-				xp: 20
-			}]
+			rewards: [
+				{
+					id: "1CB6C09F6042C6FE"
+					type: "xp"
+					xp: 20
+				}
+			]
 			tasks: [
 				{
 					id: "14883FB663E37EC9"
@@ -60,88 +64,118 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 2.0d
+			x: 2.0d
+			y: -2.0d
 		}
 		{
-			dependencies: ["516584C579812D81"]
+			dependencies: [
+				"516584C579812D81"
+				"51E7290CBE1C1310"
+			]
 			icon: {
 				id: "advancedtfctech:power_loom"
 			}
 			id: "1D237DB065D97346"
-			rewards: [{
-				id: "4D28C356C136CB9B"
-				type: "xp"
-				xp: 25
-			}]
-			tasks: [
+			rewards: [
 				{
-					id: "3010569B161A5134"
-					type: "checkmark"
+					id: "4D28C356C136CB9B"
+					type: "xp"
+					xp: 25
 				}
 			]
-			x: 0.0d
-			y: 4.0d
+			tasks: [
+				{
+					advancement: "advancedtfctech:story/mb_power_loom"
+					criterion: ""
+					id: "3010569B161A5134"
+					type: "advancement"
+				}
+			]
+			x: 4.0d
+			y: -2.0d
 		}
 		{
-			dependencies: ["5B5D973ED4D1951A"]
+			dependencies: [
+				"5B5D973ED4D1951A"
+				"51E7290CBE1C1310"
+			]
 			icon: {
 				id: "advancedtfctech:thresher"
 			}
 			id: "7AD4C7069005A013"
-			rewards: [{
-				id: "678D813CEA71D912"
-				type: "xp"
-				xp: 25
-			}]
+			rewards: [
+				{
+					id: "678D813CEA71D912"
+					type: "xp"
+					xp: 25
+				}
+			]
 			tasks: [
 				{
+					advancement: "advancedtfctech:story/mb_thresher"
+					criterion: ""
 					id: "43518A4F539806B4"
-					type: "checkmark"
+					type: "advancement"
 				}
 			]
 			x: 2.0d
 			y: 0.0d
 		}
 		{
-			dependencies: ["7AD4C7069005A013"]
+			dependencies: [
+				"5B5D973ED4D1951A"
+				"51E7290CBE1C1310"
+			]
 			icon: {
 				id: "advancedtfctech:grist_mill"
 			}
 			id: "408392F828B54806"
-			rewards: [{
-				id: "7EB98A3385239243"
-				type: "xp"
-				xp: 25
-			}]
-			tasks: [
+			rewards: [
 				{
-					id: "012CC801BCA68514"
-					type: "checkmark"
+					id: "7EB98A3385239243"
+					type: "xp"
+					xp: 25
 				}
 			]
-			x: 2.0d
-			y: 2.0d
-		}
-		{
-			dependencies: ["5B5D973ED4D1951A"]
-			icon: {
-				id: "advancedtfctech:beamhouse"
-			}
-			id: "45B01F0D97061DA7"
-			rewards: [{
-				id: "7A11C9111C9AD54A"
-				type: "xp"
-				xp: 25
-			}]
 			tasks: [
 				{
-					id: "5942A6862046B0F8"
-					type: "checkmark"
+					advancement: "advancedtfctech:story/mb_grist_mill"
+					criterion: ""
+					id: "012CC801BCA68514"
+					type: "advancement"
 				}
 			]
 			x: 4.0d
 			y: 0.0d
+		}
+		{
+			dependencies: [
+				"5B5D973ED4D1951A"
+				"335B05AEFAF25504"
+			]
+			icon: {
+				id: "tfc:large_prepared_hide"
+			}
+			id: "45B01F0D97061DA7"
+			rewards: [
+				{
+					id: "7A11C9111C9AD54A"
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "5942A6862046B0F8"
+					item: {
+						count: 1
+						id: "tfc:large_prepared_hide"
+					}
+					type: "item"
+				}
+			]
+			x: 2.0d
+			y: 2.0d
 		}
 		{
 			dependencies: ["45B01F0D97061DA7"]
@@ -149,11 +183,13 @@
 				id: "advancedtfctech:fleshing_machine"
 			}
 			id: "4AD8BBCB002F5718"
-			rewards: [{
-				id: "1CADFB08D4652429"
-				type: "xp"
-				xp: 25
-			}]
+			rewards: [
+				{
+					id: "1CADFB08D4652429"
+					type: "xp"
+					xp: 25
+				}
+			]
 			tasks: [
 				{
 					id: "7385D8550E668A46"
@@ -173,27 +209,33 @@
 				}
 			]
 			x: 4.0d
-			y: 2.0d
+			y: 4.0d
 		}
 		{
-			dependencies: ["4AD8BBCB002F5718", "45B01F0D97061DA7"]
+			dependencies: ["4AD8BBCB002F5718"]
 			icon: {
 				id: "minecraft:leather"
 			}
 			id: "184C0CE2B07C9BA5"
-			rewards: [{
-				id: "16EF5FFDBF213A33"
-				type: "xp"
-				xp: 25
-			}]
+			rewards: [
+				{
+					id: "16EF5FFDBF213A33"
+					type: "xp"
+					xp: 25
+				}
+			]
 			tasks: [
 				{
 					id: "22D465D105FECA4E"
-					type: "checkmark"
+					item: {
+						count: 8
+						id: "minecraft:leather"
+					}
+					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 4.0d
+			x: 6.0d
+			y: 2.0d
 		}
 	]
 }

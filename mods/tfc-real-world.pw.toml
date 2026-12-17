@@ -1,0 +1,13 @@
+name = "TFC: Real World"
+filename = "TFC-Real-World-NeoForge-1.21.1-4.2.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/347cQKLJ/versions/LWkWg2Yq/TFC-Real-World-NeoForge-1.21.1-4.2.3.jar"
+hash-format = "sha512"
+hash = "9adbc4cba6c2fe94371e8e1bda1b93cf91086b6eb63eed557aee4b8c494fa3ea939c8c20b57140913d6bb42046488420716cb1238afa321a8ddd4275ec304fc0"
+
+[update]
+[update.modrinth]
+mod-id = "347cQKLJ"
+version = "LWkWg2Yq"

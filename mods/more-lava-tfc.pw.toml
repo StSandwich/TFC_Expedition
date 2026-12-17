@@ -1,0 +1,13 @@
+name = "More Lava TFC"
+filename = "morelavatfc-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Nntoh4r7/versions/TWQOmss1/morelavatfc-1.0.0.jar"
+hash-format = "sha512"
+hash = "600e15d26dca318edeeace4b9e2ed6d07359c6dade702938a6a793fa8e60acfa1f6d59f1ac7e8d8917edadb5f37d57927c96314a525204f9699bd14574b73401"
+
+[update]
+[update.modrinth]
+mod-id = "Nntoh4r7"
+version = "TWQOmss1"

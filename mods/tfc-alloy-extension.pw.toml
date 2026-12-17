@@ -1,0 +1,13 @@
+name = "TFC Alloy Extension"
+filename = "tfc_alloy_ext-neoforge-0.1.0-beta.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/IsNt34Dd/versions/cCQwW1AJ/tfc_alloy_ext-neoforge-0.1.0-beta.jar"
+hash-format = "sha512"
+hash = "1162370732d7bac45cbed57ac46e951178538cf042ae336158960445861caee191f3e4550ade6a6a2228844821dadf9e6c6f767238b136196c72ae1a35f746bc"
+
+[update]
+[update.modrinth]
+mod-id = "IsNt34Dd"
+version = "cCQwW1AJ"
