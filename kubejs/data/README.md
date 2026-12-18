@@ -85,3 +85,9 @@
     - `growthModifier 0.07`：按 TFC 自然生长结算，约 2 天（48000 tick）成熟；无额外加速脚本。
     - `tags/occultism.js`：从 `c:seeds/datura`、`c:crops/datura`、`occultism:start_spiritfire` 移除原版 `occultism:datura_seeds` / `occultism:datura`，改为 `tfce:datura_seeds` / `tfce:datura`；新作物方块并入 `minecraft:crops`；JEI 隐藏原版两个物品（注册表级删除无法由 KubeJS 完成）。
     - `event/occultism.js`：`BlockEvents.drops` 在 `tfce:datura` 的 CropBlockEntity growth=100% 时额外掉落 2~4 个 `tfce:datura` 果实。
+
+- 宇航学 / Sable 附属 / 动态光源兼容（2026-12-18）：
+  - `rocketnautics/worldgen/{configured_feature,placed_feature}/vein/titanium.json` 与 `tfc/tags/worldgen/placed_feature/in_biome/veins.json`：将火箭宇航学钛矿接入 TFC 群系矿脉生成（钛矿替换辉长岩/玄武岩/闪长岩/花岗岩原岩，rarity 80，Y -60~30）。
+  - `kubejs/cold_sweat/item/insulator/space_helmet.json`：`rocketnautics:space_helmet` 提供 Cold Sweat 隔热（cold 60 / heat 0）；`config/coldsweat/world.toml` 的 Dimensions 设定月球 -50°C、深空 -273°C。
+  - `tags/item.js` 增加 `c:gunpowders`（`minecraft:gunpowder`）；`tags/fluid.js` 按 TFCR2 从 `rocketnautics:rocket_fuel` 移除 `minecraft:lava`，并加入 IE biodiesel / high_power_biodiesel。
+  - 配方适配（2026-12-19，按 TFCR2）：`recipes/aerospace.js` 完成月壤 2×2 保底、月壤粉碎末地石粉、钛合金、IE 电弧炉钛锭/下界合金锭、干燥海带→AFC 橡胶条与橡胶条搅拌、火箭部件/航天头盔补配方及定向材料替换；`recipes/ender_purge.js` 完成 Photomancy 末影之眼→恶魂之泪、胶片→标准金板标签、蓝图桌 TFC 平滑岩/工作台；`recipes/sablefloaters.js` 参考 TFCR2 补回原版木桶配方；`recipes/aeronautics.js` 移除旧岩浆岩末地石粉路线。

@@ -1,0 +1,8 @@
+name = "TFC Sable Rivers"
+filename = "tfc-sable-rivers-0.1.1.jar"
+side = "both"
+
+[download]
+url = "https://edge.forgecdn.net/files/9024/819/tfc-sable-rivers-0.1.1.jar"
+hash-format = "sha1"
+hash = "c8899710e38c23724fc68797f4f922da0f8a95f3"

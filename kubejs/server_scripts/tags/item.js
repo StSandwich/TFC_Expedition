@@ -8,6 +8,8 @@ ServerEvents.tags('item', event => {
   event.add('c:nuggets/iron', 'minecraft:iron_nugget')
   // 群峦的红石粉即原版红石；补齐标签，避免 IE 发电机 / Create 玫瑰石英配方输入为空。
   event.add('c:dusts/redstone', 'minecraft:redstone')
+  // 宇航学分离药柱使用通用火药标签；TFC 火药即 minecraft:gunpowder
+  event.add('c:gunpowders', 'minecraft:gunpowder')
 
   // 标准金属板标签统一口径（1 锭 = 100 mB）：
   //   - c:plates/<metal> 只允许标准板：IE plate_<metal>（铁=plate_iron）+ create:brass_sheet；
@@ -38,6 +40,10 @@ ServerEvents.tags('item', event => {
   event.add('c:gems/ruby', 'tfc:gem/ruby')
   event.add('c:gems/sapphire', 'tfc:gem/sapphire')
   event.add('c:gems/topaz', 'tfc:gem/topaz')
+
+  // Create: Aeroworks 踏板模块需要石质压力板；原版石质压力板在 TFC 无配方，
+  // 统一指向 TFC 岩石压力板（含全部 TFC 岩石变体）。
+  event.add('tfce:stone_pressure_plates', /^tfc:rock\/pressure_plate\//)
 
   event.add('c:flours', 'tfc:food/wheat_flour')
   event.add('c:flours/wheat', 'tfc:food/wheat_flour')

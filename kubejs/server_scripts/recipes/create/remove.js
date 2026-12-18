@@ -21,6 +21,11 @@ ServerEvents.recipes(event => {
     'create:sequenced_assembly/precision_mechanism',
     'create:crafting/kinetics/white_sail',
     'create:sandpaper_polishing/rose_quartz',
+    // TFC Aeronautics 的紧板冲压与 tfce 标准板压印输入相同（#c:ingots/copper 等），
+    // 会抢占标准板产出导致铜阀柄/机壳断料；紧板只保留 TFC 砧上锻打路线。
+    'create:pressing/tight_sheet_copper',
+    'create:pressing/tight_sheet_wrought_iron',
+    'create:pressing/tight_sheet_steel',
   ]
 
   // 这些 Create 原版配方与 tfcreate-compat 的 TFC 化版本重复，或依赖原版世界删除的物品；

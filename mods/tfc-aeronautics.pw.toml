@@ -1,0 +1,13 @@
+name = "TFC Aeronautics"
+filename = "tfc_aeronautics-0.8.0.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "7d02a969181495608db88a3d5debb86cb106ff82"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 10299022
+project-id = 1636971
