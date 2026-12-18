@@ -1,0 +1,1268 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tfce_ch2_primitive"
+	group: "15642836F275E029"
+	icon: {
+		id: "tfc:metal/anvil/steel"
+	}
+	id: "1A9DDC67F541ED10"
+	images: [ ]
+	order_index: 1
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"1DA87CC359FBE763"
+			]
+			icon: {
+				id: "tfc:metal/sword/bronze"
+			}
+			id: "26F663A835302951"
+			rewards: [
+				{
+					id: "0FF0CAF63DE794B9"
+					team_reward: false
+					type: "xp"
+					xp: 45
+				}
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					advancement: "tfc:story/bronze_age"
+					criterion: ""
+					id: "2D69C4A6C6AB2AFA"
+					type: "advancement"
+				}
+			]
+			x: 0d
+			y: 0d
+		}
+		{
+			dependencies: [
+				"26F663A835302951"
+			]
+			icon: {
+				id: "tfc:metal/anvil/bronze"
+			}
+			id: "2D510546063721C6"
+			rewards: [
+				{
+					id: "173E25241E4B1800"
+					team_reward: false
+					type: "xp"
+					xp: 35
+				}
+			]
+			tasks: [
+				{
+					advancement: "tfce:story/any_bronze_anvil"
+					criterion: ""
+					id: "084457853262DE5A"
+					type: "advancement"
+				}
+			]
+			x: 0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"2D510546063721C6"
+			]
+			icon: {
+				id: "tfc:metal/double_sheet/bronze"
+			}
+			id: "1344352343BC27B1"
+			rewards: [
+				{
+					id: "3EFEAFBF95B25509"
+					team_reward: false
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					advancement: "tfce:story/any_bronze_double_sheet"
+					criterion: ""
+					id: "03E25B1B9FBA81BC"
+					type: "advancement"
+				}
+			]
+			x: 0d
+			y: 5d
+		}
+		{
+			dependencies: [
+				"1344352343BC27B1"
+				"5D46DD4BB7547655"
+			]
+			icon: {
+				id: "tfc:raw_iron_bloom"
+			}
+			id: "4D77A712F85C252D"
+			rewards: [
+				{
+					id: "4B6AFC1803AAE912"
+					team_reward: false
+					type: "xp"
+					xp: 55
+				}
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					id: "28D87BAABB3345A1"
+					item: {
+						count: 1
+						id: "tfc:raw_iron_bloom"
+					}
+					type: "item"
+				}
+			]
+			x: 0d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"4D77A712F85C252D"
+			]
+			icon: {
+				id: "tfc:metal/ingot/wrought_iron"
+			}
+			id: "377C367CC05DB02D"
+			rewards: [
+				{
+					id: "6400C5C9623877FF"
+					team_reward: false
+					type: "xp"
+					xp: 55
+				}
+			]
+			tasks: [
+				{
+					id: "1890D27B8A4E536A"
+					item: {
+						count: 1
+						id: "tfc:metal/ingot/wrought_iron"
+					}
+					type: "item"
+				}
+			]
+			x: 0d
+			y: 10d
+		}
+		{
+			dependencies: [
+				"377C367CC05DB02D"
+			]
+			icon: {
+				id: "tfc:metal/anvil/wrought_iron"
+			}
+			id: "68809E1859BCA4EF"
+			rewards: [
+				{
+					id: "5272F9C73A7FA173"
+					team_reward: false
+					type: "xp"
+					xp: 35
+				}
+			]
+			tasks: [
+				{
+					id: "3EB3D94E1B7FD1AE"
+					item: {
+						count: 1
+						id: "tfc:metal/anvil/wrought_iron"
+					}
+					type: "item"
+				}
+			]
+			x: 0d
+			y: 12.5d
+		}
+		{
+			dependencies: [
+				"68809E1859BCA4EF"
+			]
+			icon: {
+				id: "tfc:metal/sheet/wrought_iron"
+			}
+			id: "5F1D7876F8CE1987"
+			rewards: [
+				{
+					id: "0FC57B1BC4853C78"
+					team_reward: false
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "37DEE079DC14726E"
+					item: {
+						count: 1
+						id: "tfc:metal/sheet/wrought_iron"
+					}
+					type: "item"
+				}
+			]
+			x: 0d
+			y: 15d
+		}
+		{
+			dependencies: [
+				"5F1D7876F8CE1987"
+			]
+			icon: {
+				id: "tfc:fire_clay"
+			}
+			id: "5FAEBB232D023DCE"
+			rewards: [
+				{
+					id: "035D8B122DE9F1BA"
+					team_reward: false
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "05D88B39E78558BA"
+					item: {
+						count: 1
+						id: "tfc:fire_clay"
+					}
+					type: "item"
+				}
+			]
+			x: 0d
+			y: 17.5d
+		}
+		{
+			dependencies: [
+				"5FAEBB232D023DCE"
+			]
+			icon: {
+				id: "tfc:fire_bricks"
+			}
+			id: "7C187EABBB4A94A8"
+			rewards: [
+				{
+					id: "3A86DAA3D774E83D"
+					team_reward: false
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "673B4A3F49C591EA"
+					item: {
+						count: 1
+						id: "tfc:fire_bricks"
+					}
+					type: "item"
+				}
+			]
+			x: 0d
+			y: 20d
+		}
+		{
+			dependencies: [
+				"7C187EABBB4A94A8"
+			]
+			icon: {
+				id: "tfc:crucible"
+			}
+			id: "40E9BDE193A5F724"
+			rewards: [
+				{
+					id: "4B8D33B8D84753C0"
+					team_reward: false
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "625A03B90BFBE859"
+					item: {
+						count: 1
+						id: "tfc:crucible"
+					}
+					type: "item"
+				}
+			]
+			x: 0d
+			y: 22.5d
+		}
+		{
+			dependencies: [
+				"40E9BDE193A5F724"
+			]
+			icon: {
+				id: "tfc:metal/tuyere/wrought_iron"
+			}
+			id: "7396CB900846B584"
+			rewards: [
+				{
+					id: "4ED3E0B2F1EACAF0"
+					team_reward: false
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "471FAC12B5E4C6EC"
+					item: {
+						count: 1
+						id: "tfc:metal/tuyere/wrought_iron"
+					}
+					type: "item"
+				}
+			]
+			x: 0d
+			y: 25d
+		}
+		{
+			dependencies: [
+				"7396CB900846B584"
+			]
+			icon: {
+				id: "tfc:blast_furnace"
+			}
+			id: "050273515287BEA6"
+			rewards: [
+				{
+					id: "69D2E78266DB0D44"
+					team_reward: false
+					type: "xp"
+					xp: 35
+				}
+			]
+			tasks: [
+				{
+					id: "23C3763E61D98D7B"
+					item: {
+						count: 1
+						id: "tfc:blast_furnace"
+					}
+					type: "item"
+				}
+			]
+			x: 0d
+			y: 27.5d
+		}
+		{
+			dependencies: [
+				"050273515287BEA6"
+			]
+			icon: {
+				id: "tfc:metal/ingot/pig_iron"
+			}
+			id: "66FB6172EBEFC077"
+			rewards: [
+				{
+					id: "32A7C77AA7BBF4CE"
+					team_reward: false
+					type: "xp"
+					xp: 35
+				}
+			]
+			tasks: [
+				{
+					id: "44106D562E157961"
+					item: {
+						count: 1
+						id: "tfc:metal/ingot/pig_iron"
+					}
+					type: "item"
+				}
+			]
+			x: 0d
+			y: 30d
+		}
+		{
+			dependencies: [
+				"66FB6172EBEFC077"
+			]
+			icon: {
+				id: "tfc:metal/ingot/steel"
+			}
+			id: "3DF3D91CC1A04C51"
+			rewards: [
+				{
+					id: "163A8EFAE1DA10DF"
+					team_reward: false
+					type: "xp"
+					xp: 75
+				}
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					id: "148C008D8AA3EB8A"
+					item: {
+						count: 1
+						id: "tfc:metal/ingot/steel"
+					}
+					type: "item"
+				}
+			]
+			x: 0d
+			y: 32.5d
+		}
+		{
+			dependencies: [
+				"3DF3D91CC1A04C51"
+			]
+			icon: {
+				id: "tfc:metal/anvil/steel"
+			}
+			id: "55EF2A1AABB14ABC"
+			rewards: [
+				{
+					id: "45C5FA9C6F22CB6D"
+					team_reward: false
+					type: "xp"
+					xp: 45
+				}
+			]
+			tasks: [
+				{
+					id: "2735628E1E34244E"
+					item: {
+						count: 1
+						id: "tfc:metal/anvil/steel"
+					}
+					type: "item"
+				}
+			]
+			x: 0d
+			y: 35d
+		}
+		{
+			dependencies: [
+				"55EF2A1AABB14ABC"
+			]
+			icon: {
+				id: "tfc:metal/sheet/steel"
+			}
+			id: "63A6450D9EEC3C9D"
+			rewards: [
+				{
+					id: "44E53E132A7510A8"
+					team_reward: false
+					type: "xp"
+					xp: 35
+				}
+			]
+			tasks: [
+				{
+					id: "21ED9D112E325924"
+					item: {
+						count: 1
+						id: "tfc:metal/sheet/steel"
+					}
+					type: "item"
+				}
+			]
+			x: 0d
+			y: 37.5d
+		}
+		{
+			dependencies: [
+				"63A6450D9EEC3C9D"
+			]
+			icon: {
+				id: "tfc:metal/ingot/black_steel"
+			}
+			id: "08CCC2BAC8713C09"
+			rewards: [
+				{
+					id: "28E9596D9275F77B"
+					team_reward: false
+					type: "xp"
+					xp: 45
+				}
+			]
+			shape: "octagon"
+			tasks: [
+				{
+					id: "5C3CF59845B8D6BC"
+					item: {
+						count: 1
+						id: "tfc:metal/ingot/black_steel"
+					}
+					type: "item"
+				}
+			]
+			x: 0d
+			y: 40d
+		}
+		{
+			dependencies: [
+				"08CCC2BAC8713C09"
+			]
+			icon: {
+				id: "tfc:metal/ingot/blue_steel"
+			}
+			id: "71FC9A6A5E4FAA94"
+			rewards: [
+				{
+					id: "0FE5EFDA4D61CDB4"
+					team_reward: false
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "3733FA357D4D7275"
+					item: {
+						count: 1
+						id: "tfc:metal/ingot/blue_steel"
+					}
+					type: "item"
+				}
+			]
+			x: -5d
+			y: 42.5d
+		}
+		{
+			dependencies: [
+				"08CCC2BAC8713C09"
+			]
+			icon: {
+				id: "tfc:metal/ingot/red_steel"
+			}
+			id: "31F266697E1566A0"
+			rewards: [
+				{
+					id: "678B9DE97A0D9F27"
+					team_reward: false
+					type: "xp"
+					xp: 50
+				}
+			]
+			tasks: [
+				{
+					id: "33244831E2F3113D"
+					item: {
+						count: 1
+						id: "tfc:metal/ingot/red_steel"
+					}
+					type: "item"
+				}
+			]
+			x: 5d
+			y: 42.5d
+		}
+		{
+			dependencies: [
+				"3DF3D91CC1A04C51"
+			]
+			icon: {
+				id: "tfc_more_coal:charcoal_briquette"
+			}
+			id: "55DA2E50C8378F53"
+			rewards: [
+				{
+					id: "4DFEB509ADD52150"
+					team_reward: false
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "61132CDCDE515985"
+					item: {
+						count: 1
+						id: "tfc_more_coal:charcoal_briquette"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 32.5d
+		}
+		{
+			dependencies: [
+				"55DA2E50C8378F53"
+			]
+			icon: {
+				id: "tfcbetterbf:insulation"
+			}
+			id: "4C37CF636A039889"
+			rewards: [
+				{
+					id: "2C8D19AB1FB69E4C"
+					team_reward: false
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "37560086A7342A2F"
+					item: {
+						count: 1
+						id: "tfcbetterbf:insulation"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 35d
+		}
+		{
+			dependencies: [
+				"0946C9A37C125AC3"
+			]
+			icon: {
+				id: "tfc:ore/small_hematite"
+			}
+			id: "5D46DD4BB7547655"
+			rewards: [
+				{
+					id: "09F07AC09AAB5E94"
+					team_reward: false
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					id: "25D62E7B83B58A32"
+					type: "checkmark"
+				}
+			]
+			x: -7.5d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"32164096FE4AA652"
+				"1E3B6B70CBD054C9"
+			]
+			icon: {
+				id: "tfc:silica_glass_batch"
+			}
+			id: "7D975C14E73DB769"
+			rewards: [
+				{
+					id: "3B4FFCD8B4E15357"
+					team_reward: false
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "1C60F442878BEEA3"
+					item: {
+						count: 4
+						id: "tfc:silica_glass_batch"
+					}
+					type: "item"
+				}
+			]
+			x: -12.5d
+			y: 15d
+		}
+		{
+			dependencies: [
+				"7D975C14E73DB769"
+			]
+			icon: {
+				id: "tfc:ceramic_blowpipe"
+			}
+			id: "018B575266F0BB08"
+			rewards: [
+				{
+					id: "0250E1E231CB4217"
+					team_reward: false
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					advancement: "tfc:story/blowpipe"
+					criterion: ""
+					id: "735B916B7235774A"
+					type: "advancement"
+				}
+			]
+			x: -12.5d
+			y: 17.5d
+		}
+		{
+			dependencies: [
+				"018B575266F0BB08"
+			]
+			icon: {
+				id: "tfc:silica_glass_bottle"
+			}
+			id: "0A5E2CFD7ED0F017"
+			rewards: [
+				{
+					id: "4AE28E8C7F92509A"
+					team_reward: false
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					advancement: "tfc:story/glass_bottle"
+					criterion: ""
+					id: "53DBFEEB90B53848"
+					type: "advancement"
+				}
+			]
+			x: -12.5d
+			y: 20d
+		}
+		{
+			dependencies: [
+				"0A5E2CFD7ED0F017"
+			]
+			icon: {
+				id: "tfc:lens"
+			}
+			id: "545E7D33B52991D2"
+			rewards: [
+				{
+					id: "43407A61D4EC36E1"
+					team_reward: false
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					advancement: "tfc:story/lens"
+					criterion: ""
+					id: "06A1DB061FE5D48C"
+					type: "advancement"
+				}
+			]
+			x: -12.5d
+			y: 22.5d
+		}
+		{
+			dependencies: [
+				"6AE02B06BD3AB32B"
+				"545E7D33B52991D2"
+			]
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "1F5F4A6777C52DA8"
+			rewards: [
+				{
+					id: "285FB0F4389B5E20"
+					team_reward: false
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "76EFB94B5AFC0CB0"
+					item: {
+						count: 1
+						id: "minecraft:map"
+					}
+					type: "item"
+				}
+			]
+			x: -17.5d
+			y: 25d
+		}
+		{
+			dependencies: [
+				"15C567AACA6D6F0E"
+				"1E3B6B70CBD054C9"
+			]
+			icon: {
+				id: "tfc:food/wheat_flour"
+			}
+			id: "6DB80ED015502554"
+			rewards: [
+				{
+					id: "70E8AE86DE99E52F"
+					team_reward: false
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "749FCFC9CBFED8C6"
+					item: {
+						count: 1
+						id: "tfc:food/wheat_flour"
+					}
+					type: "item"
+				}
+			]
+			x: 10d
+			y: 10d
+		}
+		{
+			dependencies: [
+				"6DB80ED015502554"
+			]
+			icon: {
+				id: "tfc:food/wheat_dough"
+			}
+			id: "616ED26BA168A921"
+			rewards: [
+				{
+					id: "0A5D8877388E9924"
+					team_reward: false
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "4846296238E1C7B0"
+					item: {
+						count: 1
+						id: "tfc:food/wheat_dough"
+					}
+					type: "item"
+				}
+			]
+			x: 10d
+			y: 12.5d
+		}
+		{
+			dependencies: [
+				"616ED26BA168A921"
+			]
+			icon: {
+				id: "tfc:food/wheat_bread"
+			}
+			id: "324DEACCBBC981D3"
+			rewards: [
+				{
+					id: "673E13CC1AA767F5"
+					team_reward: false
+					type: "xp"
+					xp: 35
+				}
+			]
+			tasks: [
+				{
+					id: "189231826BF69723"
+					item: {
+						count: 1
+						id: "tfc:food/wheat_bread"
+					}
+					type: "item"
+				}
+			]
+			x: 10d
+			y: 15d
+		}
+		{
+			dependencies: [
+				"324DEACCBBC981D3"
+			]
+			icon: {
+				id: "tfc:ceramic/pot"
+			}
+			id: "63872432B0859924"
+			rewards: [
+				{
+					id: "232AD0BB7E80B3CB"
+					team_reward: false
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "6F9658196BCE9C42"
+					item: {
+						count: 1
+						id: "tfc:ceramic/pot"
+					}
+					type: "item"
+				}
+			]
+			x: 10d
+			y: 17.5d
+		}
+		{
+			dependencies: [
+				"63872432B0859924"
+			]
+			icon: {
+				id: "tfc:jar/strawberry"
+			}
+			id: "3A05E0D3C4A8DCAE"
+			rewards: [
+				{
+					id: "2115B6CDF896FC86"
+					team_reward: false
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "1CDE95FF2E0D2EA0"
+					type: "checkmark"
+				}
+			]
+			x: 10d
+			y: 20d
+		}
+		{
+			dependencies: [
+				"3A05E0D3C4A8DCAE"
+			]
+			icon: {
+				id: "tfc:ceramic/large_vessel"
+			}
+			id: "36AE18517DC63E6A"
+			rewards: [
+				{
+					id: "6ACFDD98AE2DB883"
+					team_reward: false
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "26F44069B3AB37CD"
+					item: {
+						count: 1
+						id: "tfc:ceramic/large_vessel"
+					}
+					type: "item"
+				}
+			]
+			x: 15d
+			y: 22.5d
+		}
+		{
+			dependencies: [
+				"3A05E0D3C4A8DCAE"
+			]
+			icon: {
+				id: "tfc:wood/barrel/oak"
+			}
+			id: "13E1F0E354E19CFD"
+			rewards: [
+				{
+					id: "2015A529198E7304"
+					team_reward: false
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					id: "48F574710D07736B"
+					item: {
+						count: 1
+						id: "tfc:wood/barrel/oak"
+					}
+					type: "item"
+				}
+			]
+			x: 10d
+			y: 22.5d
+		}
+		{
+			dependencies: [
+				"13E1F0E354E19CFD"
+			]
+			icon: {
+				id: "tfc:powder/salt"
+			}
+			id: "76EC3FB0C6E7C62A"
+			rewards: [
+				{
+					id: "19F4BD2C1B8C35FB"
+					team_reward: false
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "0776A6CBC96D4F7E"
+					item: {
+						count: 1
+						id: "tfc:powder/salt"
+					}
+					type: "item"
+				}
+			]
+			x: 10d
+			y: 25d
+		}
+		{
+			dependencies: [
+				"68373C0EE3E58085"
+				"1DA87CC359FBE763"
+			]
+			icon: {
+				id: "occultism:otherstone"
+			}
+			id: "2D2668508B67D094"
+			rewards: [
+				{
+					id: "5AFD2A50CD85F292"
+					team_reward: false
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "2570EEF91BB66FF8"
+					item: {
+						count: 1
+						id: "occultism:otherstone"
+					}
+					type: "item"
+				}
+				{
+					id: "4103E2EE6E9367EF"
+					item: {
+						count: 1
+						id: "occultism:otherrock"
+					}
+					type: "item"
+				}
+			]
+			x: -20d
+			y: 30d
+		}
+		{
+			dependencies: [
+				"68373C0EE3E58085"
+			]
+			icon: {
+				id: "occultism:otherworld_essence"
+			}
+			id: "440C2D90BC1C80C5"
+			rewards: [
+				{
+					id: "37E64E27B3F84563"
+					team_reward: false
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "2C0AF4C5E4B88F0A"
+					item: {
+						count: 1
+						id: "occultism:otherworld_essence"
+					}
+					type: "item"
+				}
+			]
+			x: -25d
+			y: 30d
+		}
+		{
+			dependencies: [
+				"2D2668508B67D094"
+			]
+			icon: {
+				id: "occultism:burnt_otherstone"
+			}
+			id: "5592F9D4A558E5E8"
+			rewards: [
+				{
+					id: "77B5F1B402B53C25"
+					team_reward: false
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "49028ABB56AC84DF"
+					item: {
+						count: 1
+						id: "occultism:burnt_otherstone"
+					}
+					type: "item"
+				}
+			]
+			x: -22.5d
+			y: 32.5d
+		}
+		{
+			dependencies: [
+				"2D2668508B67D094"
+			]
+			icon: {
+				id: "occultism:otherworld_sapling_natural"
+			}
+			id: "158B3CD6AD2E339A"
+			rewards: [
+				{
+					id: "0EB415F4E02C28DF"
+					team_reward: false
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "5AA671242E7760DC"
+					item: {
+						count: 1
+						id: "occultism:otherworld_sapling_natural"
+					}
+					type: "item"
+				}
+			]
+			x: -17.5d
+			y: 32.5d
+		}
+		{
+			dependencies: [
+				"5592F9D4A558E5E8"
+				"158B3CD6AD2E339A"
+			]
+			icon: {
+				id: "occultism:chalk_white"
+			}
+			id: "7D5200DC653EC8AE"
+			rewards: [
+				{
+					id: "06BF5F1567A5EF12"
+					team_reward: false
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "65CE8FB4FD297C56"
+					item: {
+						count: 1
+						id: "occultism:chalk_white"
+					}
+					type: "item"
+				}
+			]
+			x: -20d
+			y: 35d
+		}
+		{
+			dependencies: [
+				"158B3CD6AD2E339A"
+				"545E7D33B52991D2"
+			]
+			icon: {
+				id: "occultism:divination_rod"
+			}
+			id: "50DA20D06EBA8913"
+			rewards: [
+				{
+					id: "6D6CCF3F4ABDAA8B"
+					team_reward: false
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "6EF203D04EBB4F9C"
+					item: {
+						count: 1
+						id: "occultism:divination_rod"
+					}
+					type: "item"
+				}
+			]
+			x: -12.5d
+			y: 30d
+		}
+		{
+			dependencies: [
+				"7D5200DC653EC8AE"
+			]
+			icon: {
+				id: "occultism:dictionary_of_spirits"
+			}
+			id: "0A443D3E05577DB7"
+			rewards: [
+				{
+					id: "5F7C184BDAF04B44"
+					team_reward: false
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "0EDE59206BC529A5"
+					item: {
+						count: 1
+						id: "occultism:dictionary_of_spirits"
+					}
+					type: "item"
+				}
+				{
+					id: "3D97DDBD33230695"
+					item: {
+						count: 1
+						id: "occultism:book_of_binding_bound_foliot"
+					}
+					type: "item"
+				}
+			]
+			x: -20d
+			y: 37.5d
+		}
+		{
+			dependencies: [
+				"0A443D3E05577DB7"
+				"377C367CC05DB02D"
+			]
+			icon: {
+				id: "occultism:ritual_dummy/summon_foliot_crusher"
+			}
+			id: "2EE2760FCE210DD5"
+			rewards: [
+				{
+					id: "10AC3F7E19EBFD8E"
+					team_reward: false
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "63ADAF646269872F"
+					type: "checkmark"
+				}
+			]
+			x: -15d
+			y: 40d
+		}
+	]
+}

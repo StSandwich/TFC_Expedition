@@ -1,0 +1,6 @@
+{
+  "type": "neoforge:add_features",
+  "biomes": "#tfce:tfc_overworld",
+  "features": "occultism:grove_underground",
+  "step": "underground_structures"
+}

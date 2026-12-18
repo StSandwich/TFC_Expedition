@@ -3,7 +3,9 @@
 	default_quest_shape: ""
 	filename: "tfce_tfc_life_addons"
 	group: "69652580D3C9E0AA"
-	icon: "tfccanes:walking_cane"
+	icon: {
+		id: "tfccanes:walking_cane"
+	}
 	id: "124474497C693B09"
 	images: [ ]
 	order_index: 0
@@ -12,7 +14,9 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["224119AD3073D53A"]
+			dependencies: [
+				"224119AD3073D53A"
+			]
 			icon: {
 				id: "tfc_glass_workshop:ceramic_lens_mold"
 			}
@@ -20,6 +24,7 @@
 			rewards: [
 				{
 					id: "1192D7D5D3A32C37"
+					team_reward: false
 					type: "xp"
 					xp: 15
 				}
@@ -30,11 +35,13 @@
 					type: "checkmark"
 				}
 			]
-			x: 0.0d
-			y: 0.0d
+			x: 0d
+			y: 8d
 		}
 		{
-			dependencies: ["64D6A49A1AD207DE"]
+			dependencies: [
+				"64D6A49A1AD207DE"
+			]
 			icon: {
 				id: "tfccanes:walking_cane"
 			}
@@ -42,6 +49,7 @@
 			rewards: [
 				{
 					id: "6BF85095B8A800BF"
+					team_reward: false
 					type: "xp"
 					xp: 20
 				}
@@ -56,11 +64,13 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: -2.0d
+			x: 5d
+			y: 8d
 		}
 		{
-			dependencies: ["5F1D7876F8CE1987"]
+			dependencies: [
+				"5F1D7876F8CE1987"
+			]
 			icon: {
 				id: "tfccanes:refined_walking_cane"
 			}
@@ -68,6 +78,7 @@
 			rewards: [
 				{
 					id: "0E4650DC3A8A6819"
+					team_reward: false
 					type: "xp"
 					xp: 20
 				}
@@ -82,11 +93,13 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: -2.0d
+			x: 10d
+			y: 8d
 		}
 		{
-			dependencies: ["07E7EF3B65528312"]
+			dependencies: [
+				"07E7EF3B65528312"
+			]
 			icon: {
 				id: "coralstfc:coral_powder"
 			}
@@ -94,6 +107,7 @@
 			rewards: [
 				{
 					id: "0632F1ACF0C06188"
+					team_reward: false
 					type: "xp"
 					xp: 20
 				}
@@ -108,8 +122,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 2.0d
+			x: 15d
+			y: 0d
 		}
 		{
 			dependencies: [
@@ -123,6 +137,7 @@
 			rewards: [
 				{
 					id: "07C5B19EDCAA126E"
+					team_reward: false
 					type: "xp"
 					xp: 20
 				}
@@ -137,8 +152,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 4.0d
+			x: 15d
+			y: 2d
 		}
 		{
 			dependencies: [
@@ -152,6 +167,7 @@
 			rewards: [
 				{
 					id: "44B6923598D16F85"
+					team_reward: false
 					type: "xp"
 					xp: 25
 				}
@@ -166,11 +182,13 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 0.0d
+			x: 10d
+			y: 0d
 		}
 		{
-			dependencies: ["61176E91640A3E71"]
+			dependencies: [
+				"61176E91640A3E71"
+			]
 			icon: {
 				id: "tfc_glass_workshop:bottle_mold"
 			}
@@ -178,6 +196,7 @@
 			rewards: [
 				{
 					id: "7780720B557089EA"
+					team_reward: false
 					type: "xp"
 					xp: 25
 				}
@@ -200,11 +219,13 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 2.0d
+			x: 10d
+			y: 2d
 		}
 		{
-			dependencies: ["2435E2612EF0E39F"]
+			dependencies: [
+				"2435E2612EF0E39F"
+			]
 			icon: {
 				id: "tfc:lens"
 			}
@@ -212,6 +233,7 @@
 			rewards: [
 				{
 					id: "30ED6584BA12930D"
+					team_reward: false
 					type: "xp"
 					xp: 25
 				}
@@ -226,11 +248,13 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 0.0d
+			x: 10d
+			y: 4d
 		}
 		{
-			dependencies: ["07E7EF3B65528312"]
+			dependencies: [
+				"07E7EF3B65528312"
+			]
 			icon: {
 				id: "rnr:crushed_base_course"
 			}
@@ -238,6 +262,7 @@
 			rewards: [
 				{
 					id: "23794D93AA31181C"
+					team_reward: false
 					type: "xp"
 					xp: 20
 				}
@@ -252,11 +277,13 @@
 					type: "item"
 				}
 			]
-			x: -2.0d
-			y: 2.0d
+			x: 0d
+			y: 0d
 		}
 		{
-			dependencies: ["61DED62A69444B63"]
+			dependencies: [
+				"61DED62A69444B63"
+			]
 			icon: {
 				id: "rnr:metal/mattock/copper"
 			}
@@ -264,6 +291,7 @@
 			rewards: [
 				{
 					id: "1049004822C663EB"
+					team_reward: false
 					type: "xp"
 					xp: 20
 				}
@@ -278,8 +306,8 @@
 					type: "item"
 				}
 			]
-			x: -2.0d
-			y: -2.0d
+			x: 5d
+			y: 0d
 		}
 		{
 			dependencies: [
@@ -293,6 +321,7 @@
 			rewards: [
 				{
 					id: "79774BB88CB33FB3"
+					team_reward: false
 					type: "xp"
 					xp: 25
 				}
@@ -307,11 +336,13 @@
 					type: "item"
 				}
 			]
-			x: -4.0d
-			y: 0.0d
+			x: 2.5d
+			y: 2d
 		}
 		{
-			dependencies: ["3C0B1DECB730237E"]
+			dependencies: [
+				"3C0B1DECB730237E"
+			]
 			icon: {
 				id: "rnr:flagstone/andesite"
 			}
@@ -319,6 +350,7 @@
 			rewards: [
 				{
 					id: "4706F67E8520DC51"
+					team_reward: false
 					type: "xp"
 					xp: 25
 				}
@@ -333,11 +365,13 @@
 					type: "item"
 				}
 			]
-			x: -6.0d
-			y: 0.0d
+			x: 0d
+			y: 4d
 		}
 		{
-			dependencies: ["3C0B1DECB730237E"]
+			dependencies: [
+				"3C0B1DECB730237E"
+			]
 			icon: {
 				id: "rnr:hoggin_mix"
 			}
@@ -345,6 +379,7 @@
 			rewards: [
 				{
 					id: "5DAC96E5A063489A"
+					team_reward: false
 					type: "xp"
 					xp: 25
 				}
@@ -359,11 +394,13 @@
 					type: "item"
 				}
 			]
-			x: -4.0d
-			y: 2.0d
+			x: 5d
+			y: 4d
 		}
 		{
-			dependencies: ["64D6A49A1AD207DE"]
+			dependencies: [
+				"64D6A49A1AD207DE"
+			]
 			icon: {
 				id: "rnr:ceramic_roof_tile"
 			}
@@ -371,6 +408,7 @@
 			rewards: [
 				{
 					id: "145A64F1B4DD1562"
+					team_reward: false
 					type: "xp"
 					xp: 25
 				}
@@ -393,8 +431,8 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: 4.0d
+			x: 15d
+			y: 8d
 		}
 	]
 }

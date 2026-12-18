@@ -1,0 +1,9 @@
+{
+  "ingredient": {
+    "tag": "tfce:disabled_createaddition_food"
+  },
+  "hunger": 4,
+  "saturation": 1.0,
+  "decay_modifier": 3.0,
+  "grain": 2.0
+}

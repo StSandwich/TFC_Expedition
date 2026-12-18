@@ -1,0 +1,68 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "tfcthings:config_enabled",
+      "flag": "enableCrowns"
+    }
+  ],
+  "name": "Crowns",
+  "category": "tfc:tfcthings",
+  "icon": "tfcthings:crown/gold_diamond",
+  "sortnum": 8,
+  "read_by_default": true,
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)Crowns$() are decorative helmet-slot items. Start from an empty gold or platinum crown and set a gem with a hammer using advanced shapeless crafting."
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "tfcthings:anvil/crown/gold_empty",
+      "text": "Forge an empty gold crown from a gold double sheet."
+    },
+    {
+      "type": "patchouli:text",
+      "text": "Platinum crowns require another mod to add platinum to the game. Their recipes are disabled in this pack; use gold crowns instead."
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfcthings:crafting/crown/gold_opal",
+      "text": "Set a gem into an empty gold crown using a hammer. TFC gem variants: opal, ruby, sapphire, and topaz."
+    },
+    {
+      "type": "patchouli:text",
+      "title": "Additional Variants",
+      "text": "Crown items are also registered for amethyst, diamond, emerald, agate, beryl, garnet, jade, jasper, and tourmaline. These become craftable when another mod provides the corresponding gem item."
+    }
+  ],
+  "extra_recipe_mappings": {
+    "tfcthings:crown/gold_empty": 1,
+    "tfcthings:crown/platinum_empty": 2,
+    "tfcthings:crown/gold_amethyst": 3,
+    "tfcthings:crown/platinum_amethyst": 3,
+    "tfcthings:crown/gold_diamond": 3,
+    "tfcthings:crown/platinum_diamond": 3,
+    "tfcthings:crown/gold_emerald": 3,
+    "tfcthings:crown/platinum_emerald": 3,
+    "tfcthings:crown/gold_opal": 3,
+    "tfcthings:crown/platinum_opal": 3,
+    "tfcthings:crown/gold_ruby": 3,
+    "tfcthings:crown/platinum_ruby": 3,
+    "tfcthings:crown/gold_sapphire": 3,
+    "tfcthings:crown/platinum_sapphire": 3,
+    "tfcthings:crown/gold_topaz": 3,
+    "tfcthings:crown/platinum_topaz": 3,
+    "tfcthings:crown/gold_agate": 3,
+    "tfcthings:crown/platinum_agate": 3,
+    "tfcthings:crown/gold_beryl": 3,
+    "tfcthings:crown/platinum_beryl": 3,
+    "tfcthings:crown/gold_garnet": 3,
+    "tfcthings:crown/platinum_garnet": 3,
+    "tfcthings:crown/gold_jade": 3,
+    "tfcthings:crown/platinum_jade": 3,
+    "tfcthings:crown/gold_jasper": 3,
+    "tfcthings:crown/platinum_jasper": 3,
+    "tfcthings:crown/gold_tourmaline": 3,
+    "tfcthings:crown/platinum_tourmaline": 3
+  }
+}

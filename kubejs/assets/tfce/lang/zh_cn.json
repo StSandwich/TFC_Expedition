@@ -2,5 +2,10 @@
   "fluid.tfce.molten_stone": "熔融岩石",
   "fluid.tfce.molten_andesite_alloy": "熔融安山合金",
   "upgrade.tfce.red_steel.adjective": "红钢",
-  "upgrade.tfce.blue_steel.adjective": "蓝钢"
+  "upgrade.tfce.blue_steel.adjective": "蓝钢",
+  "message.tfce.divination_rod.attuned": "占卜棒已调谐至 %s。",
+  "block.tfce.datura": "魔鬼之梦",
+  "block.tfce.datura_dead": "枯萎的魔鬼之梦",
+  "item.tfce.datura_seeds": "魔鬼之梦种子",
+  "item.tfce.datura": "魔鬼之梦果"
 }

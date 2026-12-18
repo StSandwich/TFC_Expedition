@@ -3,7 +3,9 @@
 	default_quest_shape: ""
 	filename: "tfce_environment"
 	group: "6F77A28DE6B124B3"
-	icon: "burningblock:burnt_log"
+	icon: {
+		id: "burningblock:burnt_log"
+	}
 	id: "7AD7DAD75DBEE059"
 	images: [ ]
 	order_index: 1
@@ -12,7 +14,9 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["224119AD3073D53A"]
+			dependencies: [
+				"224119AD3073D53A"
+			]
 			icon: {
 				id: "burningblock:burnt_log"
 			}
@@ -20,6 +24,7 @@
 			rewards: [
 				{
 					id: "1FCED9F16B443A2B"
+					team_reward: false
 					type: "xp"
 					xp: 20
 				}
@@ -34,11 +39,13 @@
 					type: "item"
 				}
 			]
-			x: 0.0d
-			y: -4.0d
+			x: 2.5d
+			y: 0d
 		}
 		{
-			dependencies: ["76736ED46B757B52"]
+			dependencies: [
+				"76736ED46B757B52"
+			]
 			icon: {
 				id: "burningblock:burnt_planks"
 			}
@@ -46,6 +53,7 @@
 			rewards: [
 				{
 					id: "2AEC3686F7E6F59E"
+					team_reward: false
 					type: "xp"
 					xp: 20
 				}
@@ -60,11 +68,13 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: -4.0d
+			x: 5d
+			y: 2d
 		}
 		{
-			dependencies: ["76736ED46B757B52"]
+			dependencies: [
+				"76736ED46B757B52"
+			]
 			icon: {
 				id: "burningblock:ash"
 			}
@@ -72,6 +82,7 @@
 			rewards: [
 				{
 					id: "6ABED130524543AF"
+					team_reward: false
 					type: "xp"
 					xp: 20
 				}
@@ -86,8 +97,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: -6.0d
+			x: 0d
+			y: 2d
 		}
 		{
 			dependencies: [
@@ -101,6 +112,7 @@
 			rewards: [
 				{
 					id: "4AF419269F6864B0"
+					team_reward: false
 					type: "xp"
 					xp: 25
 				}
@@ -113,11 +125,13 @@
 					type: "advancement"
 				}
 			]
-			x: 0.0d
-			y: 0.0d
+			x: 10d
+			y: 6d
 		}
 		{
-			dependencies: ["61DED62A69444B63"]
+			dependencies: [
+				"61DED62A69444B63"
+			]
 			icon: {
 				id: "firmalifehardcore:reinforced_entisol"
 			}
@@ -125,6 +139,7 @@
 			rewards: [
 				{
 					id: "256306B4C8B290F7"
+					team_reward: false
 					type: "xp"
 					xp: 20
 				}
@@ -139,11 +154,13 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 0.0d
+			x: 2.5d
+			y: 6d
 		}
 		{
-			dependencies: ["6B5F3F969933F2A4"]
+			dependencies: [
+				"6B5F3F969933F2A4"
+			]
 			icon: {
 				id: "firmalife:treated_wood_greenhouse_roof"
 			}
@@ -151,6 +168,7 @@
 			rewards: [
 				{
 					id: "7E69CC87A712A4FB"
+					team_reward: false
 					type: "xp"
 					xp: 20
 				}
@@ -163,8 +181,8 @@
 					type: "advancement"
 				}
 			]
-			x: 2.0d
-			y: 2.0d
+			x: 12.5d
+			y: 0d
 		}
 		{
 			dependencies: [
@@ -179,6 +197,7 @@
 			rewards: [
 				{
 					id: "324434855058DC83"
+					team_reward: false
 					type: "xp"
 					xp: 20
 				}
@@ -193,8 +212,8 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 2.0d
+			x: 12.5d
+			y: 2d
 		}
 	]
 }

@@ -1,0 +1,13 @@
+{
+  "book.occultism.dictionary_of_spirits.getting_started.demons_dream.spotlight.text": "Demon's Dream is a herb that gives humans the [#](ad03fc)Third Eye[#](), allowing them to see where the [#](ad03fc)Otherworld[#]() intersects with our own. In the world of TFC, cut a wild [TFC Sacred Datura](item://tfc:plant/sacred_datura) with any TFC knife (#c:tools/knife) to obtain [Demon's Dream Seeds](item://tfce:datura_seeds). Eat the grown fruit, or drink purified [Otherworld Essence](item://occultism:otherworld_essence) made from 9 seeds/fruit, to activate the Third Eye.",
+  "book.occultism.dictionary_of_spirits.getting_started.spirit_fire.spirit_fire_screenshot.text": "Throw [Demon's Dream Seeds](item://tfce:datura_seeds) on the ground, then right-click with a [TFC Firestarter](item://tfc:firestarter) to light Spirit Fire.",
+  "book.occultism.dictionary_of_spirits.getting_started.spirit_fire.otherstone_recipe.text": "In the world of TFC, throw [Raw Andesite](item://tfc:rock/raw/andesite) into Spirit Fire to obtain [Otherstone](item://occultism:otherstone).",
+  "book.occultism.dictionary_of_spirits.getting_started.spirit_fire.otherrock_recipe.text": "In the world of TFC, throw [Raw Diorite](item://tfc:rock/raw/diorite) into Spirit Fire to obtain [Otherrock](item://occultism:otherrock).",
+  "book.occultism.dictionary_of_spirits.getting_started.spirit_fire.otherworld_sapling_natural_recipe.text": "In the world of TFC, throw a [TFC Oak Sapling](item://tfc:wood/sapling/oak) into Spirit Fire to obtain an [Unstable Otherworld Sapling](item://occultism:otherworld_sapling_natural).",
+  "book.occultism.dictionary_of_spirits.getting_started.divination_rod.how_to_use.text": "[#](ad03fc)Shift-right-click[#]() a block to attune the rod:\n- [TFC Raw Andesite](item://tfc:rock/raw/andesite) → [Otherstone](item://occultism:otherstone)\n- [TFC Raw Diorite](item://tfc:rock/raw/diorite) → [Otherrock](item://occultism:otherrock)\n- Any TFC log / stripped log → Otherworld log / stripped log\n- Any TFC leaves → Otherworld leaves\n- Any TFC tin / zinc / gold / silver ore (any rock and grade) → search all variants of that ore\nThen [#](ad03fc)right-click[#]() and hold to search for the nearest target.",
+  "block.occultism.otherstone_natural": "Natural Otherstone",
+  "block.occultism.otherrock_natural": "Natural Otherrock",
+  "block.occultism.otherworld_log_natural": "Natural Otherworld Log",
+  "block.occultism.stripped_otherworld_log_natural": "Stripped Natural Otherworld Log",
+  "block.occultism.otherworld_leaves_natural": "Natural Otherworld Leaves"
+}

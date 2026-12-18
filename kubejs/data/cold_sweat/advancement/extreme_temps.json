@@ -1,0 +1,48 @@
+{
+  "parent": "cold_sweat:root",
+  "display": {
+    "icon": {
+      "id": "minecraft:dead_bush"
+    },
+    "title": {
+      "translate": "advancements.cold_sweat.extreme_temps.title"
+    },
+    "description": {
+      "translate": "advancements.cold_sweat.extreme_temps.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "too_cold": {
+      "trigger": "cold_sweat:temperature_changed",
+      "conditions": {
+        "temperature": [
+          {
+            "trait": "world",
+            "below": 0.0
+          }
+        ]
+      }
+    },
+    "too_hot": {
+      "trigger": "cold_sweat:temperature_changed",
+      "conditions": {
+        "temperature": [
+          {
+            "trait": "world",
+            "above": 1.6
+          }
+        ]
+      }
+    }
+  },
+  "requirements": [
+    [
+      "too_cold",
+      "too_hot"
+    ]
+  ]
+}

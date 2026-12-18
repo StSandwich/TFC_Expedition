@@ -1,0 +1,14 @@
+{
+  "name": "Dairy Products",
+  "category": "tfc:food",
+  "icon": "tfc:textures/item/food/cheese.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l:firmalife/cheese)See the Firmalife entry for the correct information.$()",
+      "title": "Dairy"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 14
+}

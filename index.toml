@@ -10,79 +10,179 @@ hash = "b2b898aa08952e4821ef9dabc9da84355f20acd849aa40d35f16688ff0c1975b"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
-hash = "e8b779ca0ee236524579659793e6f399380ec408b9d4ab2387b20323cda72f59"
+hash = "9c68174db3be57ec71fc9f57c7ff6bc173ed2b31c15b73dc04315181669f8a1a"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/tfce_ch1_arrival.snbt"
+hash = "ec6ceb28123a43b52fe46142de495498d6bae59b8031252f669ceba4eb744bed"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/tfce_ch2_primitive.snbt"
+hash = "73da258c440b49c7693a190e54f98700c0987c888588edd7ac1c091c7533ba24"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/tfce_ch3_gears.snbt"
+hash = "d1e789f4d4177d823dc9118b70cf0af5f8beab8363e317aafd89ad41ba4780d7"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/tfce_ch4_electric.snbt"
+hash = "8434d82bc79d64bef831cad39c8da0b628af8a08d97d4a3dbb5fd5a037722dff"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tfce_cold_sweat.snbt"
-hash = "16c17681eb6245388084b6f66ac203b60a62de3d03e5d6cc99d1b2923a3f3835"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/tfce_computercraft.snbt"
-hash = "fec6d384c9a68a0a26cc72032c936a1a69a6474c70150135c8335064e960416f"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/tfce_create_addons.snbt"
-hash = "5e97c4648a890ac59367f030b2461231d0e9a248805281bdc278cc3c556b7d7a"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/tfce_create_advanced.snbt"
-hash = "81ab0926a766b62625d8be2d5a0dad110faa9e0d19136341c02042d8194b33fe"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/tfce_create_start.snbt"
-hash = "038349cebefbe14024345e706bfe8589751c0d94e10e7285972a6612458bb5dc"
+hash = "baa40066edc3b47e5fc050708794decd32518e942bffe0554427e0a8ec495b84"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tfce_environment.snbt"
-hash = "6e2a8cacb6d173f4f5ad50ab58beda784814f9c83829c4c204767def7f8e6a3a"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/tfce_guide_start.snbt"
-hash = "9cce1ce4e0312716d954ea38c7d4d0bab878ec8ea2537df4a3c7741cb6563c5b"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/tfce_ie_start.snbt"
-hash = "1a9d3e680cb265b5656ea15d4caee41269b344ffa9daac85a413d3edf41207ea"
+hash = "856b8d4cf51e5a9738926ee4976f8c011c948f851089a5e8c39ab5c3e5d36098"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tfce_life_food.snbt"
-hash = "2ecb7c5db77760937d826a91dd26bc7bd266d09e9e7ee2d02231221ad7b1e09c"
+hash = "f2d71a74c3f3e15b07310a0a64f955fe7f005638533e950cfea25cf53cdfdfd0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tfce_life_preserve.snbt"
-hash = "ac3d8b172a8d6b2b1dc1c91d69055f7f81854b83bd413692fea1ed02635f4792"
+hash = "5dbebaf91205bdef85fa63d8c4278e37a5509fb2adbbf9190e21548047145082"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tfce_tfc_life_addons.snbt"
-hash = "5279485b1e9adfc53e0e1fb3ae9889677ef6abfea7e14bb55b97a268b54b192b"
-
-[[files]]
-file = "config/ftbquests/quests/chapters/tfce_tfc_start.snbt"
-hash = "4a423bcf2d21750b21fc37988f68ab4899a600cd72ec42091c0c49685247f9c6"
+hash = "ca3dfc6ae90f25b3106a434123038ea764e977037eaab8e5a04e33d5ef81a8b1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tfce_tfc_tech_addons.snbt"
-hash = "edf8d2a314b1bcea7c3fe36f003dd50f2a631756398cb93a366714498626786e"
+hash = "c5098f622bad8ff6809f8803d02bb9aa8fbd5365b196418a8ee10af6f08b5a54"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
-hash = "da77e416b557850f5cb1ab68d71de78f9fbc3cf3845e50cdb4dba3a8164f6e7f"
+hash = "1e1240b7e0fa82e1806108005a1d06b039851cf7bb908654e2ad2ba952fd20f4"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "aa9fec64a2e3fd7260d84682e1fb246ab0b5bfc61cebce60b0837eb931713446"
+hash = "ded3ec7221190380756749be09805bea099f511aec187e120f6d0a4a7edf3750"
 
 [[files]]
 file = "config/ftbquests/quests/lang/zh_cn.snbt"
-hash = "a7eee527113859aa61c45f866a960d169d5d98317395d1fa37e2ab051f9a3e33"
+hash = "4425fe59986fd0cb3a46b9ef95ee51b00a6796dc6d09eb01b7e49bc803087952"
+
+[[files]]
+file = "kubejs/assets/occultism/lang/en_us.json"
+hash = "f99cb4a4a5777b054af8206799a1993fa12308d77cd74cb6490fcf0658ddbb6a"
+
+[[files]]
+file = "kubejs/assets/occultism/lang/zh_cn.json"
+hash = "7ba728f6c5d4df4e40ee5ff336a10943211c5f1c881b085ae6fccb2fddc05e79"
+
+[[files]]
+file = "kubejs/assets/tfc/patchouli_books/field_guide/en_us/entries/advancedtfctech/fleshing_machine.json"
+hash = "083e83c5cf205b58fd2d3e68a33730e3fee6c7b760fd0775bd4f72823c7bf91d"
+
+[[files]]
+file = "kubejs/assets/tfc/patchouli_books/field_guide/en_us/entries/food/bread.json"
+hash = "093858282ebe39dd5bf79d01384ae98fdd5212a620abfb8a96ca7f8ec94aa011"
+
+[[files]]
+file = "kubejs/assets/tfc/patchouli_books/field_guide/en_us/entries/food/dairy.json"
+hash = "3bf824f4ac198fd248cae3454b54c229e4146c2926f89fb531c7c8096c9ba9b8"
+
+[[files]]
+file = "kubejs/assets/tfc/patchouli_books/field_guide/en_us/entries/roadsandroofs/making_a_roof.json"
+hash = "f58dbfc6d48527fb61dfe927c4ffbe666ca701d977a58e2d1918cca965544f22"
+
+[[files]]
+file = "kubejs/assets/tfc/patchouli_books/field_guide/en_us/entries/tfc_ie_changes/chemicals.json"
+hash = "11e23b7e446e46a4d7fe7ad4775f8803e8e783a13b77d333263207bf8a44cb9b"
+
+[[files]]
+file = "kubejs/assets/tfc/patchouli_books/field_guide/en_us/entries/tfcthings/crowns.json"
+hash = "a55db4714e6886b237fa2a125b1ebeb7435f2ed03b1d45b09f350fc4f80b2411"
+
+[[files]]
+file = "kubejs/assets/tfc/patchouli_books/field_guide/ja_jp/entries/food/bread.json"
+hash = "154f3b314d56b956d7b966c8e74be757058507272d5e78e2542306de42abcc41"
+
+[[files]]
+file = "kubejs/assets/tfc/patchouli_books/field_guide/ja_jp/entries/food/dairy.json"
+hash = "2f8bae334a5996669be784565a7c59b3c60ce0161f665b468329b943a2594640"
+
+[[files]]
+file = "kubejs/assets/tfc/patchouli_books/field_guide/ko_kr/entries/food/bread.json"
+hash = "ff668a2b5d414d7e4c3c141202a7ec698990bccbcccddc88332280525c56dbe2"
+
+[[files]]
+file = "kubejs/assets/tfc/patchouli_books/field_guide/ko_kr/entries/food/dairy.json"
+hash = "062d280a737c730ce505ff2754313c816a3ee42868189016cbc3c67e5a630103"
+
+[[files]]
+file = "kubejs/assets/tfc/patchouli_books/field_guide/pt_br/entries/food/bread.json"
+hash = "ea7fc5a21980402a427f9d142ab42353a460c04155dbc7ff1d2d503caac0fe63"
+
+[[files]]
+file = "kubejs/assets/tfc/patchouli_books/field_guide/pt_br/entries/food/dairy.json"
+hash = "6f9ee60a66a832d7aa6ac50b830e5c08ef8e58888a1706471dfdfc7b49501f3a"
+
+[[files]]
+file = "kubejs/assets/tfc/patchouli_books/field_guide/ru_ru/entries/advancedtfctech/fleshing_machine.json"
+hash = "7f1cbf4c14476ef7ef680cdc8317f54b9b34966b485faedc48783507eb5080cc"
+
+[[files]]
+file = "kubejs/assets/tfc/patchouli_books/field_guide/ru_ru/entries/food/bread.json"
+hash = "f6c0ff7de5f394a134508a25cab1f2630467946d7695979dbaf85de7469f7aa5"
+
+[[files]]
+file = "kubejs/assets/tfc/patchouli_books/field_guide/ru_ru/entries/food/dairy.json"
+hash = "8ec3355c317be077df5d2c221082f1c523c0805e811c220191294486a78678d9"
+
+[[files]]
+file = "kubejs/assets/tfc/patchouli_books/field_guide/ru_ru/entries/tfc_ie_changes/chemicals.json"
+hash = "c50cd7a9a3dd6a7029139a6cb8bd356c53a71c24caec5ffced55303ab5aeabc4"
+
+[[files]]
+file = "kubejs/assets/tfc/patchouli_books/field_guide/tr_tr/entries/food/bread.json"
+hash = "e77ffd556c5c88cbdcc85d37450e32fc7303a8a2d134ec3a908f99dd3472f2c0"
+
+[[files]]
+file = "kubejs/assets/tfc/patchouli_books/field_guide/tr_tr/entries/food/dairy.json"
+hash = "9dfc9440831959c520a0d399e36bf35b1094cbec2dc0d78e8ed05e3c1c06fc44"
+
+[[files]]
+file = "kubejs/assets/tfc/patchouli_books/field_guide/uk_ua/entries/food/bread.json"
+hash = "c58b229d4568eaf231884509f873be61140cafb90c61f4e230c9d6264b066cf3"
+
+[[files]]
+file = "kubejs/assets/tfc/patchouli_books/field_guide/uk_ua/entries/food/dairy.json"
+hash = "25f76c9ca6427b7f376705a58c49777299786e72d5ebcc5f8c7f6b281c1f3b89"
+
+[[files]]
+file = "kubejs/assets/tfc/patchouli_books/field_guide/zh_cn/entries/food/bread.json"
+hash = "0a5ca3cebd9594aec03a841955a3dfe0e75d131c2648c1c5def7e7c6a2ddc8a5"
+
+[[files]]
+file = "kubejs/assets/tfc/patchouli_books/field_guide/zh_cn/entries/food/dairy.json"
+hash = "9d82e9a62fb5349463b9f97ba5487bae39487d88bff44b3cbc9b02de1b824f28"
+
+[[files]]
+file = "kubejs/assets/tfc/patchouli_books/field_guide/zh_hk/entries/food/bread.json"
+hash = "4787ba540f5c79d9c1f9a5a0e87eed912ee353ebcc63760fc488df5fa2855671"
+
+[[files]]
+file = "kubejs/assets/tfc/patchouli_books/field_guide/zh_hk/entries/food/dairy.json"
+hash = "2f8bae334a5996669be784565a7c59b3c60ce0161f665b468329b943a2594640"
+
+[[files]]
+file = "kubejs/assets/tfc/patchouli_books/field_guide/zh_tw/entries/food/bread.json"
+hash = "44bb35c3855aff78983e39681daa6ccb400a4335b42cd9cd50b3664251973fca"
+
+[[files]]
+file = "kubejs/assets/tfc/patchouli_books/field_guide/zh_tw/entries/food/dairy.json"
+hash = "2f8bae334a5996669be784565a7c59b3c60ce0161f665b468329b943a2594640"
 
 [[files]]
 file = "kubejs/assets/tfce/lang/en_us.json"
-hash = "6488da5946338f2cb75418eb96a5101490ca0514741e4522f69ab1208c99ba27"
+hash = "80673f32ececb93dc71d566b90cb1be8baab07e5150aefe14d26f8e58845e7ff"
 
 [[files]]
 file = "kubejs/assets/tfce/lang/zh_cn.json"
-hash = "86fd4eefccbae1ac77a27f5847b1d38989d7b8c097ef22e57509d4be4ea36003"
+hash = "140249f11074d713f83700ebe0a076ddf92e301268f51190b33e6271750209c9"
 
 [[files]]
 file = "kubejs/assets/tfce/textures/block/molten_andesite_alloy_flow.png"
@@ -133,48 +233,28 @@ file = "kubejs/data/carryon/tags/entity_type/entity_whitelist.json"
 hash = "28ef7a0243306dd6a157c602067b43f56d55adb67d90a9d060536ffe48594dcd"
 
 [[files]]
+file = "kubejs/data/cold_sweat/advancement/desperate_measures.json"
+hash = "59cdb9b5d42ef110b6cd13ae006dbe91538d12de8a1fcce25e2a4239601f186f"
+
+[[files]]
+file = "kubejs/data/cold_sweat/advancement/extreme_temps.json"
+hash = "a81082dae0f2c43e656c329fdaf1af8c7311c407e37453a19b672c5369abfdb3"
+
+[[files]]
+file = "kubejs/data/cold_sweat/advancement/huddle_close.json"
+hash = "2400b8c9d5141c4f5c1943f8d1e4e215ce88930d2d090d50e4877c17e81234a9"
+
+[[files]]
+file = "kubejs/data/cold_sweat/advancement/recipes/thermometer.json"
+hash = "92bb2a37e82fc2b6ee76dbf1ce2f094dcea4f30bebc1b15454472bfc644950b2"
+
+[[files]]
+file = "kubejs/data/cold_sweat/advancement/recipes/waterskin.json"
+hash = "1bbcc2582954e3121c140061528e3a65f96fcccc7c578e3a404842cb4a645bb3"
+
+[[files]]
 file = "kubejs/data/cold_sweat/recipe/compat/create/waterskin_filling.json"
 hash = "dc3988cc966a2a3725817f345ab959020a45ba8a28d27446262fbd34efbc4e2f"
-
-[[files]]
-file = "kubejs/data/computercraft/recipe/turtle_advanced/minecraft/diamond_axe.json"
-hash = "3923c495d3902dff193d455f72749badc4333eef34e740ac54d2c770e14c7f2d"
-
-[[files]]
-file = "kubejs/data/computercraft/recipe/turtle_advanced/minecraft/diamond_hoe.json"
-hash = "499f49351cdb8a88b5d48f0e0987430d250b38693464194f90631900e9e01f6e"
-
-[[files]]
-file = "kubejs/data/computercraft/recipe/turtle_advanced/minecraft/diamond_pickaxe.json"
-hash = "62549a312f579c15ee5bcf11ce7189491333c25d7068b2a55c581d1143fa582b"
-
-[[files]]
-file = "kubejs/data/computercraft/recipe/turtle_advanced/minecraft/diamond_shovel.json"
-hash = "1598f3a2dbbfd3e87043d4b3214cb7851a071d77abc4d65801007ee8befbec53"
-
-[[files]]
-file = "kubejs/data/computercraft/recipe/turtle_advanced/minecraft/diamond_sword.json"
-hash = "a48112b8f9f00694ecde6b359154a33abc0f30bc5b9398b6aecf5dad9b93a021"
-
-[[files]]
-file = "kubejs/data/computercraft/recipe/turtle_normal/minecraft/diamond_axe.json"
-hash = "af40e98516f8c1d70344a89c3b20d2158745a255fc647ea528081735fb2499fe"
-
-[[files]]
-file = "kubejs/data/computercraft/recipe/turtle_normal/minecraft/diamond_hoe.json"
-hash = "17a0b3c59bfd1c442db665d5fc3fc38ce9da84bf23c76675d3ef41466d86f3ba"
-
-[[files]]
-file = "kubejs/data/computercraft/recipe/turtle_normal/minecraft/diamond_pickaxe.json"
-hash = "1e04609f959533294ec06bb0918a0adcf32cd680ca11e02bed55cce2bee62e27"
-
-[[files]]
-file = "kubejs/data/computercraft/recipe/turtle_normal/minecraft/diamond_shovel.json"
-hash = "250520e0642f8a4620c8aa2987ca8229b0a45d33fbb7e8757265380b60462c77"
-
-[[files]]
-file = "kubejs/data/computercraft/recipe/turtle_normal/minecraft/diamond_sword.json"
-hash = "1f3fc0dac8f59a8a8effb41d8801793d546ab86146bcc764391bbd9d554864e7"
 
 [[files]]
 file = "kubejs/data/coralstfc/recipe/milling/coral_block_yellow.json"
@@ -191,6 +271,22 @@ hash = "3799fa5857d612dede0baab3cbb6b7b36bedae544490e71e0224dea6fec8563b"
 [[files]]
 file = "kubejs/data/create/recipe/filling/honey_cookie.json"
 hash = "21b11674b18c3fb0d8292095cf7c12bca82ef4054ec3f1cd8d1e0222d1655629"
+
+[[files]]
+file = "kubejs/data/create/tfc/food/cake_base.json"
+hash = "d45851e2bb53b7ac039b61f63642df6680f1b736fbaddf1eebf2cffb1e046f96"
+
+[[files]]
+file = "kubejs/data/create/tfc/food/cake_base_baked.json"
+hash = "3cfc254342dd047a5edc5868c2dedc1923c0fca4071d678947a92734b37ee156"
+
+[[files]]
+file = "kubejs/data/create/tfc/food/chocolate_cake.json"
+hash = "f82c1e8d1e572dcec4235fd8b979cd90de399eb75534a167c43ed1ffe6aaf1d7"
+
+[[files]]
+file = "kubejs/data/create/tfc/food/honey_cake.json"
+hash = "15277e9eee22b84dea0d89a30ec5d34981907fa15387b57377527943c95f8447"
 
 [[files]]
 file = "kubejs/data/create_connected/loot_table/blocks/dye_depot_amber_fan_dyeing_catalyst.json"
@@ -289,8 +385,24 @@ file = "kubejs/data/farmersdelight/recipe/pie_crust_with_pie_dough.json"
 hash = "92fcb14d6f981f75aad9252222b2b2b8a6f43ba89d1cc5c82779fdb01f309754"
 
 [[files]]
+file = "kubejs/data/occultism/neoforge/biome_modifier/add_grove_underground.json"
+hash = "f8236abe8deb04ed30f6d268765be8b3c6c361826f1808f5b842d1dac3d02310"
+
+[[files]]
+file = "kubejs/data/occultism/worldgen/placed_feature/ore_silver.json"
+hash = "f3a4b768a10b90632daed3ab98404ed9301feabad4be56796d757d6d465c263c"
+
+[[files]]
+file = "kubejs/data/occultism/worldgen/placed_feature/ore_silver_deepslate.json"
+hash = "b88d370b82063e78a2b17e556a9ef04c0516b195b18d4e357b34c87c57fcd06c"
+
+[[files]]
 file = "kubejs/data/textile/curios/entities/textile_slots.json"
 hash = "b608a57faebeac2a13dcbe6859595445cc828489fd7628c7e7f411ffa1a1c2d7"
+
+[[files]]
+file = "kubejs/data/tfc/loot_table/blocks/plant/sacred_datura.json"
+hash = "0ba9cf9742a6de5014d93468fb1ea094928433cd74463ef88ff8be69af81e055"
 
 [[files]]
 file = "kubejs/data/tfc/loot_table/blocks/rock/magma/andesite.json"
@@ -325,12 +437,284 @@ file = "kubejs/data/tfc/tags/block/support_beams.json"
 hash = "d560df864d05f968c72c29cd07da554e3d3d0dd7d28b744978704f8236b1ac5f"
 
 [[files]]
+file = "kubejs/data/tfc_items/recipe/heating/aluminum/double_sheet.json"
+hash = "a2c525b5b11f8e7a7ce96bfc53766e57bff62b2b99210bb2756c3f5c67798ff3"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/aluminum/foil.json"
+hash = "eaf9e202842c4b879d20da1866c300c6aedf79e7afbf70728ad4e8182a06cd6e"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/aluminum/gear.json"
+hash = "d14d88333fd7831e0934038fe1aedaff90e5a6fb1ce5c9adb0af113a399c131b"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/aluminum/heavy_sheet.json"
+hash = "ce1d1b780b8ce693eca1444db172e8532bb16c239475b3949a61d45dd3c841b0"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/aluminum/nail_screw_rivet.json"
+hash = "d6f68797f68e190ef0e22d3c5fbee18506958d767b10787323706f4074573f84"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/aluminum/nugget.json"
+hash = "75a6739c13ad3fe4fbe28b8e88f5bf6b65a7c9cd078519e182ea43b5fa152c11"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/aluminum/ring.json"
+hash = "3dbf2fb10391eec03ed63d4135339f238dd1f207c76b8c921ead6868c0ef9d0a"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/aluminum/rod.json"
+hash = "814881cfe78f9f6249f982659636494a62ee0db77048612356345c4f6f6789d9"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/aluminum/stamen.json"
+hash = "3e61ba7c6c20957eab066ec19b2ecd842df6bdc180ddaea3dad10e1740fb5a75"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/aluminum/wire.json"
+hash = "e30606629cc66f60f77c7712d9097947b9bc3023ab08c7cc068b9db4d56b044e"
+
+[[files]]
 file = "kubejs/data/tfc_items/recipe/heating/blue_steel/nugget.json"
 hash = "ef33bb1ffa22131774f4d36e1ee3920fff95a1b7a26fb5c117a5845bd0663650"
 
 [[files]]
 file = "kubejs/data/tfc_items/recipe/heating/brass/nugget.json"
 hash = "74c7e77e7089dfcf1acf4b185203f387303397491df304d5fb88a832e9cb527d"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/bronze/foil.json"
+hash = "5843842169fe534f1d6ceecfd90c79643826aebdb0cbe53730efe3513dd4b98f"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/bronze/gear.json"
+hash = "3630480e10fc10d0f93e47b1d2f67e32460ccb708f75372dd66b32d504ab3b04"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/bronze/heavy_sheet.json"
+hash = "6c8b08219ec8c982103f833afe13ed28086af7f19632bfb6f90d9f67ba2240f7"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/bronze/nail_screw_rivet.json"
+hash = "f4fce663a608afcae03f4f45e87ae80065a90ab9600384957d8e4b4bd604b024"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/bronze/nail_screw_rivet_handful.json"
+hash = "fded488fe858ab1a166dc620745b41ffde930df39292175e60aba3eb3a5a9d75"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/bronze/nugget.json"
+hash = "7567669b40c65f5ec04d63d7d98c9c74dcbafd3d29209a848bbe06825ca6cbf4"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/bronze/ring.json"
+hash = "9da478cf70193ed8b8916250abcd30ba6a8f4f5fa1d3c23f3b4fbf8f841d442c"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/bronze/stamen.json"
+hash = "68cac937114e7b9f620f2a874c9c9262f13a23e5aa8a2a15f972141b2e75a158"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/bronze/wire.json"
+hash = "38230d9c85d24300da9b25700ea5486b59421e8fe8d1e6cc21070228c0d00b4d"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/constantan/double_sheet.json"
+hash = "20ba535a17b2de8beee83bae68fe202d474d75e117ebeb54e5cc737b795e7ab1"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/constantan/foil.json"
+hash = "d52bf7fcf66b688f647e29b581e30489124ebab36bae20d34b7b5b2552012baa"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/constantan/gear.json"
+hash = "bf2461638a612f218134e80242ae3348bc84fdddae66ef6ea139acfa98166ecb"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/constantan/heavy_sheet.json"
+hash = "202ea42168b614e800783653822edb552a967367beeb240954c0e5677077c667"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/constantan/nail_screw_rivet.json"
+hash = "6b34af81691a16b7225cb9b9200554793c09635449ab3490dfd4116189e02c2d"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/constantan/nugget.json"
+hash = "22897ae6ed23f57d6cd534ac33ba8287bbf08f7c4637a86d256ae57056ea18c1"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/constantan/ring.json"
+hash = "c020b5ab8d056ba28f9803a49b8644dd633c2b8b64c60701f435215044db86cd"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/constantan/rod.json"
+hash = "0f75ae6f57ccaceaa3d84dfe0277b58cb854caa83d5dd7b55d9635a4d9170fb8"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/constantan/stamen.json"
+hash = "593effbed1124d28931a5763a424e51c3c1f2ee18eca516a135d14422d2ce740"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/constantan/wire.json"
+hash = "7d6f02d1f228b346d7d5ef27a143502a3375b6d6250f638fa5d156d2490dec1d"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/electrum/double_sheet.json"
+hash = "6b6523b1c35989167401ced8d25c9615ce35d1f2901a27bfa942433ecfcc7c0e"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/electrum/foil.json"
+hash = "5e05b4ceb8697385cb7336fa9aab9430d4d220dee5175fb26edc86c1b47b39e5"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/electrum/gear.json"
+hash = "b7024439e417a70f2b6680e0f78cff354eff48c891b98e5aa61285b3bb68cc3c"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/electrum/heavy_sheet.json"
+hash = "5f9d1650f973abc5b1cdf844a0be043634ac7abf3be34098947e67888dad8edc"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/electrum/nail_screw_rivet.json"
+hash = "38c48d716fb8957d4ecf59a229b65251d102a16b56a0ff11c4f948d67296a602"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/electrum/nugget.json"
+hash = "36248d76af51eee4b06a18216c7c530ccc2f3a21c3c7fc910904b4fcc7ce2bfb"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/electrum/ring.json"
+hash = "43bcffd0aa6d1df52fa85ce8bf70ca63806b9082e62bada16ae8d43cfac4c45d"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/electrum/rod.json"
+hash = "961711a473792d86c954f62ad7a36c5ca377381b78c6a0136204177b348ffc7f"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/electrum/stamen.json"
+hash = "4b9f5c8d967098e9ba3a49ab647feac5dc3d42fa7115ecb6e5ca16a2139872e6"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/electrum/wire.json"
+hash = "67b118a58da902dde01357a4a3f9602b0fdc088a540076311ac4aef0ab7242c4"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/lead/double_sheet.json"
+hash = "fb9e6ac9b82d6bec2195a084725677126cef4c8e77853e406b83024322a25236"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/lead/foil.json"
+hash = "b8963445fa3a4b696807813881adae11b4df3ad1c6a20aaa33d896c26f393e82"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/lead/gear.json"
+hash = "6a15d1f37f3f4487cdcc9ead409960c00e6ed1362e7b93adf5712a81c10ecdff"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/lead/heavy_sheet.json"
+hash = "634927bf1e8819b0b9dd3797e8975b55d37bdf8b4abc8005d089c6435dfaa2d2"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/lead/nail_screw_rivet.json"
+hash = "0df96e97b477cf18d4b119793762e2c9e4b02818d480aadea56c580b50150538"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/lead/nugget.json"
+hash = "a6123ccd87547b8f74a07e30af9d97fe4fc1fab5f5d7c8798a7a368577891b1d"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/lead/ring.json"
+hash = "e4cb39427191511b98b7aeeae9c31658c3dd2bf6f5a4b950a364b7a36008614b"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/lead/rod.json"
+hash = "39d903972fb138e95569e6c557d1ed76035bfad935406b414fff2d57c6b802a6"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/lead/stamen.json"
+hash = "b2e602e42bebf961a7acc21e0ca17fb467b1e4e58c424eebf897da99605e5aee"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/lead/wire.json"
+hash = "4466fc557fc2c1ef7cf1080a9121df616ffd17b8cb2cb6c5f2a7700a7f02b640"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/silver/foil.json"
+hash = "145170e414d55a15649a6d825bae6e8772894f9a0a3ef750463a8d3bb13cf6bf"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/silver/gear.json"
+hash = "3a5389518ead4ed03ca2649f43ef5ef558f016b01f99b611173f1fb389b9f41e"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/silver/heavy_sheet.json"
+hash = "fc2b4f002c22e083d7164ce1923c395978b3965ab124c85d065c43502af21c48"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/silver/nail_screw_rivet.json"
+hash = "b596233029d0147719ee39e2d84c6050281eeff2e2de6b225832c8c5522c61a5"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/silver/nugget.json"
+hash = "a324823b5ad894199faef21920027855493e96e0a4371c885f2980173a148778"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/silver/ring.json"
+hash = "4b962e0babd320432a04dd746ef9dee4c41c01c0c28920c1274011f3284d811f"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/silver/stamen.json"
+hash = "aa18d7a1680c748d9f635241b6e5c23293aa8f88848c61d7aeae11d3babf5ab1"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/silver/wire.json"
+hash = "9f7be2a8784c6c1efb7725efe71bd0637bfde5dd88f916a2025a49756555ad76"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/uranium/double_sheet.json"
+hash = "a509cfd4510712dee0396a382a9f37c647a25e00578ec030c5a44567fc6527fe"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/uranium/foil.json"
+hash = "a000fd4adaba4e42a4da31af916a3dd81aa4a4f402296c4fa30e154a548f4cab"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/uranium/gear.json"
+hash = "f274a09f7c39376f14e64ab1f922c7ca5fb9734e60ca241cd4fdd325bcb00a07"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/uranium/heavy_sheet.json"
+hash = "cc547610ad0d4d62a6e56ddfec7fc39f9533684e7f85b7a49d4bb4873e4b3cdc"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/uranium/nail_screw_rivet.json"
+hash = "a62b333dc084a48b4492141bd3754e11c25ec819891ec12890b45529cbf39f93"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/uranium/nugget.json"
+hash = "3d09d522365946fe6dd9875d74af9a5bb1400ee3ce2a8c4b59b4b9ce04a3e693"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/uranium/ring.json"
+hash = "2f144169db7f962f6335dec6ebc907d360e7fd36ec7df5bd6e52583f0766ddbf"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/uranium/rod.json"
+hash = "0902054402e552c93cb65a934fb726a07c85ce545efd6d8857dabc6752583734"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/uranium/stamen.json"
+hash = "b9b8c4879b9de09b42224b1f96f83be5aeb3a89333886af2b07139bec65899f0"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/uranium/wire.json"
+hash = "7869f5acbafd9fd00e7b1b95c5cb68ae8dbf489b8a1499df01bfa57f7897ded3"
+
+[[files]]
+file = "kubejs/data/tfc_items/recipe/heating/zinc/nugget.json"
+hash = "6aea3f784e628c6aa665236086f12c98e49ca5f5fd353ae78f3daec98aa562db"
 
 [[files]]
 file = "kubejs/data/tfc_lumberjack/recipe/compat/immersiveengineering/sawmill/support/spruce.json"
@@ -341,44 +725,32 @@ file = "kubejs/data/tfc_more_coal/recipe/mineral/bituminous_coal.json"
 hash = "9ef9f212c5774d23707da233477ff360737acda73f62235683935b04dc469659"
 
 [[files]]
-file = "kubejs/data/tfce/computercraft/turtle_upgrade/blue_steel_axe.json"
-hash = "aeea316dc97078faebab1ffaedfb7f7f3a3e709e5fee9e98f352124087ef3c3f"
+file = "kubejs/data/tfce/advancement/story/any_bronze_anvil.json"
+hash = "4b08819dd8502d25600705868c17fac895a4d8a6206a263fa04e3a8395877ff9"
 
 [[files]]
-file = "kubejs/data/tfce/computercraft/turtle_upgrade/blue_steel_hoe.json"
-hash = "66fcd56588e947a9971e00b7c7b141b74f3dc461605c08debb9b25fd625c116f"
+file = "kubejs/data/tfce/advancement/story/any_bronze_double_sheet.json"
+hash = "39763b95c9d2a15330ef8ed5fbf3856a7833173bf932baffa20ead7d3104eca1"
 
 [[files]]
-file = "kubejs/data/tfce/computercraft/turtle_upgrade/blue_steel_pickaxe.json"
-hash = "806944ac28f5bd8db6c567afd9d62e4da2f6c6375341538edec51d4423e149ba"
+file = "kubejs/data/tfce/tags/item/any_bronze_anvil.json"
+hash = "d8240035ae7a00311991ee65183cae097f8e7d64b4417ddc9afefe5baaa3bb98"
 
 [[files]]
-file = "kubejs/data/tfce/computercraft/turtle_upgrade/blue_steel_shovel.json"
-hash = "030b24b8e66bdb98fb0a4366658374e82408f4adf18b1d7deec9a49af8e40821"
+file = "kubejs/data/tfce/tags/item/any_bronze_double_sheet.json"
+hash = "91768b6fe87257ffb7f3da953b67a050da83c1c8218dd88c39f54ebcaccb9e27"
 
 [[files]]
-file = "kubejs/data/tfce/computercraft/turtle_upgrade/blue_steel_sword.json"
-hash = "dbe5d634ae543a2ca7fad470343f802cd8a8eaa0e8969c4313b1bde664ab0edc"
+file = "kubejs/data/tfce/tags/item/disabled_createaddition_food.json"
+hash = "0c615d27d6e7932dab70603593b0d4b2098f06e605c17c7e8549a677ec84ef94"
 
 [[files]]
-file = "kubejs/data/tfce/computercraft/turtle_upgrade/red_steel_axe.json"
-hash = "06a92b68a8dedcc1b795a870f954799ac1d24334bb0ec5f33e317f67b073e1e1"
+file = "kubejs/data/tfce/tags/worldgen/biome/tfc_overworld.json"
+hash = "9b866e27aa6725dae4eed2cbf9efc70c9b86575a6625e745dc109cb990bc824a"
 
 [[files]]
-file = "kubejs/data/tfce/computercraft/turtle_upgrade/red_steel_hoe.json"
-hash = "f24c3618a294ed87711e84dbd65383828e4c2c08392a1786df1341dc34f06c6a"
-
-[[files]]
-file = "kubejs/data/tfce/computercraft/turtle_upgrade/red_steel_pickaxe.json"
-hash = "6e9fe2284109b603c60fe3887add51aab61e32e2c33d6223f63a739b8fc20d8f"
-
-[[files]]
-file = "kubejs/data/tfce/computercraft/turtle_upgrade/red_steel_shovel.json"
-hash = "63883cf5799a8460be0c4b35ee6438a59d62d678c87273d48678a41b0f6823ca"
-
-[[files]]
-file = "kubejs/data/tfce/computercraft/turtle_upgrade/red_steel_sword.json"
-hash = "76d1fafa5c8fd1e0d020afa19a5257cbb60a9fb52719f4c4a5fcfc9489087b04"
+file = "kubejs/data/tfce/tfc/climate_range/datura.json"
+hash = "f73f7e4e78b7ed56876b139a24cc00f665ac219d4f97a792896fe155008dec7d"
 
 [[files]]
 file = "kubejs/data/tfce/tfc/fluid_heat/molten_andesite_alloy.json"
@@ -497,16 +869,20 @@ file = "kubejs/server_scripts/const/metals.js"
 hash = "14fa431fbdba48b9db97d0a2fb580b8c0e93595a44205e9c0d23ddd33da46926"
 
 [[files]]
+file = "kubejs/server_scripts/event/occultism.js"
+hash = "8225c5fab1d37cc7ed61c121558f1ae0bdc475f7b1968254b3fefa31ee5ef14f"
+
+[[files]]
+file = "kubejs/server_scripts/event/primitive_creatures_spawn.js"
+hash = "e4d466ffe90e5136809a7c223652e00efb433a8538f19505a0661c0e5a44eaf8"
+
+[[files]]
 file = "kubejs/server_scripts/event/start.js"
 hash = "fb39434cf759de23af1b8da8de56b7632ac31679a378b0fe76367382c33dcaa2"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/coldsweat.js"
 hash = "01f98ca5b21081cb78cf503950a3ca4f032f0fd628670ff64850398bc4e542ac"
-
-[[files]]
-file = "kubejs/server_scripts/recipes/computercraft.js"
-hash = "a264d570d9c4dc47f5b67da05a67f621e06243f763280eb93f8a3e8b535fdb3e"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/copycats.js"
@@ -522,7 +898,7 @@ hash = "31cdcf99ef4b9dc2bd72d75ae9b0165b0668bfb697b963c214b6c84fe5b2cc40"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/create/tfc_compat.js"
-hash = "056c43709579954e4eaf06375183c0acbe3f16f5fce6e3621c33744b010de697"
+hash = "716f45ce5bbbb206885175269e4123cab24b514619d1433adcecf2fe4948dfaf"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/dashpanels.js"
@@ -541,12 +917,20 @@ file = "kubejs/server_scripts/recipes/metal/plates.js"
 hash = "e89c1c5e843f974d7f313644a2ec81a33e88f673864b302ad72eb4196b400f2e"
 
 [[files]]
+file = "kubejs/server_scripts/recipes/occultism/stage2.js"
+hash = "3997e07710a94e0056d0ba63a50abb09f395c949467376c41d6f3d4057a59804"
+
+[[files]]
 file = "kubejs/server_scripts/recipes/stonecutter.js"
 hash = "27c7d9f57cb2df15b59c8745dfe4275051cde0e81f26452142eb726dbdb95155"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/tfc/andesite_alloy.js"
 hash = "b051960d183e7d5ddab57c33dac246703e98e1681d6e9d6b8e1fc3e910efe259"
+
+[[files]]
+file = "kubejs/server_scripts/recipes/tfc/glass.js"
+hash = "a22b67b1efcc7eb797725ab33723efe70bd23d3a225c3ac0fd260603f0d8635f"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/tfc/nuggets.js"
@@ -565,12 +949,28 @@ file = "kubejs/server_scripts/tags/item.js"
 hash = "deeefb8ffde68106946383b23a708f6956a7603c9372639eedbcba168db4f1a2"
 
 [[files]]
+file = "kubejs/server_scripts/tags/occultism.js"
+hash = "3673b99c9bf4eeb360ff8e3cbc0a63582f1295572c0e223981a3cfe699d63ca0"
+
+[[files]]
 file = "kubejs/startup_scripts/00_bootstrap.js"
 hash = "35f5640657f18ec7d26fb28a347523971de0e71ff8bcb48732834322dce5a0c3"
 
 [[files]]
 file = "kubejs/startup_scripts/registry/fluids.js"
 hash = "506e825f454207d02f05603a19ae99c9ec01ed9733389eca35acdbbe2c14cf29"
+
+[[files]]
+file = "kubejs/startup_scripts/registry/occultism_crop.js"
+hash = "9d93b30dae5eeed1070125bb9276f92ff12a1177fed6aa153c0d4628aef0f957"
+
+[[files]]
+file = "local-jars/tfc-real-world-local.jar"
+hash = "9a3808a5aeed4cbf4fcc316e45ee4cd1106b33af8aadab70bc0924c9efc36e61"
+
+[[files]]
+file = "local-jars/tfce-local.jar"
+hash = "d548d87eb734a53770c7467fed5f2960ae27e523dc3abc91f082c15a3412f1fa"
 
 [[files]]
 file = "mods/a-handful-of-acorns.pw.toml"
@@ -635,16 +1035,6 @@ metafile = true
 [[files]]
 file = "mods/carry-on.pw.toml"
 hash = "838dbcb90c93bab58691e82c95045bd97c3e096e3a2680a00cf063e56ce35ce3"
-metafile = true
-
-[[files]]
-file = "mods/cc-tweaked.pw.toml"
-hash = "bef7f46e38b038b0ee236735061002f26eebc05da8ffabd14819cd9c31b312ec"
-metafile = true
-
-[[files]]
-file = "mods/cccbridge.pw.toml"
-hash = "0194091946d249681e33dd32a927122e844d4093c2f14165f2f99f92e028af11"
 metafile = true
 
 [[files]]
@@ -923,6 +1313,11 @@ hash = "8eab9f6fec8c18bea930589bb4f2c65406092f503bed2f96c5c1ad7885dfdebc"
 metafile = true
 
 [[files]]
+file = "mods/modonomicon.pw.toml"
+hash = "baffe975cc50a52d106aa2449dc539f000b339419f5527d85b7fc840efaf9cc1"
+metafile = true
+
+[[files]]
 file = "mods/moonlight.pw.toml"
 hash = "bfd585d193a73549fd3276833f477a2405a2da45c8764f9ca38c6d3bc65a6b79"
 metafile = true
@@ -935,6 +1330,11 @@ metafile = true
 [[files]]
 file = "mods/musket-mod.pw.toml"
 hash = "359f98f5d3028b8f9383258479cd2852054ad3475e18621b63b50864ff5852eb"
+metafile = true
+
+[[files]]
+file = "mods/occultism.pw.toml"
+hash = "8c23e63e94bb05069e27518d72d9671782892fe284f19a250b825e7bafb9d37f"
 metafile = true
 
 [[files]]
@@ -995,6 +1395,11 @@ metafile = true
 [[files]]
 file = "mods/seasonhud.pw.toml"
 hash = "2d73bfdcecc5803448fb17590fad0595c7b937a7b8dd283e72ef29f8725fbbec"
+metafile = true
+
+[[files]]
+file = "mods/smartbrainlib.pw.toml"
+hash = "6e7ce9c2aee5bb72d2698eb89035c9b2458d20daa0782e1a03cfba7a6647621e"
 metafile = true
 
 [[files]]
@@ -1129,7 +1534,7 @@ metafile = true
 
 [[files]]
 file = "mods/tfc-real-world.pw.toml"
-hash = "a861e95242503bb8aab6820d6390bb8199ef35d2f9a3bd46cce6945c29117e8b"
+hash = "d200eaa8433c7f04cf4f3e8161df907424ba771faa12346e556ffa28e7813d8a"
 metafile = true
 
 [[files]]
@@ -1173,11 +1578,6 @@ hash = "4e9142d9fc1d7d1a056d77380bd625436233f9b0253a09990c037e9b31772a83"
 metafile = true
 
 [[files]]
-file = "mods/tfc-volcanoes.pw.toml"
-hash = "344e490302ea94a4b2ab39f65d3b68abfd6ff2a29a3b3c4b93928aec7f7739b2"
-metafile = true
-
-[[files]]
 file = "mods/tfc-weld-button.pw.toml"
 hash = "cacf5fe4448dd60c0f572004aa1f34a0685c7c177202a8b8f0e61d238c4749d4"
 metafile = true
@@ -1185,6 +1585,11 @@ metafile = true
 [[files]]
 file = "mods/tfc-woodworking.pw.toml"
 hash = "d7333447a09581a3eb307d5f5eea0cd84b790b895d6e3745fe903a5bf899131e"
+metafile = true
+
+[[files]]
+file = "mods/tfce.pw.toml"
+hash = "afcfc89899dd20fd600e8aa411ccea812e82577ea74c76c0eddffa6e659b40cf"
 metafile = true
 
 [[files]]

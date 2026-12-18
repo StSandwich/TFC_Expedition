@@ -1,0 +1,17 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "tfc"
+    }
+  ],
+  "type": "tfc:heating",
+  "ingredient": {
+    "tag": "c:foils/silver"
+  },
+  "result_fluid": {
+    "id": "tfc:metal/silver",
+    "amount": 100
+  },
+  "temperature": 961
+}

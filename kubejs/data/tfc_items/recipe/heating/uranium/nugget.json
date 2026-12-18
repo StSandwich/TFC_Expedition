@@ -1,0 +1,20 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:not",
+      "value": {
+        "type": "neoforge:tag_empty",
+        "tag": "c:nuggets/uranium"
+      }
+    }
+  ],
+  "type": "tfc:heating",
+  "ingredient": {
+    "tag": "c:nuggets/uranium"
+  },
+  "result_fluid": {
+    "id": "tfc_ie_addon:metal/uranium",
+    "amount": 10
+  },
+  "temperature": 1130
+}

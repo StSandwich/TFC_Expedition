@@ -1,0 +1,13 @@
+{
+  "book.occultism.dictionary_of_spirits.getting_started.demons_dream.spotlight.text": "魔鬼之梦是一种能赋予人类[#](ad03fc)第三只眼[#]()的草药，让人看见[#](ad03fc)彼岸[#]()与现世的交汇。在群峦世界中，可以用任意群峦刀（#c:tools/knife）切取野生的[群峦神圣曼陀罗](item://tfc:plant/sacred_datura)来获得[魔鬼之梦种子](item://tfce:datura_seeds)。食用成熟的果实，或饮用由 9 颗种子/果实酿成并净化的[异界精华](item://occultism:otherworld_essence)，即可激活第三只眼。",
+  "book.occultism.dictionary_of_spirits.getting_started.spirit_fire.spirit_fire_screenshot.text": "把[魔鬼之梦种子](item://tfce:datura_seeds)丢到地面，再用[群峦打火器](item://tfc:firestarter)右键点燃，即可生成灵火。",
+  "book.occultism.dictionary_of_spirits.getting_started.spirit_fire.otherstone_recipe.text": "在群峦世界中，把[安山岩原岩](item://tfc:rock/raw/andesite)丢进灵火即可得到[彼岸石](item://occultism:otherstone)。",
+  "book.occultism.dictionary_of_spirits.getting_started.spirit_fire.otherrock_recipe.text": "在群峦世界中，把[闪长岩原岩](item://tfc:rock/raw/diorite)丢进灵火即可得到[彼岸岩](item://occultism:otherrock)。",
+  "book.occultism.dictionary_of_spirits.getting_started.spirit_fire.otherworld_sapling_natural_recipe.text": "在群峦世界中，把[群峦橡树苗](item://tfc:wood/sapling/oak)丢进灵火即可得到[不稳定异界树苗](item://occultism:otherworld_sapling_natural)。",
+  "book.occultism.dictionary_of_spirits.getting_started.divination_rod.how_to_use.text": "[#](ad03fc)潜行右键[#]()方块进行调谐：\n- [群峦安山岩原岩](item://tfc:rock/raw/andesite) → [彼岸石](item://occultism:otherstone)\n- [群峦闪长岩原岩](item://tfc:rock/raw/diorite) → [彼岸岩](item://occultism:otherrock)\n- 任意群峦原木 / 去皮原木 → 彼岸树原木 / 去皮原木\n- 任意群峦树叶 → 彼岸树叶\n- 任意群峦锡、锌、金、银矿石（任意岩层与品级）→ 搜索同类矿石的全部变体\n然后[#](ad03fc)右键[#]()并按住使用，开始寻找最近的目标。",
+  "block.occultism.otherstone_natural": "天然彼岸石",
+  "block.occultism.otherrock_natural": "天然彼岸岩",
+  "block.occultism.otherworld_log_natural": "天然彼岸原木",
+  "block.occultism.stripped_otherworld_log_natural": "去皮天然彼岸原木",
+  "block.occultism.otherworld_leaves_natural": "天然彼岸树叶"
+}

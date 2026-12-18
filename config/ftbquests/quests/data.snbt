@@ -1,3 +1,4 @@
+// 奖励规则：所有奖励设为个人奖励而不是团队共享奖励；每个 reward 显式写入 team_reward: false。
 {
 	default_autoclaim_rewards: "disabled"
 	default_consume_items: false

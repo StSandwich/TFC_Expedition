@@ -1,0 +1,14 @@
+{
+  "name": "烤面包",
+  "category": "tfc:food",
+  "icon": "tfc:textures/item/food/barley_bread.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l:firmalife/bread)请查看 Firmalife 的面包条目获取当前面包制作流程。$()",
+      "title": "面包"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 9
+}

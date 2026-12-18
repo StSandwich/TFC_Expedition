@@ -3,7 +3,9 @@
 	default_quest_shape: ""
 	filename: "tfce_tfc_tech_addons"
 	group: "69652580D3C9E0AA"
-	icon: "advancedtfctech:power_loom"
+	icon: {
+		id: "advancedtfctech:power_loom"
+	}
 	id: "3E765D342838FC94"
 	images: [ ]
 	order_index: 1
@@ -12,7 +14,9 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: ["12DBBBBAA650A1DE"]
+			dependencies: [
+				"12DBBBBAA650A1DE"
+			]
 			icon: {
 				id: "advancedtfctech:power_loom"
 			}
@@ -20,6 +24,7 @@
 			rewards: [
 				{
 					id: "19DBA166B6142B1C"
+					team_reward: false
 					type: "xp"
 					xp: 15
 				}
@@ -30,11 +35,13 @@
 					type: "checkmark"
 				}
 			]
-			x: 0.0d
-			y: 0.0d
+			x: 7.5d
+			y: 0d
 		}
 		{
-			dependencies: ["5B5D973ED4D1951A"]
+			dependencies: [
+				"5B5D973ED4D1951A"
+			]
 			icon: {
 				id: "advancedtfctech:pirn"
 			}
@@ -42,6 +49,7 @@
 			rewards: [
 				{
 					id: "1CB6C09F6042C6FE"
+					team_reward: false
 					type: "xp"
 					xp: 20
 				}
@@ -64,8 +72,8 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: -2.0d
+			x: 10d
+			y: 2d
 		}
 		{
 			dependencies: [
@@ -79,6 +87,7 @@
 			rewards: [
 				{
 					id: "4D28C356C136CB9B"
+					team_reward: false
 					type: "xp"
 					xp: 25
 				}
@@ -91,8 +100,8 @@
 					type: "advancement"
 				}
 			]
-			x: 4.0d
-			y: -2.0d
+			x: 10d
+			y: 4d
 		}
 		{
 			dependencies: [
@@ -106,6 +115,7 @@
 			rewards: [
 				{
 					id: "678D813CEA71D912"
+					team_reward: false
 					type: "xp"
 					xp: 25
 				}
@@ -118,8 +128,8 @@
 					type: "advancement"
 				}
 			]
-			x: 2.0d
-			y: 0.0d
+			x: 15d
+			y: 2d
 		}
 		{
 			dependencies: [
@@ -133,6 +143,7 @@
 			rewards: [
 				{
 					id: "7EB98A3385239243"
+					team_reward: false
 					type: "xp"
 					xp: 25
 				}
@@ -145,8 +156,8 @@
 					type: "advancement"
 				}
 			]
-			x: 4.0d
-			y: 0.0d
+			x: 0d
+			y: 2d
 		}
 		{
 			dependencies: [
@@ -160,6 +171,7 @@
 			rewards: [
 				{
 					id: "7A11C9111C9AD54A"
+					team_reward: false
 					type: "xp"
 					xp: 25
 				}
@@ -174,11 +186,13 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 2.0d
+			x: 5d
+			y: 2d
 		}
 		{
-			dependencies: ["45B01F0D97061DA7"]
+			dependencies: [
+				"45B01F0D97061DA7"
+			]
 			icon: {
 				id: "advancedtfctech:fleshing_machine"
 			}
@@ -186,6 +200,7 @@
 			rewards: [
 				{
 					id: "1CADFB08D4652429"
+					team_reward: false
 					type: "xp"
 					xp: 25
 				}
@@ -208,11 +223,13 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 4.0d
+			x: 5d
+			y: 4d
 		}
 		{
-			dependencies: ["4AD8BBCB002F5718"]
+			dependencies: [
+				"4AD8BBCB002F5718"
+			]
 			icon: {
 				id: "minecraft:leather"
 			}
@@ -220,6 +237,7 @@
 			rewards: [
 				{
 					id: "16EF5FFDBF213A33"
+					team_reward: false
 					type: "xp"
 					xp: 25
 				}
@@ -234,8 +252,8 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 2.0d
+			x: 5d
+			y: 6d
 		}
 	]
 }

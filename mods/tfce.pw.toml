@@ -1,0 +1,10 @@
+name = "TFCE"
+filename = "TFCE-NeoForge-1.21.1-0.1.0-local.jar"
+side = "both"
+
+# 本地开发构建：由 TFC_Expedition/local-jars/tfce-local.jar（指向 ../../TFCE/build/libs/）提供，
+# 通过本地 packwiz serve（http://127.0.0.1:8081）同步；重新编译后运行 packwiz refresh 更新哈希。
+[download]
+url = "http://127.0.0.1:8081/local-jars/tfce-local.jar"
+hash-format = "sha512"
+hash = "3ec382ea6685c50b3440afc2a8c763ddbb5f3c9689d95b37599152b8206ecd7f47e4e6800eeb7f3a4b0cbd3f29eacea3dcbe881c3d7c868fe4ebaa0f902ea1bf"

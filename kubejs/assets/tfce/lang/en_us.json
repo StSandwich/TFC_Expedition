@@ -2,5 +2,10 @@
   "fluid.tfce.molten_stone": "Molten Rock",
   "fluid.tfce.molten_andesite_alloy": "Molten Andesite Alloy",
   "upgrade.tfce.red_steel.adjective": "Red Steel",
-  "upgrade.tfce.blue_steel.adjective": "Blue Steel"
+  "upgrade.tfce.blue_steel.adjective": "Blue Steel",
+  "message.tfce.divination_rod.attuned": "The divination rod is now attuned to %s.",
+  "block.tfce.datura": "Demon's Dream",
+  "block.tfce.datura_dead": "Dead Demon's Dream",
+  "item.tfce.datura_seeds": "Demon's Dream Seeds",
+  "item.tfce.datura": "Demon's Dream Fruit"
 }

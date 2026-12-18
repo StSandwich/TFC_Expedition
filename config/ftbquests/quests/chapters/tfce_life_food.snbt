@@ -3,7 +3,9 @@
 	default_quest_shape: ""
 	filename: "tfce_life_food"
 	group: "60F303A4D1DE62F3"
-	icon: "farmersdelight:cooking_pot"
+	icon: {
+		id: "tfc:seeds/wheat"
+	}
 	id: "4D34F024A948B7A3"
 	images: [ ]
 	order_index: 0
@@ -12,323 +14,142 @@
 	quest_links: [ ]
 	quests: [
 		{
+			dependencies: [
+				"15C567AACA6D6F0E"
+			]
 			icon: {
-				id: "tfc:seeds/wheat"
+				id: "minecraft:water_bucket"
 			}
-			id: "15C567AACA6D6F0E"
+			id: "47D0782190076D66"
 			rewards: [
 				{
-					id: "6AE6269D7636EBD0"
+					id: "6DCA81AD5C584C3E"
+					team_reward: false
 					type: "xp"
-					xp: 20
+					xp: 15
 				}
 			]
 			tasks: [
 				{
-					id: "0FC4F3AF9A830FA2"
-					item: {
-						count: 1
-						id: "tfc:seeds/wheat"
-					}
-					type: "item"
+					id: "1F4F79818EA9D238"
+					type: "checkmark"
 				}
 			]
-			x: 0.0d
-			y: 0.0d
+			x: 0d
+			y: 0d
 		}
 		{
-			dependencies: ["15C567AACA6D6F0E"]
+			dependencies: [
+				"47D0782190076D66"
+			]
 			icon: {
-				id: "tfc:food/beef"
+				id: "tfc:compost"
 			}
-			id: "5933213F7D939B9A"
+			id: "6C499224BB562173"
 			rewards: [
 				{
-					id: "691C75BC46A607D0"
+					id: "13B98D2865E9B6BB"
+					team_reward: false
 					type: "xp"
 					xp: 20
 				}
 			]
 			tasks: [
 				{
-					advancement: "tfc:world/familiarity"
+					advancement: "tfc:world/compost"
 					criterion: ""
-					id: "1137B0A6015289FB"
+					id: "2635995E76661493"
 					type: "advancement"
 				}
 			]
-			x: 2.0d
-			y: 2.0d
+			x: 0d
+			y: 2.5d
 		}
 		{
-			dependencies: ["64D6A49A1AD207DE"]
+			dependencies: [
+				"6C499224BB562173"
+			]
 			icon: {
-				id: "farmersdelight:cutting_board"
+				id: "tfc:plant/green_apple_sapling"
 			}
-			id: "0FA68803231F47F4"
+			id: "4CD05A4854E6962F"
 			rewards: [
 				{
-					id: "25BF6739F412104E"
+					id: "1035F8E15552959E"
+					team_reward: false
 					type: "xp"
-					xp: 35
+					xp: 15
 				}
 			]
 			tasks: [
 				{
-					id: "253A59F97265C364"
-					item: {
-						count: 1
-						id: "farmersdelight:cutting_board"
-					}
-					type: "item"
+					id: "35151696A882C1C8"
+					type: "checkmark"
 				}
 			]
-			x: 0.0d
-			y: -2.0d
+			x: 0d
+			y: 5d
 		}
 		{
-			dependencies: ["0FA68803231F47F4"]
+			dependencies: [
+				"4CD05A4854E6962F"
+			]
 			icon: {
-				id: "farmersdelight:minced_beef"
+				id: "tfc:metal/fishing_rod/copper"
 			}
-			id: "3AA73E5D53D968B9"
+			id: "302F6A73B57FB178"
 			rewards: [
 				{
-					id: "54F2C5756C45B9F9"
-					type: "xp"
-					xp: 30
-				}
-			]
-			tasks: [
-				{
-					id: "3748C95B11B8D4BD"
-					item: {
-						count: 1
-						id: "farmersdelight:minced_beef"
-					}
-					type: "item"
-				}
-			]
-			x: 2.0d
-			y: -2.0d
-		}
-		{
-			dependencies: ["15C567AACA6D6F0E"]
-			icon: {
-				id: "farmersdelight:cabbage"
-			}
-			id: "7B62D739D9D8AA62"
-			rewards: [
-				{
-					id: "78EFE5697513C6CB"
+					id: "17FD928CB97E405C"
+					team_reward: false
 					type: "xp"
 					xp: 20
 				}
 			]
 			tasks: [
 				{
-					id: "523BFC48FA78FE69"
-					item: {
-						count: 1
-						id: "farmersdelight:cabbage"
-					}
-					type: "item"
+					advancement: "tfc:world/fishing"
+					criterion: ""
+					id: "63FA1D98C640E82F"
+					type: "advancement"
 				}
 			]
-			x: 4.0d
-			y: -2.0d
-		}
-		{
-			dependencies: ["616ED26BA168A921"]
-			icon: {
-				id: "tfc:food/wheat_bread"
-			}
-			id: "324DEACCBBC981D3"
-			rewards: [
-				{
-					id: "673E13CC1AA767F5"
-					type: "xp"
-					xp: 35
-				}
-			]
-			tasks: [
-				{
-					id: "189231826BF69723"
-					item: {
-						count: 1
-						id: "tfc:food/wheat_bread"
-					}
-					type: "item"
-				}
-			]
-			x: 6.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["40E9BDE193A5F724"]
-			icon: {
-				id: "farmersdelight:cooking_pot"
-			}
-			id: "46C2D60C26BD7D22"
-			rewards: [
-				{
-					id: "17CD12929E3C6532"
-					type: "xp"
-					xp: 45
-				}
-			]
-			tasks: [
-				{
-					id: "1AFD4B63833DB2E3"
-					item: {
-						count: 1
-						id: "farmersdelight:cooking_pot"
-					}
-					type: "item"
-				}
-			]
-			x: 6.0d
-			y: 2.0d
+			x: 0d
+			y: 7.5d
 		}
 		{
 			dependencies: [
-				"46C2D60C26BD7D22"
-				"3AA73E5D53D968B9"
-				"7B62D739D9D8AA62"
+				"63872432B0859924"
 			]
 			icon: {
-				id: "farmersdelight:beef_stew"
+				id: "tfc:wrought_iron_grill"
 			}
-			id: "474B376207838896"
+			id: "06A44C32832F8383"
 			rewards: [
 				{
-					id: "6949A531A6FCFCF2"
-					type: "xp"
-					xp: 40
-				}
-			]
-			tasks: [
-				{
-					id: "5925DA783B7A17E1"
-					item: {
-						count: 1
-						id: "farmersdelight:beef_stew"
-					}
-					type: "item"
-				}
-			]
-			x: 4.0d
-			y: 4.0d
-		}
-		{
-			dependencies: [
-				"46C2D60C26BD7D22"
-				"2D510546063721C6"
-			]
-			icon: {
-				id: "farmersdelight:skillet"
-			}
-			id: "54422ECD0EFC30F1"
-			rewards: [
-				{
-					id: "29AB18E8AE74586E"
-					type: "xp"
-					xp: 30
-				}
-			]
-			tasks: [
-				{
-					id: "33E8F3B5881773F6"
-					item: {
-						count: 1
-						id: "farmersdelight:skillet"
-					}
-					type: "item"
-				}
-			]
-			x: 6.0d
-			y: 4.0d
-		}
-		{
-			dependencies: ["1721012CF6D08DA8"]
-			icon: {
-				id: "firmalife:brick_oven_bottom"
-			}
-			id: "7BD0AA24B5AA0D9A"
-			rewards: [
-				{
-					id: "370994B5095D520C"
+					id: "6C5DE19FF6CAB0CB"
+					team_reward: false
 					type: "xp"
 					xp: 25
 				}
 			]
 			tasks: [
 				{
-					id: "029385235AB6342A"
+					id: "3D25CFB8036E8476"
 					item: {
 						count: 1
-						id: "firmalife:clay_oven_bottom"
+						id: "tfc:wrought_iron_grill"
 					}
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 0.0d
+			x: -22.5d
+			y: 5d
 		}
 		{
-			dependencies: ["6B5F3F969933F2A4"]
-			icon: {
-				id: "firmalife:mixing_bowl"
-			}
-			id: "37DFB57D7FEB3F87"
-			rewards: [
-				{
-					id: "7E83841719E4BC8E"
-					type: "xp"
-					xp: 20
-				}
+			dependencies: [
+				"302F6A73B57FB178"
 			]
-			tasks: [
-				{
-					id: "0965EF2E2E8E89F6"
-					item: {
-						count: 1
-						id: "firmalife:mixing_bowl"
-					}
-					type: "item"
-				}
-			]
-			x: 10.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["15C567AACA6D6F0E"]
-			icon: {
-				id: "afc:maple_sugar"
-			}
-			id: "114148DE054B472A"
-			rewards: [
-				{
-					id: "13CE260E7A5CA97A"
-					type: "xp"
-					xp: 20
-				}
-			]
-			tasks: [
-				{
-					id: "4288C3943C29C286"
-					item: {
-						count: 1
-						id: "afc:maple_sugar"
-					}
-					type: "item"
-				}
-			]
-			x: -2.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["15C567AACA6D6F0E"]
 			icon: {
 				id: "farmersdelight:organic_compost"
 			}
@@ -336,6 +157,7 @@
 			rewards: [
 				{
 					id: "2CFB0AF3865F83C2"
+					team_reward: false
 					type: "xp"
 					xp: 20
 				}
@@ -350,92 +172,189 @@
 					type: "item"
 				}
 			]
-			x: -2.0d
-			y: 2.0d
-		}
-		{
-			dependencies: ["15C567AACA6D6F0E"]
-			icon: {
-				id: "tfc:food/wheat_flour"
-			}
-			id: "6DB80ED015502554"
-			rewards: [
-				{
-					id: "70E8AE86DE99E52F"
-					type: "xp"
-					xp: 20
-				}
-			]
-			tasks: [
-				{
-					id: "749FCFC9CBFED8C6"
-					item: {
-						count: 1
-						id: "tfc:food/wheat_flour"
-					}
-					type: "item"
-				}
-			]
-			x: 2.0d
-			y: 0.0d
-		}
-		{
-			dependencies: ["6DB80ED015502554"]
-			icon: {
-				id: "tfc:food/wheat_dough"
-			}
-			id: "616ED26BA168A921"
-			rewards: [
-				{
-					id: "0A5D8877388E9924"
-					type: "xp"
-					xp: 20
-				}
-			]
-			tasks: [
-				{
-					id: "4846296238E1C7B0"
-					item: {
-						count: 1
-						id: "tfc:food/wheat_dough"
-					}
-					type: "item"
-				}
-			]
-			x: 4.0d
-			y: 0.0d
+			x: 0d
+			y: 10d
 		}
 		{
 			dependencies: [
-				"37DFB57D7FEB3F87"
-				"5933213F7D939B9A"
+				"15C567AACA6D6F0E"
 			]
 			icon: {
-				id: "firmalife:food/butter"
+				id: "afc:maple_sugar"
 			}
-			id: "244CF1ADB02C3D2C"
+			id: "114148DE054B472A"
 			rewards: [
 				{
-					id: "733C05E47B5C721B"
+					id: "13CE260E7A5CA97A"
+					team_reward: false
 					type: "xp"
 					xp: 20
 				}
 			]
 			tasks: [
 				{
-					id: "42B74086DA1D5F8E"
+					id: "4288C3943C29C286"
 					item: {
 						count: 1
-						id: "firmalife:food/butter"
+						id: "afc:maple_sugar"
 					}
 					type: "item"
 				}
 			]
-			x: 12.0d
-			y: 0.0d
+			x: -22.5d
+			y: 0d
 		}
 		{
-			dependencies: ["5F1D7876F8CE1987"]
+			dependencies: [
+				"0FA68803231F47F4"
+			]
+			icon: {
+				id: "farmersdelight:minced_beef"
+			}
+			id: "3AA73E5D53D968B9"
+			rewards: [
+				{
+					id: "54F2C5756C45B9F9"
+					team_reward: false
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "3748C95B11B8D4BD"
+					item: {
+						count: 1
+						id: "farmersdelight:minced_beef"
+					}
+					type: "item"
+				}
+			]
+			x: -12.5d
+			y: 0d
+		}
+		{
+			dependencies: [
+				"15C567AACA6D6F0E"
+			]
+			icon: {
+				id: "farmersdelight:cabbage"
+			}
+			id: "7B62D739D9D8AA62"
+			rewards: [
+				{
+					id: "78EFE5697513C6CB"
+					team_reward: false
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "523BFC48FA78FE69"
+					item: {
+						count: 1
+						id: "farmersdelight:cabbage"
+					}
+					type: "item"
+				}
+			]
+			x: -22.5d
+			y: 10d
+		}
+		{
+			dependencies: [
+				"3AA73E5D53D968B9"
+				"40E9BDE193A5F724"
+			]
+			icon: {
+				id: "farmersdelight:cooking_pot"
+			}
+			id: "46C2D60C26BD7D22"
+			rewards: [
+				{
+					id: "17CD12929E3C6532"
+					team_reward: false
+					type: "xp"
+					xp: 45
+				}
+			]
+			tasks: [
+				{
+					id: "1AFD4B63833DB2E3"
+					item: {
+						count: 1
+						id: "farmersdelight:cooking_pot"
+					}
+					type: "item"
+				}
+			]
+			x: -12.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"46C2D60C26BD7D22"
+			]
+			icon: {
+				id: "farmersdelight:beef_stew"
+			}
+			id: "474B376207838896"
+			rewards: [
+				{
+					id: "6949A531A6FCFCF2"
+					team_reward: false
+					type: "xp"
+					xp: 40
+				}
+			]
+			tasks: [
+				{
+					id: "5925DA783B7A17E1"
+					item: {
+						count: 1
+						id: "farmersdelight:beef_stew"
+					}
+					type: "item"
+				}
+			]
+			x: -15d
+			y: 5d
+		}
+		{
+			dependencies: [
+				"46C2D60C26BD7D22"
+				"2D510546063721C6"
+			]
+			icon: {
+				id: "farmersdelight:skillet"
+			}
+			id: "54422ECD0EFC30F1"
+			rewards: [
+				{
+					id: "29AB18E8AE74586E"
+					team_reward: false
+					type: "xp"
+					xp: 30
+				}
+			]
+			tasks: [
+				{
+					id: "33E8F3B5881773F6"
+					item: {
+						count: 1
+						id: "farmersdelight:skillet"
+					}
+					type: "item"
+				}
+			]
+			x: -10d
+			y: 5d
+		}
+		{
+			dependencies: [
+				"5F1D7876F8CE1987"
+			]
 			icon: {
 				id: "farmersdelight:stove"
 			}
@@ -443,6 +362,7 @@
 			rewards: [
 				{
 					id: "12C3A7D8DD103077"
+					team_reward: false
 					type: "xp"
 					xp: 25
 				}
@@ -457,8 +377,95 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 4.0d
+			x: 20d
+			y: 0d
+		}
+		{
+			dependencies: [
+				"1721012CF6D08DA8"
+			]
+			icon: {
+				id: "firmalife:clay_oven_bottom"
+			}
+			id: "7BD0AA24B5AA0D9A"
+			rewards: [
+				{
+					id: "370994B5095D520C"
+					team_reward: false
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "029385235AB6342A"
+					item: {
+						count: 1
+						id: "firmalife:clay_oven_bottom"
+					}
+					type: "item"
+				}
+			]
+			x: 12.5d
+			y: 0d
+		}
+		{
+			dependencies: [
+				"7BD0AA24B5AA0D9A"
+			]
+			icon: {
+				id: "firmalife:mixing_bowl"
+			}
+			id: "37DFB57D7FEB3F87"
+			rewards: [
+				{
+					id: "7E83841719E4BC8E"
+					team_reward: false
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "0965EF2E2E8E89F6"
+					item: {
+						count: 1
+						id: "firmalife:mixing_bowl"
+					}
+					type: "item"
+				}
+			]
+			x: 12.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"37DFB57D7FEB3F87"
+			]
+			icon: {
+				id: "firmalife:food/butter"
+			}
+			id: "244CF1ADB02C3D2C"
+			rewards: [
+				{
+					id: "733C05E47B5C721B"
+					team_reward: false
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "42B74086DA1D5F8E"
+					item: {
+						count: 1
+						id: "firmalife:food/butter"
+					}
+					type: "item"
+				}
+			]
+			x: 12.5d
+			y: 5d
 		}
 	]
 }

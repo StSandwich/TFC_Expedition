@@ -3,7 +3,9 @@
 	default_quest_shape: ""
 	filename: "tfce_cold_sweat"
 	group: "6F77A28DE6B124B3"
-	icon: "cold_sweat:thermometer"
+	icon: {
+		id: "cold_sweat:thermometer"
+	}
 	id: "5CCE4B130591F905"
 	images: [ ]
 	order_index: 0
@@ -19,6 +21,7 @@
 			rewards: [
 				{
 					id: "65404357662ED220"
+					team_reward: false
 					type: "xp"
 					xp: 15
 				}
@@ -31,11 +34,13 @@
 					type: "advancement"
 				}
 			]
-			x: 0.0d
-			y: 0.0d
+			x: 10d
+			y: 0d
 		}
 		{
-			dependencies: ["3C79BAC3B7074869"]
+			dependencies: [
+				"3C79BAC3B7074869"
+			]
 			icon: {
 				id: "cold_sweat:thermometer"
 			}
@@ -43,6 +48,7 @@
 			rewards: [
 				{
 					id: "0274AC45520DDD80"
+					team_reward: false
 					type: "xp"
 					xp: 20
 				}
@@ -57,11 +63,13 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: -2.0d
+			x: 10d
+			y: 2d
 		}
 		{
-			dependencies: ["6B007506826C9C37"]
+			dependencies: [
+				"186F87BD3E2A0142"
+			]
 			icon: {
 				id: "cold_sweat:waterskin"
 			}
@@ -69,6 +77,7 @@
 			rewards: [
 				{
 					id: "2AB47D1B1E271EED"
+					team_reward: false
 					type: "xp"
 					xp: 20
 				}
@@ -83,11 +92,13 @@
 					type: "item"
 				}
 			]
-			x: 2.0d
-			y: 2.0d
+			x: 0d
+			y: 10d
 		}
 		{
-			dependencies: ["33B77A9C4DEC641E"]
+			dependencies: [
+				"33B77A9C4DEC641E"
+			]
 			icon: {
 				id: "cold_sweat:boiler"
 			}
@@ -95,6 +106,7 @@
 			rewards: [
 				{
 					id: "2EACE1900E914654"
+					team_reward: false
 					type: "xp"
 					xp: 25
 				}
@@ -117,11 +129,13 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: -2.0d
+			x: 10d
+			y: 4d
 		}
 		{
-			dependencies: ["63A6450D9EEC3C9D"]
+			dependencies: [
+				"63A6450D9EEC3C9D"
+			]
 			icon: {
 				id: "cold_sweat:hearth"
 			}
@@ -129,6 +143,7 @@
 			rewards: [
 				{
 					id: "48A7A90CB2093FF1"
+					team_reward: false
 					type: "xp"
 					xp: 25
 				}
@@ -151,11 +166,13 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: -2.0d
+			x: 5d
+			y: 10d
 		}
 		{
-			dependencies: ["1721012CF6D08DA8"]
+			dependencies: [
+				"1721012CF6D08DA8"
+			]
 			icon: {
 				id: "cold_sweat:thermolith"
 			}
@@ -163,6 +180,7 @@
 			rewards: [
 				{
 					id: "239EBF292562A9D3"
+					team_reward: false
 					type: "xp"
 					xp: 20
 				}
@@ -177,11 +195,13 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 0.0d
+			x: 2.5d
+			y: 10d
 		}
 		{
-			dependencies: ["6D984364DA17217D"]
+			dependencies: [
+				"6D984364DA17217D"
+			]
 			icon: {
 				id: "cold_sweat:soulspring_lamp"
 			}
@@ -189,6 +209,7 @@
 			rewards: [
 				{
 					id: "0A32A8D18BBB4592"
+					team_reward: false
 					type: "xp"
 					xp: 25
 				}
@@ -203,8 +224,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: -2.0d
+			x: 7.5d
+			y: 10d
 		}
 		{
 			dependencies: [
@@ -218,6 +239,7 @@
 			rewards: [
 				{
 					id: "4E14179F1F199FF7"
+					team_reward: false
 					type: "xp"
 					xp: 20
 				}
@@ -232,11 +254,13 @@
 					type: "item"
 				}
 			]
-			x: 4.0d
-			y: 2.0d
+			x: 2.5d
+			y: 0d
 		}
 		{
-			dependencies: ["3D6453D7DF93F049"]
+			dependencies: [
+				"3D6453D7DF93F049"
+			]
 			icon: {
 				id: "tfc_coldsweat:burlap_chestplate"
 			}
@@ -244,6 +268,7 @@
 			rewards: [
 				{
 					id: "5173DD7D9043D32A"
+					team_reward: false
 					type: "xp"
 					xp: 20
 				}
@@ -258,11 +283,13 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 2.0d
+			x: 0d
+			y: 2d
 		}
 		{
-			dependencies: ["374B0DFF92970554"]
+			dependencies: [
+				"374B0DFF92970554"
+			]
 			icon: {
 				id: "tfc_coldsweat:wool_chestplate"
 			}
@@ -270,6 +297,7 @@
 			rewards: [
 				{
 					id: "5E847C59A6EC1837"
+					team_reward: false
 					type: "xp"
 					xp: 25
 				}
@@ -292,11 +320,13 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 2.0d
+			x: 0d
+			y: 4d
 		}
 		{
-			dependencies: ["44A792B4D49582C4"]
+			dependencies: [
+				"44A792B4D49582C4"
+			]
 			icon: {
 				id: "cold_sweat:goat_fur_chestplate"
 			}
@@ -304,6 +334,7 @@
 			rewards: [
 				{
 					id: "6C831EE35D76105F"
+					team_reward: false
 					type: "xp"
 					xp: 15
 				}
@@ -316,13 +347,13 @@
 					type: "advancement"
 				}
 			]
-			x: 10.0d
-			y: 2.0d
+			x: 0d
+			y: 6d
 		}
 		{
 			dependencies: [
 				"3D6453D7DF93F049"
-				"6B007506826C9C37"
+				"186F87BD3E2A0142"
 			]
 			icon: {
 				id: "coldsweat_altitude:windproof_lining"
@@ -331,6 +362,7 @@
 			rewards: [
 				{
 					id: "27D99641C55D212E"
+					team_reward: false
 					type: "xp"
 					xp: 25
 				}
@@ -345,11 +377,13 @@
 					type: "item"
 				}
 			]
-			x: 6.0d
-			y: 4.0d
+			x: 5d
+			y: 2d
 		}
 		{
-			dependencies: ["65A2FF791FD3945D"]
+			dependencies: [
+				"65A2FF791FD3945D"
+			]
 			icon: {
 				id: "create:steam_engine"
 			}
@@ -357,6 +391,7 @@
 			rewards: [
 				{
 					id: "5B19861FA8223C13"
+					team_reward: false
 					type: "xp"
 					xp: 15
 				}
@@ -371,8 +406,8 @@
 					type: "item"
 				}
 			]
-			x: 8.0d
-			y: 0.0d
+			x: 10d
+			y: 10d
 		}
 	]
 }

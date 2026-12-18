@@ -1,0 +1,45 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "too_cold": {
+      "trigger": "cold_sweat:temperature_changed",
+      "conditions": {
+        "temperature": [
+          {
+            "trait": "world",
+            "below": 0.0
+          }
+        ]
+      }
+    },
+    "too_hot": {
+      "trigger": "cold_sweat:temperature_changed",
+      "conditions": {
+        "temperature": [
+          {
+            "trait": "world",
+            "above": 1.6
+          }
+        ]
+      }
+    },
+    "has_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "cold_sweat:thermometer"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "too_cold",
+      "too_hot",
+      "has_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "cold_sweat:thermometer"
+    ]
+  }
+}

@@ -1,7 +1,0 @@
-{
-  "type": "computercraft:tool",
-  "adjective": {
-    "translate": "upgrade.tfce.red_steel.adjective"
-  },
-  "item": "tfc:metal/axe/red_steel"
-}

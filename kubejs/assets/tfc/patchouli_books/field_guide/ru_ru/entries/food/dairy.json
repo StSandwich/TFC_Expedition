@@ -1,0 +1,14 @@
+{
+  "name": "Молочные продукты",
+  "category": "tfc:food",
+  "icon": "tfc:textures/item/food/cheese.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l:firmalife/cheese)Правильную информацию см. в записи Firmalife.$()",
+      "title": "Молочные продукты"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 14
+}

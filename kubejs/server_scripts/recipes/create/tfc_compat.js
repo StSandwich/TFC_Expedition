@@ -32,23 +32,11 @@ ServerEvents.recipes(event => {
     result: { count: 1, id: 'minecraft:cake' }
   }).id('kubejs:crafting/create_cake')
 
-  // 2. TFC 作物通过 Create 石磨/粉碎轮加工面粉（替代原版小麦）
+  // 2. TFC 谷物通过 Create 石磨加工面粉（替代原版小麦）
+  //    tfcreate-compat 1.0.1 已自带 6 条 tfcreate:milling/*_milling
+  //    （大麦/玉米/燕麦/水稻/黑麦/小麦，150 tick，产出对应 TFC 面粉），
+  //    此处只移除 Create 原版小麦配方，不再重复添加 tfce:milling/*_flour。
   event.remove({ id: 'create:milling/wheat' })
-  ;[
-    ['barley', '大麦'],
-    ['maize', '玉米'],
-    ['oat', '燕麦'],
-    ['rice', '水稻'],
-    ['rye', '黑麦'],
-    ['wheat', '小麦']
-  ].forEach(([grain]) => {
-    event.custom({
-      type: 'create:milling',
-      ingredients: [{ item: `tfc:food/${grain}_grain` }],
-      processing_time: 150,
-      results: [{ id: `tfc:food/${grain}_flour` }]
-    }).id(`tfce:milling/${grain}_flour`)
-  })
 
   // 3. 原版甘蔗在 TFC 世界不可得（TFC Canes 是手杖，不是甘蔗）
   ;[

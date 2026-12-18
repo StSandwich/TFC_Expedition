@@ -1,0 +1,14 @@
+{
+  "name": "乳制品",
+  "category": "tfc:food",
+  "icon": "tfc:textures/item/food/cheese.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l:firmalife/cheese)请查看 Firmalife 的奶酪条目获取当前乳制品与凝乳流程。$()",
+      "title": "乳制品"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 14
+}
