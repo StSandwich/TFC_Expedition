@@ -1,0 +1,7 @@
+mode = "fast"
+chunk_rebuild_scheduler = "culling"
+
+[adaptive_ticking]
+    slow = 4
+    slower = 6
+    background_sleep = true

@@ -1,0 +1,14 @@
+{
+  "__comment__": "This file was automatically created by mcresources",
+  "name": "动能发电机兼容",
+  "category": "tfc:tfc_ie_changes",
+  "icon": "immersiveengineering:dynamo",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "动能发电机现在能与群峦机械动力的水车风车连接发电啦！$(br)他们比沉浸工程本体造价更低，但发电量较少。"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 13
+}

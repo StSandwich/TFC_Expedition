@@ -11,11 +11,6 @@
       "tag": "#occultism:foundation_glyphs_any",
       "display": "occultism:chalk_glyph_white"
     },
-    "1": {
-      "type": "modonomicon:tag",
-      "tag": "#minecraft:candles",
-      "display": "minecraft:candle"
-    },
     "F": {
       "type": "modonomicon:block",
       "block": "tfc:fire_bricks"
@@ -38,9 +33,9 @@
     [
       "F__C__F",
       "_WWXWW_",
-      "_W1_1W_",
+      "_W___W_",
       "CX_0_XC",
-      "_W1_1W_",
+      "_W___W_",
       "_WWXWW_",
       "F__C__F"
     ],

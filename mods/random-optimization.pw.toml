@@ -1,0 +1,13 @@
+name = "Random Optimization"
+filename = "randomoptimization-1.8.0-all-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Mjoo9rPv/versions/aRPtsQMt/randomoptimization-1.8.0-all-1.21.1.jar"
+hash-format = "sha512"
+hash = "fb25454d44bec8c880d11736568a57f1d250a0fca70b895c06196b3377ec20d7720381dc881b287a236b1b2a4abb55a23ea5e9870640147bcc1f281df96e619b"
+
+[update]
+[update.modrinth]
+mod-id = "Mjoo9rPv"
+version = "aRPtsQMt"

@@ -1,0 +1,2 @@
+# Track moving structures up to 16 chunks away. Keep Sable's default UDP support.
+sub_level_tracking_range = 256.0

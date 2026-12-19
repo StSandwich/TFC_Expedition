@@ -1,0 +1,4 @@
+limitUpdates = true
+
+[flw_backends]
+    lightSmoothness = "TRI_LINEAR"

@@ -1,0 +1,42 @@
+{
+  "category": "tfc:precisionprospecting",
+  "extra_recipe_mappings": {
+    "precisionprospecting:metal/prospector_drill/bismuth_bronze": 1,
+    "precisionprospecting:metal/prospector_drill/black_bronze": 1,
+    "precisionprospecting:metal/prospector_drill/black_steel": 1,
+    "precisionprospecting:metal/prospector_drill/blue_steel": 1,
+    "precisionprospecting:metal/prospector_drill/bronze": 1,
+    "precisionprospecting:metal/prospector_drill/copper": 1,
+    "precisionprospecting:metal/prospector_drill/red_steel": 1,
+    "precisionprospecting:metal/prospector_drill/steel": 1,
+    "precisionprospecting:metal/prospector_drill/wrought_iron": 1
+  },
+  "icon": "precisionprospecting:metal/prospector_drill/steel",
+  "name": "勘矿钻",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "precisionprospecting:metal/prospector_drill/bismuth_bronze",
+      "link_recipe": false,
+      "text": "$(thing)勘矿钻$()与其他勘矿工具的不同之处在于：它的探测区域不是立方体，也不以所点方块为中心。$(br)探测区域是一个7x25x7的长方体，其正方形端面与所点的面平行，且整体向远离所点面的方向偏移10格。",
+      "title": "勘矿钻"
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "precisionprospecting:knapping/prospector_drill_head_mold",
+      "text": "工具头的模具可以用黏土$(l:getting_started/pottery)捏制$()，如上所示，可用于$(l:getting_started/finding_ores#casting)浇铸$()低阶金属。"
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "precisionprospecting:anvil/metal/prospector_drill/blue_steel",
+      "text": "$(thing)勘矿钻头$()也可以用任意工具金属的$(thing)鼓风嘴$()$(l:mechanics/anvils#working)锻造$()而成。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "precisionprospecting:crafting/metal/prospector_drill/bismuth_bronze",
+      "text": "把钻头和两根木棍合成，即可制成勘矿钻。"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 2
+}

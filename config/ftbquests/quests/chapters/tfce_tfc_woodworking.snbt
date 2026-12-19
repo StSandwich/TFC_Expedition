@@ -1,0 +1,335 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tfce_tfc_woodworking"
+	group: "69652580D3C9E0AA"
+	icon: {
+		id: "tfc:metal/saw/copper"
+	}
+	id: "7FCF000000000000"
+	images: [ ]
+	order_index: 2
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0E36558BF6A2B1FD"]
+			icon: {
+				id: "tfc:metal/saw/copper"
+			}
+			id: "7FCF100000000001"
+			rewards: [
+				{
+					id: "7FCF300000000001"
+					team_reward: false
+					type: "xp"
+					xp: 15
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "7FCF200000000001"
+					type: "checkmark"
+				}
+			]
+			x: 0d
+			y: 0d
+		},
+		{
+			dependencies: ["7FCF100000000001"]
+			icon: {
+				id: "tfcwoodwork:bark/oak"
+			}
+			id: "7FCF100000000002"
+			rewards: [
+				{
+					id: "7FCF300000000002"
+					team_reward: false
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					id: "7FCF200000000002"
+					item: {
+						count: 1
+						id: "tfcwoodwork:bark/oak"
+					}
+					type: "item"
+				}
+				{
+					id: "7FCF200000000003"
+					item: {
+						count: 1
+						id: "tfc:wood/stripped_log/oak"
+					}
+					type: "item"
+				}
+			]
+			x: 2.5d
+			y: 0d
+		},
+		{
+			dependencies: ["7FCF100000000002"]
+			icon: {
+				id: "tfcwoodwork:bast/oak"
+			}
+			id: "7FCF100000000003"
+			rewards: [
+				{
+					id: "7FCF300000000003"
+					team_reward: false
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					id: "7FCF200000000004"
+					item: {
+						count: 1
+						id: "tfcwoodwork:bast/oak"
+					}
+					type: "item"
+				}
+				{
+					id: "7FCF200000000005"
+					item: {
+						count: 1
+						id: "tfcwoodwork:debarked_log/oak"
+					}
+					type: "item"
+				}
+			]
+			x: 5d
+			y: 0d
+		},
+		{
+			dependencies: ["7FCF100000000003"]
+			icon: {
+				id: "tfcwoodwork:debarked_half/oak"
+			}
+			id: "7FCF100000000004"
+			rewards: [
+				{
+					id: "7FCF300000000004"
+					team_reward: false
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					id: "7FCF200000000006"
+					item: {
+						count: 1
+						id: "tfcwoodwork:debarked_half/oak"
+					}
+					type: "item"
+				}
+				{
+					id: "7FCF200000000007"
+					item: {
+						count: 1
+						id: "tfcwoodwork:debarked_quarter/oak"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 0d
+		},
+		{
+			dependencies: ["7FCF100000000004","51184230EDEDC0EC"]
+			icon: {
+				id: "tfc:wood/lumber/oak"
+			}
+			id: "7FCF100000000005"
+			rewards: [
+				{
+					id: "7FCF300000000005"
+					team_reward: false
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "7FCF200000000008"
+					count: 2L
+					item: {
+						count: 1
+						id: "tfc:wood/lumber/oak"
+					}
+					type: "item"
+				}
+				{
+					id: "7FCF200000000009"
+					item: {
+						count: 1
+						id: "tfcwoodwork:sawdust"
+					}
+					type: "item"
+				}
+			]
+			x: 10d
+			y: 0d
+		},
+		{
+			dependencies: ["7FCF100000000004","51184230EDEDC0EC"]
+			icon: {
+				id: "tfc:wood/support/oak"
+			}
+			id: "7FCF100000000006"
+			rewards: [
+				{
+					id: "7FCF300000000006"
+					team_reward: false
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "7FCF200000000010"
+					count: 4L
+					item: {
+						count: 1
+						id: "tfc:wood/support/oak"
+					}
+					type: "item"
+				}
+				{
+					id: "7FCF200000000011"
+					count: 4L
+					item: {
+						count: 1
+						id: "tfc:wood/log_fence/oak"
+					}
+					type: "item"
+				}
+			]
+			x: 10d
+			y: 2.25d
+		},
+		{
+			dependencies: ["7FCF100000000005"]
+			icon: {
+				id: "tfc:wood/planks/oak_stairs"
+			}
+			id: "7FCF100000000007"
+			rewards: [
+				{
+					id: "7FCF300000000007"
+					team_reward: false
+					type: "xp"
+					xp: 25
+				}
+			]
+			tasks: [
+				{
+					id: "7FCF200000000012"
+					item: {
+						count: 1
+						id: "tfc:wood/planks/oak_stairs"
+					}
+					type: "item"
+				}
+				{
+					id: "7FCF200000000013"
+					item: {
+						count: 1
+						id: "tfc:wood/planks/oak_slab"
+					}
+					type: "item"
+				}
+				{
+					id: "7FCF200000000014"
+					count: 4L
+					item: {
+						count: 1
+						id: "tfc:wood/fence/oak"
+					}
+					type: "item"
+				}
+				{
+					id: "7FCF200000000015"
+					count: 2L
+					item: {
+						count: 1
+						id: "tfc:wood/trapdoor/oak"
+					}
+					type: "item"
+				}
+			]
+			x: 7.5d
+			y: 2.25d
+		},
+		{
+			dependencies: ["7FCF100000000002","7FCF100000000003"]
+			icon: {
+				id: "tfc:wood/wood/oak"
+			}
+			id: "7FCF100000000008"
+			rewards: [
+				{
+					id: "7FCF300000000008"
+					team_reward: false
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "7FCF200000000016"
+					item: {
+						count: 1
+						id: "tfc:wood/wood/oak"
+					}
+					type: "item"
+				}
+				{
+					id: "7FCF200000000017"
+					item: {
+						count: 1
+						id: "tfc:wood/stripped_wood/oak"
+					}
+					type: "item"
+				}
+			]
+			x: 5d
+			y: 2.25d
+		},
+		{
+			dependencies: ["7FCF100000000001"]
+			icon: {
+				id: "minecraft:charcoal"
+			}
+			id: "7FCF100000000009"
+			rewards: [
+				{
+					id: "7FCF300000000009"
+					team_reward: false
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "7FCF200000000018"
+					observation_type: "block"
+					observe_type: 0
+					timer: 20L
+					to_observe: "tfcwoodwork:log_pile_ex"
+					type: "observation"
+				}
+			]
+			x: 2.5d
+			y: 2.25d
+		}
+	]
+}

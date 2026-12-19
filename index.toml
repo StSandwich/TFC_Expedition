@@ -1,8 +1,16 @@
 hash-format = "sha256"
 
 [[files]]
+file = "config/aeronautics-client.toml"
+hash = "8627cc14570febe39847d9ecf487cf432aff6b2bd61c0430097f1986dfc80ab4"
+
+[[files]]
 file = "config/carryon-common.toml"
 hash = "6442a517c013d9309defe922c64a69f535a71834e55496fe018f1bbec8842dcc"
+
+[[files]]
+file = "config/coldsweat/client.toml"
+hash = "582d7862ae7a71d9d3c0a7ceef9cb81b8ffa82d0b8ccfa167a3ce44b87c65366"
 
 [[files]]
 file = "config/coldsweat/main.toml"
@@ -11,6 +19,26 @@ hash = "b2b898aa08952e4821ef9dabc9da84355f20acd849aa40d35f16688ff0c1975b"
 [[files]]
 file = "config/coldsweat/world.toml"
 hash = "ad679e310865f3e8e79154f4031c06d92c3e58f357012012a4d147d3332fe611"
+
+[[files]]
+file = "config/corpse-server.toml"
+hash = "ccca6ca427eb813e81abe951caac1c37c8acc3fc55ba848eaef6bd2b303730c1"
+
+[[files]]
+file = "config/corpsecurioscompat-common.toml"
+hash = "99032df9fa596f616446e18b370a3b18609b61e101d62a80a65cb50b0fd82682"
+
+[[files]]
+file = "config/create-client.toml"
+hash = "9354f07d5cb6bda97cc66362e88febf8c6ad586d5ba8754a446f81c3206748cf"
+
+[[files]]
+file = "config/flywheel-client.toml"
+hash = "f20c24057e7e8aaf69bec0a9f041ca03d09a0e7d1fccafa0013d897b9615326f"
+
+[[files]]
+file = "config/ftbchunks-world.snbt"
+hash = "97373e0f2dd0576dc7ee0380348bd33a8345f1aa6526be68c5eefdc652486b51"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
@@ -26,7 +54,7 @@ hash = "314d0b0f7bcaf2dd93e08632b37a988b711faf58ea319d1b8de4b5d11d1f69b2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tfce_ch2_primitive.snbt"
-hash = "35a3de84cb34b36516be7726c02c7ea32a37506544b7f4160ca6dd457a34bf3a"
+hash = "e00fc938a7792afcc98e2be1e8beeed7970409763734723125eb8ca1a78be367"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tfce_ch3_gears.snbt"
@@ -77,16 +105,596 @@ file = "config/ftbquests/quests/chapters/tfce_tfc_tech_addons.snbt"
 hash = "ec89d70d1e47427de969d5e681f42c939fa2306d15c301dcda9ef56a50d4c0a4"
 
 [[files]]
+file = "config/ftbquests/quests/chapters/tfce_tfc_woodworking.snbt"
+hash = "8a9a346047061c58b30a5343d3092e74636116d22300940c16858cda707b057c"
+
+[[files]]
 file = "config/ftbquests/quests/data.snbt"
 hash = "da77e416b557850f5cb1ab68d71de78f9fbc3cf3845e50cdb4dba3a8164f6e7f"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "fdae43ea11976ee5ab16fdc60fed049eb4ac3ded5d06be41cc32e12a3d689575"
+hash = "8eea4d54818424a215191611becacf38a07e233611c07788a49a9046937a83e2"
 
 [[files]]
 file = "config/ftbquests/quests/lang/zh_cn.snbt"
-hash = "94bfa6ffa0d974f793d3cd2bf0f6075e6c21765bdeead7c2c9959de3f5453be8"
+hash = "9caae2302b90af8b3f8db38b64472eba28be7f1606efd4b1025b73af37e58323"
+
+[[files]]
+file = "config/lambdynlights.toml"
+hash = "b1648d885060894117e8ad9e851bbf8291998e1dfb11e944ed5560643f2d23b4"
+
+[[files]]
+file = "config/randomoptimization-common.toml"
+hash = "78d282668381f4253bc22f747b5a3a8db84176f8823e32a7d973016c5be278cf"
+
+[[files]]
+file = "config/sable-common.toml"
+hash = "ce26ed49d625bfa69e51252f767aeeada1bc59bc3c09484e0f012ee55f2a9cf6"
+
+[[files]]
+file = "config/sodium-options.json"
+hash = "ca63fa70522103243032ec157af833e9b09363fbdf6ddc96e0fb4ec7340f1ebd"
+
+[[files]]
+file = "config/watut-client.toml"
+hash = "21a332204964480b5a57840a554564259f7039591835a5108660797d0f78f932"
+
+[[files]]
+file = "config/watut-server.toml"
+hash = "79c4b45713fec846bf061e2de3c29063282cd3e8e75423628ecedff8a0673cc3"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/CREDITS.txt"
+hash = "ea16381a9cb378d8959d18557700a48b9a7c5642e90b50515bf409188e1e02f5"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/advancedtfctech/lang/zh_cn.json"
+hash = "40e24d7b7ccf499ae1b1c42e929ef4674284708eaa59a18e891a86df32ef536e"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/advancedtfctech/manual/zh_cn/beamhouse.txt"
+hash = "6397d17714a3181930c5b6399c86671ea2014ea65451d04a209b13c313062471"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/advancedtfctech/manual/zh_cn/fleshing_machine.txt"
+hash = "a326d58d6d567bfce0acefe7ba3d847baedb2ad476efdb81949f84fadadc6ddd"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/advancedtfctech/manual/zh_cn/grist_mill.txt"
+hash = "77865b479cb7302f748f71828a40ad785ca59a1f0eb6b14e316006d71696796a"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/advancedtfctech/manual/zh_cn/power_loom.txt"
+hash = "87b2aae07f8830f796f2d7049c4123d0f2ee744c18f1c90ed12ef4442b35be8a"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/advancedtfctech/manual/zh_cn/thresher.txt"
+hash = "6d39597f478376304fef08df9fc0e5366913f8f3e6ba6ec89ec75655395ac884"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/aeroworks/lang/zh_cn.json"
+hash = "1c9ad3913afa2aee6c4743735ef20b4ce4b5e21ab62ab147349d0f3174513899"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/afc/lang/zh_cn.json"
+hash = "bf2e5656ec469f63fb1df6b5c32d35c5c9ab878a28546f80515d390def5dfe47"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/astikorcartsredux/lang/zh_cn.json"
+hash = "08abffe73738324e7a13463bddb51e4cdce412ee850f6e144eb8d208e5cc13d5"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/baguettelib/lang/zh_cn.json"
+hash = "93e313921f3afc2fc7850b346c7602c8736f7c78ecefb6054b807bd7d2e85e63"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/beneath/lang/zh_cn.json"
+hash = "94185399137b88bfa645eb8387552abd547a5295d0991b52773f82dcf4e89ab6"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/blockrunner/lang/zh_cn.json"
+hash = "6943fe28171e11cd6a15a7d4a4e634f001274d7b0564b34e206ff14cf9daada2"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/burningblock/lang/zh_cn.json"
+hash = "aa34aa2a96098d689af6a7726dd8d28e43abf8d75ccbafac48788935558e5610"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/burningblocktfc/lang/zh_cn.json"
+hash = "6e3ce4b4df3dfb2c25af730046696a2452759838d1d01c78e40236ce10ab96e2"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/cacophony/lang/zh_cn.json"
+hash = "de778fe7bf51c0cb8b22a085557868aded253f5f7a548148d94bfec12a53b61d"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/castirongrill/lang/zh_cn.json"
+hash = "c3d08a912e74f8182422ceeeb31a48fd99c1c2f2e9d4f42fa5e8a8a457c8e5e0"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/chat_heads/lang/zh_cn.json"
+hash = "8b03ce034fdaf5e7d700d4784709946ae7fc7f5d7e60f25573486954963de5b8"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/climbable_ropes/lang/zh_cn.json"
+hash = "9fe29f96e8d023e3b0b95a5d355e328868a414b98e5de08948792b6d899766af"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/cloth-config2/lang/zh_cn.json"
+hash = "dd938d5bed67afcbb7e7585c9b4ec3860a34d56b854f2dfa048e9d63d2f04af8"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/cold_sweat/lang/zh_cn.json"
+hash = "5cdf8dd23e7f3c7be1d8e3f978d4b70db7a3a8a4b05e65c39ce62b2686ab437e"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/coldsweat_altitude/lang/zh_cn.json"
+hash = "a488e745fa4ce53080f874a8c1c5e2c00d22060e14e1729947597cd1cc82ca03"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/corpse/lang/zh_cn.json"
+hash = "b71592f89935dadb1aee4c4314b7f01874a59e5680ad1e2d18b4eb79ce3470ce"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/create/lang/zh_cn.json"
+hash = "357ec0fc714a46ed327ad634e6e0ba6a5b37715cbbf9d02fcc74b0957750f55b"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/create_aeronautics_automated_logistics/lang/zh_cn.json"
+hash = "2993b2c9d60aef9059f2bda41ae485d50d64fc272f413e873c1bc5d92d9ffb3f"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/createnuclear/lang/zh_cn.json"
+hash = "b2ba439c7a4f544fafe5e924e9cf09c21f444fdaf22872d12cf89a0de0c2f1da"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/createpickywheels/lang/zh_cn.json"
+hash = "5c10e8a029f65c75fd46f883f3e7008b7216ce547dc3b53a6c88519861cf0ba0"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/curios/lang/zh_cn.json"
+hash = "45ae3d309c191107c79518621a05dacfa9b18c8be530df3a3ba99b523d09d649"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/dashpanels/lang/zh_cn.json"
+hash = "fd7168aab727033bef19f9ea44786d5bf36083245e760dfebe9812eb6f517ad4"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/dynamic_fps/lang/zh_cn.json"
+hash = "f18bd471e2a38e733a743fe83adb594587143b462ebbf1cd6b827b62c846197e"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/farmersdelight/lang/zh_cn.json"
+hash = "fcc45d7cd98969c3cd6b2c8d252e6920427f2ab83d0416ce8a82dc70096ec460"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/firmalife/lang/zh_cn.json"
+hash = "446fd5d29187b18ad5eeaf33316f816b1b5c8bdaec1053c2866f8c3d910ef048"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/ftbchunks/lang/zh_cn.json"
+hash = "ab908d9dd4a227e53b53e212efba08cc2700597bace562441504194a038382f0"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/ftbquests/lang/zh_cn.json"
+hash = "03978c1805243b54b7b436ab18dc61ac62c7bd18c5cc5c1cc39f4e7964cd5183"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/ftbteams/lang/zh_cn.json"
+hash = "130519458337f0759f92e6f9f9106bbf74b77bc48ae5cd27fe755ca77617de6f"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/globalpacks/lang/zh_cn.json"
+hash = "d06394023071c639e17abbd8084a70693b5512505987a86f82f3ce6bf9f67571"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/immersiveengineering/lang/zh_cn.json"
+hash = "44469fb599943d1c0ae3d836ee33513aa6df177b8b0d1097bd14380a664be92e"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/iris/lang/zh_cn.json"
+hash = "eab68e6093ad12930596a38c14a40d431913e8075b58bef04bb4970b856fa131"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/jadeaddons/lang/zh_cn.json"
+hash = "9b9ff04c7a0c4bd040769433c5be55ca88fbde6a7145cd3c134083d0f313f4ab"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/jammies/lang/zh_cn.json"
+hash = "2b41a7e5d52e12ec63659e19e9f8a6cc4c880a09cae011b0f4ddf855e5156507"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/jmi/lang/zh_cn.json"
+hash = "36723577787966f410ed1a481c38baa10487a5c36dfa66c82b67cf24a69db1c5"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/kiwi/lang/zh_cn.json"
+hash = "15edd97806446cfb7fb9fed28f15b92d0cc61e8a276f9ca47232fa1d68407792"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/kubejs_tfc/lang/zh_cn.json"
+hash = "07b595f4b182f3c84be451db5c03fb44ea6f14b9d416d214597107061261b254"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/moonlight/lang/zh_cn.json"
+hash = "828473a3e107e2b85b95e02e26c9a1d7e00e6cc4d7efb2d65579b2a123956f8c"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/patchouli/lang/zh_cn.json"
+hash = "4dad46c9f9a20d43275085dd8a6825dc3c74247589327b25653c687958e8ddf8"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/precisionprospecting/lang/zh_cn.json"
+hash = "dd7629d7a3f0a29add5fa79adcbebdad3c4960eefbf44c7dba6430c5e8094e09"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/reeses-sodium-options/lang/zh_cn.json"
+hash = "91ac7f632d5ff5b9a275bc16077628c34995b51cffb4bc59338f2a1676c62350"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/rnr/lang/zh_cn.json"
+hash = "03768802b0d421d95135dee0041ba7226d8066c484d38942a009b80eb90c39a7"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/sable/lang/zh_cn.json"
+hash = "9075faeec205e145ceeb497a838f091c3ab11807d4274597727a56f7c6f85145"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/sable_schematic_api/lang/zh_cn.json"
+hash = "f5428083f453893f8bc6e75f63d4472462bf6bbdd86cef0f9c78909490e9f589"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/sablefloaters/lang/zh_cn.json"
+hash = "375f56d1d1fe3acbd18f6bfa2f5c30662a17566a95e3c85bdb7b74ecd82e8a5f"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/sodium-extra/lang/zh_cn.json"
+hash = "f165f9e17ec7a55b5997a7861e56d4bad02bd072522bbcef7c8a7dd7910b4c28"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/lang/zh_cn.json"
+hash = "ee11c71166f4c62acc9ef9be748b83c342953452ea9b7d1dc64eb1188510a689"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/categories/advancedtfctech.json"
+hash = "012f4e966182df4f16bcd27bb6f23251eabdea72369eb1a63d325ce4c545c614"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/categories/arborfirmacraft.json"
+hash = "cd4b951a4f729718d6aac897a4e2fea2005583670996912d9c520ee0533e5615"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/categories/beneath.json"
+hash = "ec5981d767a93ab6e54b01c869e35b3b45032c1ce9239669ccc2859a67f3851e"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/categories/castirongrill.json"
+hash = "26268b4b2ae567d8e15720dabe03c42067f06ccd7888a081cf45a7dcd38fce77"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/categories/precisionprospecting.json"
+hash = "3d133cd61af375edbc63b3cc60fd37d4a492d4b7258658c706efe3af68f69e11"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/categories/roadsandroofs.json"
+hash = "995b3ca7082239353455cff933ae23d5e21a3ae84e06e6d282f02b118ba3a1fe"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/categories/tfc_ie_changes.json"
+hash = "a2465bda0544094fad23441a4ce72f1bcbcc6c6b6824c11476cdca16c755b5a8"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/categories/waterflasks.json"
+hash = "0303e78397712b0d032c2163d15ea746d89e2269ca6fce9eaf8c718dc09c16b0"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/advancedtfctech/beamhouse.json"
+hash = "d4b41c092ff28cf9ee2b7cd6d08d07bb4db2c85581b8bb3e24d1ddd0040dee41"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/advancedtfctech/fleshing_machine.json"
+hash = "88e671718c0e4c9ef49ae6bcef31b9fd87685b43ed3851e7ca52bf323dbeec74"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/advancedtfctech/grist_mill.json"
+hash = "8e3130ae0eae6e161e479f8c07812d31341b11ba931d85222442872a12f4e84f"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/advancedtfctech/power_loom.json"
+hash = "344f0d797d619bbbf443a0640ef7ded75b716fbd903e2a285f96917ba8e13b3a"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/advancedtfctech/thresher.json"
+hash = "142ef0bfa5904a18eca2d1fc6bbc21c8ed6785824d562090567f5d2f4d1d1351"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/arborfirmacraft/making_rubber.json"
+hash = "7e934165ced4da6ac9fa00c18932e129c54b32d61dd176c7e8f194c03bec6838"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/arborfirmacraft/making_syrups.json"
+hash = "66e56f2faf90fd4b3595ce908f42a918eabe70965575b7617ec2071e56536571"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/arborfirmacraft/tree_tapping.json"
+hash = "f237870009c40397f25afa092b83230f3c9694a22898a722d49508a5ffaa8e26"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/beneath/ancient_altar.json"
+hash = "6810aa20ddf3e39d6cd43fc4fbd8472ffd7ebb44e1458fff6ca957dde27f8e65"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/beneath/beneath.json"
+hash = "2f7167b306dd54e46a546ede378a732d2ffcf970198826a43fdce8fa0a50f316"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/beneath/burpflower.json"
+hash = "c2543ee45f8a220cf82024837e2b8314b7cff852d598d6afe3be9ce5c884cdbd"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/beneath/crops.json"
+hash = "b9e77b005231b558ff8ea8e73d53753edd2a79c9c37f3c3d0a06ddcefb555fec"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/beneath/curious_blocks.json"
+hash = "cfef74ea1d7a531e5b9da77526fea5e7b06178a157c7be930702b1d2cd1bf492"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/beneath/hellforge.json"
+hash = "646a3d8a3520f74b936d85a21ff58fd9a7b6e912f05adec4620565cbfdfaa0d9"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/beneath/how_to_go_beneath.json"
+hash = "43a9bf3a7e4cf40410fda3ff265569b112628630c328bb8ada6b1e83972f0779"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/beneath/list_of_sacrifices.json"
+hash = "917490181247a12ca0d479a6d8090754f849c15be6025fe1ad848821accc7a3d"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/beneath/ores_and_minerals.json"
+hash = "f0ad9ce527e9dfcc15f52c6b2229d6b364e4820ceda0fee0fac5a58485e5ece2"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/beneath/tomes.json"
+hash = "8e26e9fa45c8df8d87879d3d43c95431b9a8f3a1052c20f8c13baeebdcc0adbf"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/beneath/unposter.json"
+hash = "f87e3b783c3847a6ecdae08a2c47a0f63ae86b04af2f6c5cfc6e7858ed0d9803"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/beneath/water.json"
+hash = "c3f9fb7de8ad6fe39be21ea0c5d8c6cb2ff4dd6333caa701f6b8930ce17818b5"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/castirongrill/castirongrill.json"
+hash = "adc10547e86537cf03cb3955c702e0876b6dbca628488d52fa618c782c2b34f0"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/mechanics/bread.json"
+hash = "719b0a67b6d72d006ed47e47c1ff55546aee07f98d9494549f0921f87c90f25c"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/mechanics/dairy.json"
+hash = "c3a6ebb47798b29b6fc0174c6e2714dc5f62d50f61a7dcb99da02d03ef7661ce"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/mechanics/jarring.json"
+hash = "2b39e55c4b3f34d81baed4132d7c2ff9420d07153abd9be26d72186712b1d2ff"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/precisionprospecting/mineral_prospector.json"
+hash = "18199e37647ed1f75d5f9709f0cd51b03d043b367fd6386df3d301ae73c9948e"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/precisionprospecting/precisionprospecting.json"
+hash = "ce521e24e43e68d5977fc33c626341ff1a33ad7170d79632d1f8a10dc8a8ea89"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/precisionprospecting/prospector_drill.json"
+hash = "09544fb779ae1f77f545948cf6803ab4980ec8ffd1b8a95cd03e8885d6424856"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/precisionprospecting/prospector_hammer.json"
+hash = "41330b03c0c2192f6eb5ba8d012381788d1bc2f65b3c611e08e8381b93b7c442"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/roadsandroofs/concrete_roads.json"
+hash = "50e343c3b28f2fb075725ee404af4ceade2f61d888a3f902bd55c2d94739c22b"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/roadsandroofs/gravel_roads.json"
+hash = "2ef92f50d2fdeb850c777272a3fd8f31c2b5437041b0fc0f65f5c9962b0c6a10"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/roadsandroofs/hoggin.json"
+hash = "06d2f8454c6262807d82f48f3c17714d15ab836cebb179ff9c63dcd6796556a6"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/roadsandroofs/making_a_road.json"
+hash = "334a6fca36423011425a4eccc824c6544658f7241f03d53afa2954a44a688ace"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/roadsandroofs/making_a_roof.json"
+hash = "ca4da6fa37dc15739420a32e498390fc3a85d65ecc6cfe75508fb13ce15d63b8"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/roadsandroofs/stone_roads.json"
+hash = "7a26547b0e14eddbf93f597eb63743d78305e474e84fec9f2dd05c4cf4af92f8"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/tfc_ie_changes/alloys.json"
+hash = "96ff89bb8abe938225d4df5de970ac69b28874390eefae53ef620111da39638f"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/tfc_ie_changes/blueprint.json"
+hash = "3573126ce5e2b5ab516415acc2c81d6367ce2a6a1ca7df5f9a9dbef0734e24b2"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/tfc_ie_changes/chemicals.json"
+hash = "6e45341482643873befec60f798bae5082e38525e0f5148c6842e64827b2b8e3"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/tfc_ie_changes/drill.json"
+hash = "182a2563f251308ca43f974bcae079cc948d2b762c96170afcec8ba560b077a0"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/tfc_ie_changes/dynamo.json"
+hash = "5218464045310ff4d186691f058ce72e14a75e4a82cc2c4f3df6176fb5cc0e28"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/tfc_ie_changes/external_heater.json"
+hash = "66f539d45eb508ed6d6ec5683e701ca059603b664e9aef0313658b28a3c73460"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/tfc_ie_changes/hemp.json"
+hash = "a299782cb37386ada0c69cc3fe4e58af9876261cf8d8978aec750706236a287d"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/tfc_ie_changes/herbicide.json"
+hash = "ce1472d8533ae9ab16abef6b7108bdee29814ad95635fe3866eaff22cb04ada9"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/tfc_ie_changes/jute.json"
+hash = "6db11f1ed876a115a8645d61c0a3672039d6dac16f858eef49dfd91cadaef106"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/tfc_ie_changes/mold.json"
+hash = "60364f9d993abded40b1d3b20571e2124d558c8c57a2cf664dc5ac843f55ce5c"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/tfc_ie_changes/multiblocks.json"
+hash = "ab346cc6e7f7128596865381ed8ab4d292a538ac3003f15054ab9a14fce265c9"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/tfc_ie_changes/ores.json"
+hash = "0607254dfaa6cd672c9ebf74428b6ed004bbb6194e2e1f3532859c8cd3066a8b"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/tfc_ie_changes/quartz.json"
+hash = "57b9511e55449da936bbd15c3029deb135fe3692ac5ad5aa71fdcdbded2ce19b"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/tfc_ie_changes/steel_obtain.json"
+hash = "b20260752b6a745a9dd9695ceec498d973820a0ecf419630d3e7b954e87e8acc"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/waterflasks/bladders.json"
+hash = "85fb6ee62eb6fa4c0c5ece2bbef7729924628f1a49ade5497e3f707570288ed0"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc/patchouli_books/field_guide/zh_cn/entries/waterflasks/recipes.json"
+hash = "ee91ed59cdc0a12756aee5c50336b82fca28c6ad464c10eca6a86468e3c453a1"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc_aeronautics/lang/zh_cn.json"
+hash = "e3683b4a5c3bb16b3a6d0c9c7a6720601b5790dfbd9b5861cb7d7d4a8fe5673d"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc_coldsweat/lang/zh_cn.json"
+hash = "1c6114607955728c53468efe77735a774030b552074ebaa173e493512031e306"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc_debark/lang/zh_cn.json"
+hash = "d7146c0b2de718a88f4e5cd53d4cea15b402054ba2bc855c98a0285abd84b2f8"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc_ie_addon/lang/zh_cn.json"
+hash = "036208d77ca9b34a338fab0140ffe7ec705381d52aad36a87a1e27fff2d96e7d"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc_ie_addon/manual/zh_cn/tfc_ie_alloys.txt"
+hash = "57ca9b264a094a3734a0bf413e21d8e5adbbc842864a0a838034035882e8c4d3"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc_ie_addon/manual/zh_cn/tfc_ie_blueprint.txt"
+hash = "506713b33f6abc91ec14a87330088b410b9ea70f4f7fa83d2463873f02164691"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc_ie_addon/manual/zh_cn/tfc_ie_chemicals.txt"
+hash = "9d32197c02c8876f35bc8423a542f4e4dd0828b9a0a37605bb20aea78cd8bcf5"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc_ie_addon/manual/zh_cn/tfc_ie_drill.txt"
+hash = "353ab22ac6181d10993704bc0f86e59b99ac27b99fc648b44eeb32a52618a19b"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc_ie_addon/manual/zh_cn/tfc_ie_dynamo.txt"
+hash = "022674b38fc65ff14bd321e9048eed4e4c7832b63846cedea144b68764856883"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc_ie_addon/manual/zh_cn/tfc_ie_external_heater.txt"
+hash = "2f5dc26f285d9409bd99a53d20e89e00472d50d3b5ffc7c4abc1bbcf80023cc8"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc_ie_addon/manual/zh_cn/tfc_ie_hemp.txt"
+hash = "9f0ff048505ee1fd64861143283fdb62a8fc777765cfa3130728912e8d576172"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc_ie_addon/manual/zh_cn/tfc_ie_herbicide.txt"
+hash = "21618271ffc611d1ea4b707802573d41a37e2d0643ee85d839a9c4585b238308"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc_ie_addon/manual/zh_cn/tfc_ie_jute.txt"
+hash = "b12b6280db400eefb6e602b6bc027714501feab7e583700db60214fdb130f1ed"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc_ie_addon/manual/zh_cn/tfc_ie_mold.txt"
+hash = "bdc6a87370070f34afa0824de03c2de37a121a7b4d473540f58ee0fad8f62545"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc_ie_addon/manual/zh_cn/tfc_ie_multiblocks.txt"
+hash = "69f6e97c7e824a5c294ae59e65ea456703f81486079c34080e5f548beab18957"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc_ie_addon/manual/zh_cn/tfc_ie_ores.txt"
+hash = "fc26e3f05c98b2f83a1a31d7c42961fa0da7e4971773d40f4a573bfe40eb36f1"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc_ie_addon/manual/zh_cn/tfc_ie_quartz.txt"
+hash = "5a4ebcfe5eb1ad62bfc90d5b6f5989809b1291719209c7c1ccfce8b2039f0be3"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc_ie_addon/manual/zh_cn/tfc_ie_steel_obtain.txt"
+hash = "78b485e9394f4909d11f6156d2bd9516f6819fd74eec8403e76aee194e97f7e9"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfc_items/lang/zh_cn.json"
+hash = "5c3b8d7089aec8a12e3a527cedde4bd51d8cfb5f346f9670247e7be6ecc1062f"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfcastikorcarts/lang/zh_cn.json"
+hash = "ba4c8ebc4c5b7184b72552129669e426974a1f362c1e603639d6432d19230d2a"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfccanes/lang/zh_cn.json"
+hash = "0f0f88a92f5b619312ceb30dab47217f04984c2c3f2e28540d51122aa8aec268"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfcgenviewer/lang/zh_cn.json"
+hash = "d8b0054c619524b51fa1f19ebdfac8deaad3744b2151707a1f4b3eb7a03561ee"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfcvesseltooltip/lang/zh_cn.json"
+hash = "7300ce0361346c4df919d86097eb6b5e62696a014f971ba242db5c2ed78f4a8e"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tfcwoodwork/lang/zh_cn.json"
+hash = "452c9c6af9f6c1c348250b030ef298a3857f1a25330e2c9dbd7671164c6868c8"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/tff/lang/zh_cn.json"
+hash = "1e714f7f4a25c65b33863d4487b1639c4c269dba617bd9659f2ebabba71bccdc"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/assets/waterflasks/lang/zh_cn.json"
+hash = "e46e40111c0fa1c5e677a771f4767ac39bb62f0c91155b27ade8cee3e298efdd"
+
+[[files]]
+file = "global_packs/required_resources/tfce_zh_cn/pack.mcmeta"
+hash = "bb6f751a226ffda05c4edbf98986dd0d6bbf7ba63e071302417f9cd1b115268c"
 
 [[files]]
 file = "kubejs/assets/occultism/lang/en_us.json"
@@ -475,6 +1083,10 @@ hash = "cfd6ce7d9be3201ee64aff86b3f1179b7f90996dddf3e4246ebd50c189423644"
 [[files]]
 file = "kubejs/data/farmersdelight/recipe/pie_crust_with_pie_dough.json"
 hash = "92fcb14d6f981f75aad9252222b2b2b8a6f43ba89d1cc5c82779fdb01f309754"
+
+[[files]]
+file = "kubejs/data/immersiveengineering/loot_modifiers/trial_vault_blueprint.json"
+hash = "4dce2f0d2698fd4d7e15584400703248d90c99c962c760ad29cd00f3ed59b010"
 
 [[files]]
 file = "kubejs/data/kubejs/cold_sweat/item/insulator/space_helmet.json"
@@ -934,11 +1546,11 @@ hash = "f047466db8961fee5eadb0b8eb1c294e2efbd2158789cac4fc58e325a30eb933"
 
 [[files]]
 file = "kubejs/data/tfce/modonomicon/multiblocks/kiln.json"
-hash = "53315fada270ac64002d34f274abcc257456298345345b45cf17d67491f31a84"
+hash = "17d77007eb10cf676896faf056e31c29c7f19d97b3dabd824dbf64f5bd0f9808"
 
 [[files]]
 file = "kubejs/data/tfce/modonomicon/multiblocks/workshop.json"
-hash = "787c0ddff8302918c51028b8fa46b1e7a8a4b340373c19214fb9a90ee95fd64c"
+hash = "7b50e2ec717a0b58960969e89d5b232f85a40bad2cb774264a0f792e3c1ffef4"
 
 [[files]]
 file = "kubejs/data/tfce/recipe/arc_furnace/crucible.json"
@@ -1142,11 +1754,7 @@ hash = "14fa431fbdba48b9db97d0a2fb580b8c0e93595a44205e9c0d23ddd33da46926"
 
 [[files]]
 file = "kubejs/server_scripts/event/occultism.js"
-hash = "e62a39e469b564c38175806940c3d0a98254f3fe15e4842206333ad5762c844c"
-
-[[files]]
-file = "kubejs/server_scripts/event/primitive_creatures_spawn.js"
-hash = "e4d466ffe90e5136809a7c223652e00efb433a8538f19505a0661c0e5a44eaf8"
+hash = "f9070211cfef58683c6efa6658c2d0390d8a8ea93ecf501812a4801499061a2c"
 
 [[files]]
 file = "kubejs/server_scripts/event/railway_loot.js"
@@ -1250,7 +1858,7 @@ hash = "4163cb91c7208037127c29ec8cc2dbd149ae9e6d36448b9f28f9e29ff783092f"
 
 [[files]]
 file = "kubejs/server_scripts/recipes/tfc/remove.js"
-hash = "9e7dd681b27fc5ab671129bf4b48015bf9b835918c0196c57242933be8574b16"
+hash = "80deec485cacd8b409f01997f74a306d51dfa17a96a91f508ab2b09b8b008876"
 
 [[files]]
 file = "kubejs/server_scripts/tags/fluid.js"
@@ -1286,7 +1894,7 @@ hash = "9a3808a5aeed4cbf4fcc316e45ee4cd1106b33af8aadab70bc0924c9efc36e61"
 
 [[files]]
 file = "local-jars/tfce-local.jar"
-hash = "0f7b682900f8d42767431f544d3eaed1f0f3bd860dfe2b8a455d0b8349733ace"
+hash = "2c1cc9ef84596de71fa3aef3510172345445491cf1c90385b26506ebabe7438b"
 
 [[files]]
 file = "mods/a-handful-of-acorns.pw.toml"
@@ -1304,6 +1912,11 @@ hash = "46c1fbb5cf30ed19465da2f09e9b65e1a7ff0c3b42287fb2b8e6eb750b11ca27"
 metafile = true
 
 [[files]]
+file = "mods/alltheleaks.pw.toml"
+hash = "086cb09b402389a49e01f984e1898dd688b490fba4c42fef9ca274b5dc5f648a"
+metafile = true
+
+[[files]]
 file = "mods/arborfirmacraft-afc.pw.toml"
 hash = "f0643d98120a9e4cb908895cacfc668648e1bd6d361de27fcc642846223e31e8"
 metafile = true
@@ -1316,6 +1929,16 @@ metafile = true
 [[files]]
 file = "mods/astikorcarts-redux.pw.toml"
 hash = "5d9bdb9a8bcd02fe6f867d52c52a8f20100422de6db324b02543a1d2aff362fa"
+metafile = true
+
+[[files]]
+file = "mods/asyncparticles.pw.toml"
+hash = "0d6505ebe5ec8e536499e02dfb06ac55de106b3fc7034661fe0c065771bb18ed"
+metafile = true
+
+[[files]]
+file = "mods/baguettelib.pw.toml"
+hash = "ede2c09e1e2c896fe110c967e20dae4447576d57c87157d3f3175de1f1f82719"
 metafile = true
 
 [[files]]
@@ -1349,6 +1972,11 @@ hash = "ce6f4748aa6fcf9cc4c9e9508e410df5ad4b264956741188ebbd19639a0e11d2"
 metafile = true
 
 [[files]]
+file = "mods/c2me-neoforge.pw.toml"
+hash = "520e8494f5f440c7053934a734da5620b1b14884a63122679f04aeea45b37821"
+metafile = true
+
+[[files]]
 file = "mods/cacophony-tfc.pw.toml"
 hash = "63a52f0ebd78d546edf7a7921c0e158999207575a5890bc5a0a703b54bc67cf0"
 metafile = true
@@ -1366,6 +1994,11 @@ metafile = true
 [[files]]
 file = "mods/chunky.pw.toml"
 hash = "1d5cc2b6dcfd1fc3adba4566b1c29b57ff1175316678c1f22e63cbc3e28a5ba0"
+metafile = true
+
+[[files]]
+file = "mods/clientsort.pw.toml"
+hash = "3f56430540065191fdcf3980d96a750c4b6a17943574e4809b323f37825178c6"
 metafile = true
 
 [[files]]
@@ -1406,6 +2039,16 @@ metafile = true
 [[files]]
 file = "mods/coroutil.pw.toml"
 hash = "d901f874a1e09747b8d0d072c38c426eceead1f29c8ba36680f8f0082996b152"
+metafile = true
+
+[[files]]
+file = "mods/corpse-x-curios-api-compat.pw.toml"
+hash = "1037ac6a92d34495262aaae74054f8530cd953beaef6b36738ff19b3cca08c38"
+metafile = true
+
+[[files]]
+file = "mods/corpse.pw.toml"
+hash = "50f0fe22bec82ed6336a259931394271a1ebb71bb77e682ee233d96134305ccd"
 metafile = true
 
 [[files]]
@@ -1539,6 +2182,11 @@ hash = "97347efd9e808841d72fe3599da8a11add8422e97f89ae1c85cdfc0acfa18f96"
 metafile = true
 
 [[files]]
+file = "mods/fast-ip-ping.pw.toml"
+hash = "9566e1c53747143314059e371b9f5948070ea8b77634370a988da5992001be65"
+metafile = true
+
+[[files]]
 file = "mods/ferrite-core.pw.toml"
 hash = "73360e397134d238ee8fd21d33fd7f9275e9441f74f8f1b6ed92278877c0b9f1"
 metafile = true
@@ -1659,6 +2307,11 @@ hash = "2dd4bc415aeb9298b8ac5561f5de0704780947d0aa4fb5fc18ef0fa31ba5c678"
 metafile = true
 
 [[files]]
+file = "mods/krypton-fnp.pw.toml"
+hash = "9f449302cf3f041ed34d54e7d9a5e27ad1e1b8b3be01d301433618b3e7740fa2"
+metafile = true
+
+[[files]]
 file = "mods/kubas-tfc-additions.pw.toml"
 hash = "ad386524cfcc5c20ec86934d10d92a71f8c0dc583023e947f44a405cceb3a5f5"
 metafile = true
@@ -1724,13 +2377,13 @@ hash = "a8c9cb6b5149d2ea29dae47dc25d1bcf2deca393d8247732c1b6edbb96467774"
 metafile = true
 
 [[files]]
-file = "mods/musket-mod.pw.toml"
-hash = "359f98f5d3028b8f9383258479cd2852054ad3475e18621b63b50864ff5852eb"
+file = "mods/occultism.pw.toml"
+hash = "8c23e63e94bb05069e27518d72d9671782892fe284f19a250b825e7bafb9d37f"
 metafile = true
 
 [[files]]
-file = "mods/occultism.pw.toml"
-hash = "8c23e63e94bb05069e27518d72d9671782892fe284f19a250b825e7bafb9d37f"
+file = "mods/packet-fixer.pw.toml"
+hash = "84cb0dcad9ac46d22adba4fb7924951affa6ac5e46027a3b25fa9a0db8d91b2b"
 metafile = true
 
 [[files]]
@@ -1749,11 +2402,6 @@ hash = "46803bb00ae1d56348da4079f516a34e035c60836532948b40276d83b386707c"
 metafile = true
 
 [[files]]
-file = "mods/primitivecreatures.pw.toml"
-hash = "deee89790980e84c2c732f2a7e24f113f033b91a2a57ba5246dad201134c0211"
-metafile = true
-
-[[files]]
 file = "mods/probejs.pw.toml"
 hash = "9ea823bd03ce9811c59d00646203f5cb8560a7dacd9352f4b5e6865f7d05fcfd"
 metafile = true
@@ -1766,6 +2414,11 @@ metafile = true
 [[files]]
 file = "mods/quest-enhance.pw.toml"
 hash = "f489e2668153091b0f25560e1e22ed23617d96a6e9036d68a5a5318413adaf6f"
+metafile = true
+
+[[files]]
+file = "mods/random-optimization.pw.toml"
+hash = "2cb5bc20f389afae0634d0c0e24a3a30d84f73aab8f518bb504edbc55cf191d1"
 metafile = true
 
 [[files]]
@@ -1999,11 +2652,6 @@ hash = "9fd8232f27948a44d1c5bf02ed8bb6f449e31172e3e2c63a70416721ab32a9f5"
 metafile = true
 
 [[files]]
-file = "mods/tfc-tool-stats.pw.toml"
-hash = "2979a810c5e6eb853d7c200b69ef5e797c00c6fddb1005671072b96d1eb1f363"
-metafile = true
-
-[[files]]
 file = "mods/tfc-vessel-tooltip.pw.toml"
 hash = "4e9142d9fc1d7d1a056d77380bd625436233f9b0253a09990c037e9b31772a83"
 metafile = true
@@ -2020,7 +2668,7 @@ metafile = true
 
 [[files]]
 file = "mods/tfce.pw.toml"
-hash = "d2f0e309a2a6c7955045b47a8420ae3cf60bca8e515a41cf2996f381450fb3e9"
+hash = "90f6d5a0dffcca565203b493f7e82948bc9f06e3c7367517a3d4d943b10736ca"
 metafile = true
 
 [[files]]

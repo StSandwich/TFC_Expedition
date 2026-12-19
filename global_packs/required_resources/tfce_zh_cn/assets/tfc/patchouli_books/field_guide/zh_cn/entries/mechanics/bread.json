@@ -1,0 +1,13 @@
+{
+  "name": "面包",
+  "category": "tfc:mechanics",
+  "icon": "tfc:textures/item/food/wheat_bread.png",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(l:firmalife/bread)正确信息请参见群峦生活（Firmalife）的对应条目。$()",
+      "title": "面包"
+    }
+  ],
+  "read_by_default": true
+}

@@ -1,0 +1,4 @@
+[general]
+    # Show a simple GUI icon instead of relaying screenshots to nearby clients.
+    dynamicGuiUseOldSimpleGUIVisual = true
+    showItemsBeingTransferredBetweenPlayerAndContainer = false

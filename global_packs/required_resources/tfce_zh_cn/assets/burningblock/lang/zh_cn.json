@@ -1,0 +1,19 @@
+{
+  "block.burningblock.ash": "灰烬",
+  "block.burningblock.burnt_button": "烧焦的按钮",
+  "block.burningblock.burnt_door": "烧焦的门",
+  "block.burningblock.burnt_fence": "烧焦的栅栏",
+  "block.burningblock.burnt_fence_gate": "烧焦的栅栏门",
+  "block.burningblock.burnt_log": "烧焦木材",
+  "block.burningblock.burnt_planks": "烧焦的木板",
+  "block.burningblock.burnt_pressure_plate": "烧焦的压力板",
+  "block.burningblock.burnt_slab": "烧焦的木板",
+  "block.burningblock.burnt_stairs": "烧焦的楼梯",
+  "block.burningblock.burnt_trapdoor": "烧焦的地板门",
+  "block.burningblock.burnt_wood": "烧焦的木",
+  "block.burningblock.charred_grass": "焦草",
+  "block.burningblock.charred_leaves": "碳化叶子",
+  "block.burningblock.stripped_burnt_log": "烧焦的去皮木材",
+  "block.burningblock.stripped_burnt_wood": "烧焦的去皮木",
+  "item_group.burningblock": "焦土方块"
+}

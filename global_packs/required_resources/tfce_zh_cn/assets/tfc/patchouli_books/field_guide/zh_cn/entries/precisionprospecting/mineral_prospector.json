@@ -1,0 +1,37 @@
+{
+  "category": "tfc:precisionprospecting",
+  "extra_recipe_mappings": {
+    "precisionprospecting:metal/mineral_prospector/bismuth_bronze": 1,
+    "precisionprospecting:metal/mineral_prospector/black_bronze": 1,
+    "precisionprospecting:metal/mineral_prospector/black_steel": 1,
+    "precisionprospecting:metal/mineral_prospector/blue_steel": 1,
+    "precisionprospecting:metal/mineral_prospector/bronze": 1,
+    "precisionprospecting:metal/mineral_prospector/copper": 1,
+    "precisionprospecting:metal/mineral_prospector/red_steel": 1,
+    "precisionprospecting:metal/mineral_prospector/steel": 1,
+    "precisionprospecting:metal/mineral_prospector/wrought_iron": 1
+  },
+  "icon": "precisionprospecting:metal/mineral_prospector/steel",
+  "name": "非金属勘矿镐",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "precisionprospecting:metal/mineral_prospector/black_bronze",
+      "link_recipe": false,
+      "text": "$(thing)非金属勘矿镐$()的探测范围极大——以所点方块为中心的45x45x45，但只能探测非金属矿石。",
+      "title": "非金属勘矿镐"
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "precisionprospecting:knapping/mineral_prospector_head_mold",
+      "text": "工具头的模具可以用黏土$(l:getting_started/pottery)捏制$()，如上所示，可用于$(l:getting_started/finding_ores#casting)浇铸$()低阶金属。"
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "precisionprospecting:anvil/metal/mineral_prospector/black_steel",
+      "text": "$(thing)非金属勘矿镐头$()也可以用任意工具金属的$(thing)双锭$()$(l:mechanics/anvils#working)锻造$()而成。把镐头和木棍合成，即可制成非金属勘矿镐。"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 3
+}

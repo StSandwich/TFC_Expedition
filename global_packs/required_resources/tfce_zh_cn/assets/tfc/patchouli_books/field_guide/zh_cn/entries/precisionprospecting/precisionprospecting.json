@@ -1,0 +1,16 @@
+{
+  "category": "tfc:precisionprospecting",
+  "icon": "precisionprospecting:metal/mineral_prospector_head/blue_steel",
+  "name": "精密勘矿",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "用普通的$(l:mechanics/prospecting#propick)勘矿镐$()找矿是不是让你很吃力？也许这里的东西能帮到你……$(br)精密勘矿添加了三件额外的勘矿工具，各自拥有不同的探测范围，可以为你的勘矿之旅助上一臂之力。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "$(li)$(l:precisionprospecting/prospector_hammer)勘矿锤$()与普通的$(thing)勘矿镐$()相似，只是探测范围更小。$(li)$(l:precisionprospecting/prospector_drill)勘矿钻$()是一种定向勘矿工具，探测区域不是立方体，也不以所点方块为中心。$(li)$(l:precisionprospecting/mineral_prospector)非金属勘矿镐$()的探测范围更大，但只能探测$(thing)非金属矿石$()。"
+    }
+  ],
+  "read_by_default": true
+}

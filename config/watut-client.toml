@@ -1,0 +1,6 @@
+[general]
+    # Keep open-GUI and idle indicators without streaming input details.
+    sendMouseInfo = false
+    sendTypingSpeed = false
+    dontSendDetailedGUIInfo = true
+    dontSendItemInfo = true

@@ -56,7 +56,7 @@
     - `tfcthings/crowns.json`：移除已禁用铂王冠配方的 `anvil_recipe` 页与 `recipe2` 引用，保留可用金王冠说明。
     - `advancedtfctech/fleshing_machine.json`：指南引用 `anvil/fleshing_blades` → 实际配方 `crafting/fleshing_blades`。
     - `rnr/making_a_roof.json`：`rnr:crafting/roof_framing` → `rnr:crafting/roof_frame`。
-  - 说明：KubeJS 服务端脚本新增 `kubejs/server_scripts/event/primitive_creatures_spawn.js`，通过 `EntityEvents.checkSpawn` 禁止 `primitive_creatures:*` 全部 16 种生物的自然/区块/巡逻/刷怪笼/增援等生成，保留 `STRUCTURE`、`COMMAND`、`SPAWN_EGG`、`BREEDING`、`CONVERSION`、`BUCKET` 供后续随 ruins 定向生成；**不放行 `MOB_SUMMONED`**：该模组的生成判定（D1~D7Procedure、W6665Procedure、Nahida1Procedure）会在判定过程中用 `EntityType.spawn(..., MOB_SUMMONED)` 额外生成同类生物（例如 Beast 的 D6Procedure），放行会让 checkSpawn 取消原生成后仍留下额外生物。`create/tfc_compat.js` 删除与 `tfcreate-compat 1.0.1` 的 6 条 `tfcreate:milling/*_milling` 完全重复的 `tfce:milling/*_flour`（只保留移除 `create:milling/wheat`）。
+  - 说明：`create/tfc_compat.js` 删除与 `tfcreate-compat 1.0.1` 的 6 条 `tfcreate:milling/*_milling` 完全重复的 `tfce:milling/*_flour`（只保留移除 `create:milling/wheat`）。
 
 - Cold Sweat 2.4.5 成就条件覆盖（2026-12-17）：
   - `cold_sweat/advancement/{extreme_temps,desperate_measures,huddle_close}.json` 与 `cold_sweat/advancement/recipes/{thermometer,waterskin}.json`：Cold Sweat 2.4.5 的 `TriggerHelper$TempCondition.CODEC` 只接受扁平字段 `trait`/`below`/`above`，不再读取旧版 Gson 的 `range` 字段（`getTempValueOrRange()` 在该版本中是死代码）。原成就使用 `range`/`type` 导致 `extreme_temps` 与 `thermometer` 条件被解析成 `below=MAX_VALUE, above=-MAX_VALUE`（恒真），`waterskin`/`huddle_close` 则缺少必需的 `trait` 字段。改为扁平数值字段（可居住范围 0.0~1.6），`extreme_temps` 用 `requirements: [["too_cold","too_hot"]]` 表示 OR（内层数组为 OR、外层数组为 AND）；`thermometer` 将 `too_cold`/`too_hot`/`has_recipe` 放在同一内层数组保持原 OR 语义。

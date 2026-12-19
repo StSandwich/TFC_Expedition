@@ -1,0 +1,6 @@
+# Keep vanilla drop locations and boat fall damage.
+predictable_item_drops = false
+fix_boat_fall_damage = false
+structure_locate_speedup = true
+optimize_pack_lookup = true
+lazy_dfu = true

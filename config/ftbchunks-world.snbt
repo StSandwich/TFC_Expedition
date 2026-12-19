@@ -1,0 +1,4 @@
+{
+    # Update distant players on the map every two seconds at 20 TPS.
+    long_range_tracker_interval: 40
+}

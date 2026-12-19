@@ -1,0 +1,37 @@
+{
+  "category": "tfc:precisionprospecting",
+  "extra_recipe_mappings": {
+    "precisionprospecting:metal/prospector_hammer/bismuth_bronze": 1,
+    "precisionprospecting:metal/prospector_hammer/black_bronze": 1,
+    "precisionprospecting:metal/prospector_hammer/black_steel": 1,
+    "precisionprospecting:metal/prospector_hammer/blue_steel": 1,
+    "precisionprospecting:metal/prospector_hammer/bronze": 1,
+    "precisionprospecting:metal/prospector_hammer/copper": 1,
+    "precisionprospecting:metal/prospector_hammer/red_steel": 1,
+    "precisionprospecting:metal/prospector_hammer/steel": 1,
+    "precisionprospecting:metal/prospector_hammer/wrought_iron": 1
+  },
+  "icon": "precisionprospecting:metal/prospector_hammer/steel",
+  "name": "勘矿锤",
+  "pages": [
+    {
+      "type": "patchouli:spotlight",
+      "item": "precisionprospecting:metal/prospector_hammer/bismuth_bronze",
+      "link_recipe": false,
+      "text": "$(thing)勘矿锤$()几乎是它那镐类兄弟的翻版，最明显的区别是探测范围更小：只搜索以所点方块为中心的13x13x13区域。",
+      "title": "勘矿锤"
+    },
+    {
+      "type": "tfc:knapping_recipe",
+      "recipe": "precisionprospecting:knapping/prospector_hammer_head_mold",
+      "text": "工具头的模具可以用黏土$(l:getting_started/pottery)捏制$()，如上所示，可用于$(l:getting_started/finding_ores#casting)浇铸$()低阶金属。"
+    },
+    {
+      "type": "tfc:anvil_recipe",
+      "recipe": "precisionprospecting:anvil/metal/prospector_hammer/wrought_iron",
+      "text": "$(thing)勘矿锤头$()也可以用任意工具金属的$(thing)双锭$()$(l:mechanics/anvils#working)锻造$()而成。把锤头和木棍合成，即可制成勘矿锤。"
+    }
+  ],
+  "read_by_default": true,
+  "sortnum": 1
+}

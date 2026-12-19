@@ -199,6 +199,16 @@
 					type: "xp"
 					xp: 35
 				}
+				{
+					id: "7FCB200000000030"
+					item: {
+						components: { "occultism:divination_linked_block": "tfc:ore/graphite/gneiss" }
+						count: 1
+						id: "occultism:divination_rod"
+					}
+					team_reward: false
+					type: "item"
+				}
 			]
 			shape: "octagon"
 			size: 1.2d

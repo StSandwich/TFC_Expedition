@@ -2,13 +2,13 @@
 	quest.7FCB300000000010.title: "From Kiln to Workshop"
 	quest.7FCB300000000010.quest_subtitle: "Carry five andesite casings together"
 	quest.7FCB300000000010.quest_desc: [
-		"Mix impure white chalk with amethyst and graphite powder, then purify the purple chalk in spirit fire. Keep the fire bricks (F), white marks (W), candles (*) and golden bowl (G). Add andesite casings (C) and purple glyphs (P). Keep four bowls beside G."
+		"Mix impure white chalk with amethyst and graphite powder, then purify the purple chalk in spirit fire. Keep the fire bricks (F), white marks (W) and golden bowl (G). Add andesite casings (C) and purple glyphs (P). Keep four bowls beside G."
 		"Make a fifth casing to start the ritual. Craft four seals with two graphite powder, a fire brick, burnt Otherstone and kaolinite powder. Save one for the press."
 		"F..C..F"
 		".WWPWW."
-		".W*.*W."
+		".W...W."
 		"CP.G.PC"
-		".W*.*W."
+		".W...W."
 		".WWPWW."
 		"F..C..F"
 	]
@@ -16,13 +16,13 @@
 	quest.7FCB200000000020.quest_subtitle: "Beyond the pit kiln"
 	quest.7FCB200000000020.quest_desc: [
 		"Knap five fire clay into an unfired crucible. Direct firing takes 2,200°C. Keep it unfired and build the circle on a solid 7×7 floor. Place everything on the same level."
-		"F = Fire Bricks block, W = white chalk, * = candle, G = golden bowl. Put four bowls directly north, south, east and west of G. Empty any other bowls nearby."
+		"F = Fire Bricks block, W = white chalk, G = golden bowl. Put four bowls directly north, south, east and west of G. Empty any other bowls nearby."
 		"Offer a copper ingot, a single fire brick, burnt Otherstone and a Dream Fruit separately. Put the unfired crucible in G last and wait 20 seconds."
 		"F.....F"
 		".WW.WW."
-		".W*.*W."
+		".W...W."
 		"...G..."
-		".W*.*W."
+		".W...W."
 		".WW.WW."
 		"F.....F"
 	]
@@ -30,7 +30,7 @@
 	quest.7FCB200000000010.quest_subtitle: "Prepare the altar while the bricks fire"
 	quest.7FCB200000000010.quest_desc: [
 		"Cast eight gold ingots from a small vessel. Drop raw andesite into spirit fire. Make five bowls from 25 Otherstone and surround one bowl with the gold. Keep the bowls for later rituals."
-		"Heat spare Otherstone to 300°C. Craft impure white chalk with burnt Otherstone, lime and kaolinite powder, then purify it in spirit fire. Hunt with a TFC knife for tallow and combine it with wool cloth for four candles."
+		"Heat spare Otherstone to 300°C. Craft impure white chalk with burnt Otherstone, lime and kaolinite powder, then purify it in spirit fire."
 	]
 	quest.7FCB400000000030.title: "An Assembly Line in a Golden Bowl"
 	quest.7FCB400000000030.quest_subtitle: "One tablet, two cores"
@@ -216,10 +216,76 @@
 	quest.7FCE700000000160.quest_subtitle: "Lightning world"
 	quest.7FCE700000000170.quest_subtitle: "Stellar ember"
 	quest.7FCE700000000180.quest_subtitle: "Main 06 · Freight trial"
+	chapter.7FCF000000000000.title: "TFC Woodworking: Axes, Saws and Wood"
+	quest.7FCF100000000001.title: "TFC Woodworking: Read This First"
+	quest.7FCF100000000001.quest_subtitle: "What TFC Woodworking changes"
+	quest.7FCF100000000001.quest_desc: [
+		"TFC Woodworking moves woodworking from the crafting grid into right-click actions in the world. Old grid recipes such as saw + log = lumber, log + lumber = log fences, support beams, wooden stairs/slabs/fences/trapdoors and 2×2 logs = wood blocks are disabled. Use an axe or saw on placed blocks instead."
+		"Rule: hold an axe or saw in your main hand and right-click the target block (not left-click). The block must have no solid block directly above or on any of its four horizontal sides, so stand it on solid ground with open space around and above; sneak-right-click also works. Each success costs tool durability and triggers a short tool cooldown; higher-tier tools cool down faster."
+		"Standard flow: upright log →(axe) stripped log + bark →(axe) debarked log + bast →(axe) 2 halves →(axe) 4 quarters →(saw) each quarter = 2 lumber + 1 sawdust. One log gives 8 lumber and 4 sawdust in total."
+		"Follow along in this chapter, or search TFC Woodworking items in JEI and open the “In World: Axe/Saw” recipes."
+	]
+	quest.7FCF100000000002.title: "Axe First Pass: Strip and Bark"
+	quest.7FCF100000000002.quest_subtitle: "Log → stripped log + bark"
+	quest.7FCF100000000002.quest_desc: [
+		"Take a log (`tfc:wood/log/oak`), stand it upright on solid ground and keep the block above and all four sides clear. Hold any axe in your main hand and right-click the log: it turns into a stripped log (`tfc:wood/stripped_log/oak`) and drops 1 bark (`tfcwoodwork:bark/oak`)."
+		"If right-click does nothing, check that the log is upright, nothing touches its sides or top, the tool is not on cooldown and you are holding an axe."
+		"Bark works as kindling and fuel, and 2 bark above and below 1 log craft 1 full-bark wood block (`tfc:wood/wood/oak`). Right-click once with an axe and collect both outputs."
+	]
+	quest.7FCF100000000003.title: "Axe Second Pass: Debark"
+	quest.7FCF100000000003.quest_subtitle: "Stripped log → debarked log + bast"
+	quest.7FCF100000000003.quest_desc: [
+		"Right-click the stripped log again with an axe (still with open space around and above). It becomes a debarked log (`tfcwoodwork:debarked_log/oak`) and drops 1 bast (`tfcwoodwork:bast/oak`)."
+		"Bast is also kindling and fuel, and 2 bast above and below 1 stripped log craft 1 stripped wood block (`tfc:wood/stripped_wood/oak`)."
+		"Using an axe on a full-bark wood block gives 3 bark at once; using an axe on a stripped wood block gives 3 bast."
+	]
+	quest.7FCF100000000004.title: "Split with the Axe: Halves and Quarters"
+	quest.7FCF100000000004.quest_subtitle: "1 log → 2 halves → 4 quarters"
+	quest.7FCF100000000004.quest_desc: [
+		"Right-click a debarked log (`tfcwoodwork:debarked_log/oak`) with an axe. It vanishes and shoots out 2 debarked halves (`tfcwoodwork:debarked_half/oak`); pick them up."
+		"Right-click a half with an axe to shoot out 2 debarked quarters (`tfcwoodwork:debarked_quarter/oak`). So 1 log gives 2 halves and 4 quarters."
+		"Halves and quarters can be placed on open ground again for further working, and they also count as log equivalents in a log pile for charcoal."
+	]
+	quest.7FCF100000000005.title: "Saw Quarters into Lumber"
+	quest.7FCF100000000005.quest_subtitle: "Quarter → 2 lumber + 1 sawdust"
+	quest.7FCF100000000005.quest_desc: [
+		"Hold any TFC saw in your main hand and right-click a debarked quarter (`tfcwoodwork:debarked_quarter/oak`) placed on open ground: you get 2 TFC lumber (`tfc:wood/lumber/oak`) and 1 sawdust (`tfcwoodwork:sawdust`)."
+		"The 4 quarters from one log give 8 lumber and 4 sawdust in total. Craft 4 lumber of one wood type in a 2×2 grid into 1 plank block (`tfc:wood/planks/oak`); the plank recipe stays in the crafting grid."
+		"Sawdust is a brown compost ingredient, and 5 flour + 100 mB water + 3 sawdust make 8 sawdust dough, which bakes into sawdust bread; it can also be boiled with water in a pot into sawdust soup. Lumber feeds barrels, chests, looms, tool racks, beds, bellows and most woodwork."
+	]
+	quest.7FCF100000000006.title: "Halves and Logs: Supports and Log Fences"
+	quest.7FCF100000000006.quest_subtitle: "Saw supports and log fences in the world"
+	quest.7FCF100000000006.quest_desc: [
+		"Support beams are no longer crafted from saw + logs. Place a half (`tfcwoodwork:debarked_half/oak`) on open ground and right-click with a saw: 4 support beams (`tfc:wood/support/oak`) and 1 sawdust. One log splits into 2 halves, which make 8 supports."
+		"Log fences no longer need lumber either: right-click a whole log (`tfc:wood/log/oak`, upright with clear sides and top) with a saw for 4 log fences (`tfc:wood/log_fence/oak`) and 1 sawdust."
+		"Support rules are unchanged: vertical supports stack up to 3 blocks, two vertical supports within 5 blocks link with a horizontal beam, and a 9×5×9 area around a horizontal beam prevents collapses."
+	]
+	quest.7FCF100000000007.title: "Planks, Stairs, Slabs, Fences and Trapdoors"
+	quest.7FCF100000000007.quest_subtitle: "Saw building parts in sequence"
+	quest.7FCF100000000007.quest_desc: [
+		"The crafting grid still turns 4 lumber into 1 plank block, but TFC Woodworking disables the grid recipes for wooden stairs, slabs, fences and trapdoors. Saw them in the world instead:"
+		"Planks →(saw) 1 stairs + 4 fences + 1 sawdust; stairs →(saw) 1 slab + 4 fences + 1 sawdust; slab →(saw) 2 trapdoors + 1 sawdust."
+		"Each cut replaces the block with the next part or removes it, so place the right input block on open ground with clear sides and top before right-clicking. Recipes that need TFC slabs, such as scribing tables and railway sleepers, now need planks cut to stairs and then to slabs."
+	]
+	quest.7FCF100000000008.title: "Bark, Bast and the New Wood Block Recipes"
+	quest.7FCF100000000008.quest_subtitle: "Craft wood blocks from bark and bast"
+	quest.7FCF100000000008.quest_desc: [
+		"TFC’s old 2×2 logs → 3 full-bark wood blocks recipe is disabled. Instead, stack 2 bark above and below 1 log for 1 full-bark wood block (`tfc:wood/wood/oak`), or stack 2 bast above and below 1 stripped log for 1 stripped wood block (`tfc:wood/stripped_wood/oak`)."
+		"Nothing from stripping, splitting or sawing goes to waste. Bark and bast are good kindling and fuel; sawdust goes into the composter, or makes sawdust dough and sawdust soup."
+		"You can also axe these blocks further: full-bark wood → stripped wood + 3 bark; stripped wood → debarked log + 3 bast (still with clear sides and top)."
+	]
+	quest.7FCF100000000009.title: "Log Piles Accept Halves and Quarters"
+	quest.7FCF100000000009.quest_subtitle: "The TFC Woodworking log pile"
+	quest.7FCF100000000009.quest_desc: [
+		"TFC Woodworking also changes log piles: sneak-right-click solid ground with any log, debarked log, half or quarter to place a log pile; right-click the pile with logs to add them (sneak-right-click adds the whole stack), or right-click empty-handed to take one out."
+		"Piles count 1 log = 2 halves = 4 quarters, up to 16 logs’ worth per pile. Leave space around the pile and stay clear of buildings and forests."
+		"The charcoal pit works as before: surround the pile with solid, non-flammable blocks and seal it with one lighting gap, light it and close the gap, then dig the cover away after the smoke stops and collect the charcoal piles."
+	]
 	chapter.7FCE400000000000.title: "Railways • Across the Valley"
 	quest.7FCE400000000010.title: "Timber Sleepers"
 	quest.7FCE400000000010.quest_desc: [
 		"Deploy wrought iron or zinc rods twice on a TFC oak slab, then press."
+		"TFC Woodworking disables crafting TFC wood slabs directly: place an oak plank block on open ground, right-click it with a saw to make oak stairs, then right-click the stairs with a saw to make an oak slab (also dropping sawdust and fences)."
 	]
 	quest.7FCE400000000020.title: "Narrow Gauge"
 	quest.7FCE400000000020.quest_desc: [
@@ -533,7 +599,7 @@
 	quest.036D68F1179420EB.quest_subtitle: "More precise stress control"
 	quest.036D68F1179420EB.title: "Brakes and Clutches"
 	quest.0402195F3DC56686.quest_desc: [
-		"Craft support beams from a saw and any logs per JEI; each craft gives 8."
+		"Support beams are no longer crafted from saw + logs in the grid. Split a debarked log with an axe to get 2 debarked halves, place a half on open ground and right-click it with a saw: 1 half gives 4 support beams and 1 sawdust, so one log makes 8 supports."
 		"A vertical support on a solid block rises up to 3 blocks, and two vertical supports within 5 blocks can be linked by a horizontal beam. Blocks within a 9×5×9 area around a horizontal beam are supported and will not collapse; Jade’s TFC Support Indicator shows the state."
 		"Carry a stack into mines. Submit 8 Oak Supports."
 	]
@@ -577,7 +643,7 @@
 	quest.06D749A9EC551786.quest_desc: [
 		"Chapter 2 alloys are now available. Continue right for forging, or return later for welding and the charcoal forge."
 		"Copper can be cast straight into tool heads. Knap and fire clay molds for the tools you need: pickaxe, axe, shovel, hoe, knife, saw blade, prospector’s pick and more."
-		"Melt at least 100 mB of copper in a small vessel, right-click to pour it into a mold and take the cooled head to combine with a stick. A copper pickaxe mines veins, a prospector’s pick finds them and a saw cuts lumber."
+		"Melt at least 100 mB of copper in a small vessel, right-click to pour it into a mold and take the cooled head to combine with a stick. A copper pickaxe mines veins, a prospector’s pick finds them, and a copper saw cuts lumber by right-clicking a debarked quarter placed on open ground (see the woodworking chapter)."
 		"Obtain any copper tool to unlock the Copper Age."
 	]
 	quest.06D749A9EC551786.quest_subtitle: "Main 10 · Cast first, anvil later"
@@ -709,7 +775,7 @@
 	quest.0E36558BF6A2B1FD.quest_desc: [
 		"Knap a stone axe head from the same rock type and combine it with a stick or twig. The axe is efficient on wood: chopping the bottom log of a tree fells the whole trunk and drops its logs."
 		"Find a tree, hold left-click on the base trunk to cut it down, and collect logs and saplings. Breaking leaves separately yields sticks and saplings. Logs are the basis of firepits, charcoal pits and all woodworking."
-		"Craft any stone axe and cut a log to complete this quest."
+		"You can also stand a log upright on open ground with air above and on all four sides and right-click it with an axe to strip it, starting the TFC Woodworking flow (debark, split and saw). Craft any stone axe and cut a log to complete this quest."
 	]
 	quest.0E36558BF6A2B1FD.quest_subtitle: "Your first log"
 	quest.0E36558BF6A2B1FD.title: "Stone Axe and Logging"
@@ -728,7 +794,7 @@
 	quest.0F68B6BB720D86F7.quest_subtitle: "Follow the indicator plants"
 	quest.0F68B6BB720D86F7.title: "Find Clay"
 	quest.0FA68803231F47F4.quest_desc: [
-		"Use a copper saw to make TFC lumber and prepare a TFC knife (stone or copper will do); a cutting board needs 2 lumber."
+		"Use a copper saw to make TFC lumber through the TFC Woodworking flow (right-click a debarked quarter on open ground with the saw; see the woodworking chapter). Prepare a TFC knife (stone or copper will do); a cutting board needs 2 lumber."
 		"Craft a Farmer’s Delight cutting board from lumber per JEI and place it in your kitchen. Right-click it with an ingredient to place it, then right-click with a TFC knife to cut meat and vegetables."
 		"Submit 1 Cutting Board; the stew and skillet recipes ahead will need it."
 	]
@@ -1063,7 +1129,7 @@
 	quest.2546870289280BBD.title: "Map"
 	quest.264F503FAD4D93F9.quest_desc: [
 		"Craft a TFC sewing table from logs, planks, leather and shears. With a bone needle, string or yarn and cloth it makes banner patterns and smithing templates, following the on-screen guides."
-		"A scribing table is crafted from planks, slabs, a feather and black dye and renames items; dye is required."
+		"A scribing table is crafted from planks, slabs, a feather and black dye and renames items; dye is required. TFC slabs are now cut in the world: right-click planks with a saw to make stairs, then right-click the stairs with a saw to make a slab (see the woodworking chapter)."
 		"Neither table is required for survival, but they decorate your base and customize gear. Submit 1 Oak Sewing Table."
 	]
 	quest.264F503FAD4D93F9.quest_subtitle: "Banners, trims and renaming"
@@ -1100,6 +1166,7 @@
 		"Graphite ore (tfc:ore/graphite/*) only generates in metamorphic rock such as gneiss, marble, quartzite and schist. Mine graphite ore with a pickaxe, then grind it in a quern for 4 graphite powder per ore."
 		"Graphite powder is used for fire clay, gunpowder and several alchemy/industrial recipes. Grind extra; blast-furnace work consumes plenty."
 		"Submit one graphite powder (tfc:powder/graphite)."
+		"The rod from the Wrought Iron Anvil quest finds graphite across host rocks. Leave one ore block in place so you can sneak-right-click it to attune the rod again after switching targets."
 	]
 	quest.2A80C4BDBE5C11A5.quest_subtitle: "Half of fire clay"
 	quest.2A80C4BDBE5C11A5.title: "Graphite Powder"
@@ -1221,7 +1288,7 @@
 	quest.31FA959625F112AE.title: "Packagers and Frogports"
 	quest.32164096FE4AA652.quest_desc: [
 		"TFC handicrafts cover the most practical crafts in the pack: leather, woodwork and building, textiles, glass and paper. Most start in the Stone or Copper Age, and learning them early makes everything easier."
-		"Leather needs a quern for flux and several barrels; woodwork needs a copper saw; textiles start with animals for wool, and glass needs a quern plus copper tools. These branches are woven into Chapters 1 and 2, so pick them up as you reach each stage."
+		"Leather needs a quern for flux and several barrels; woodwork needs an axe and a copper saw working together on logs in the world with TFC Woodworking; textiles start with animals for wool, and glass needs a quern plus copper tools. These branches are woven into Chapters 1 and 2, so pick them up as you reach each stage."
 		"Each quest gives only the shortest steps; check JEI and the TFC Field Guide for patterns and ratios. Knapping patterns can be shifted as long as the shape matches. Click complete after reading."
 	]
 	quest.32164096FE4AA652.quest_subtitle: "Leather, woodwork, textiles, glass and paper"
@@ -1561,9 +1628,9 @@
 	quest.474B376207838896.quest_subtitle: "Warm and filling"
 	quest.474B376207838896.title: "A Bowl of Beef Stew"
 	quest.4760373D19B1B683.quest_desc: [
-		"A TFC workbench uses 4 planks of one wood type and gives a 3×3 crafting grid; vanilla crafting tables are removed, so this is your main crafting station."
-		"Chests use lumber of one wood type and have 18 slots for items up to Large size; logs are too big. Crates hold one item type up to 36 stacks: right-click with items to insert, right-click empty-handed for one stack, sneak-right-click to empty, and crafting needs stripped logs."
-		"Submit 1 Oak Chest and 1 Oak Crate."
+		"A TFC workbench uses 4 planks of one wood type and gives a 3×3 crafting grid; vanilla crafting tables are removed, so this is your main crafting station. Planks are still crafted from 4 TFC lumber in a 2×2 grid, and lumber now comes from the TFC Woodworking axe-and-saw flow."
+		"Chests use lumber of one wood type and have 18 slots for items up to Large size; logs are too big. Crates hold one item type up to 36 stacks: right-click with items to insert, right-click empty-handed for one stack, sneak-right-click to empty, and crafting needs stripped logs. Place a log upright on open ground and right-click it once with an axe to get a stripped log (plus bark)."
+		"TFC stairs, slabs, fences, trapdoors and support beams can no longer be crafted directly; saw them in the world (see the woodworking chapter). Submit 1 Oak Chest and 1 Oak Crate."
 	]
 	quest.4760373D19B1B683.quest_subtitle: "Your first furniture"
 	quest.4760373D19B1B683.title: "Workbench, Chest and Crate"
@@ -1610,7 +1677,7 @@
 	quest.4A1C27AC51678800.quest_subtitle: "Main 03 · Make it turn"
 	quest.4A1C27AC51678800.title: "Shafts and Stress"
 	quest.4A4F1738948A2E0A.quest_desc: [
-		"Treated wood is the skeleton of IE machines and buildings. Saw logs into TFC lumber, then seal TFC lumber with 50 mB creosote in a barrel to get TFC-IE treated lumber."
+		"Treated wood is the skeleton of IE machines and buildings. First turn logs into TFC lumber with the TFC Woodworking flow (strip, debark and split with an axe, then saw a debarked quarter), then seal TFC lumber with 50 mB creosote in a barrel to get TFC-IE treated lumber."
 		"Arrange 4 treated lumber in a 2×2 to craft an Immersive Engineering treated wood plank block. It also makes slabs, stairs, fences and more, and feeds windmills, water wheels and many IE devices."
 		"Submit 1 IE Treated Wood Plank; the workbench and kinetic power steps need it."
 	]
@@ -1700,11 +1767,11 @@
 	quest.50DA20D06EBA8913.quest_subtitle: "Find Underground Otherworld Groves"
 	quest.50DA20D06EBA8913.title: "Divination Rod"
 	quest.51184230EDEDC0EC.quest_desc: [
-		"Knap and fire a saw blade mold, cast a copper or bronze saw blade and combine it with a stick, or forge one later on a copper anvil."
-		"Use the saw to cut logs into lumber; each wood type has its own lumber. Lumber underpins barrels, chests, tool racks, support beams and most woodwork."
-		"With lumber, planks and sticks you can craft TFC workbenches, looms, chests, crates, tool racks and more. Obtain any saw to complete this quest."
+		"Knap and fire a saw blade mold, cast a copper or bronze saw blade and combine it with a stick, or forge one later on a copper anvil. Woodworking also needs an axe; a stone axe is enough."
+		"TFC Woodworking disables the old crafting-grid recipes such as saw + log = lumber. Make lumber in the world instead: place a log upright on solid ground with air above and on all four sides, then right-click with an axe to strip it, right-click again with an axe to debark it, right-click with an axe to split it into 2 halves, split each half into 2 quarters, then right-click each quarter with a saw for 2 lumber and 1 sawdust. One log yields 8 lumber and 4 sawdust in total."
+		"Stairs, slabs, fences, trapdoors, log fences and support beams are also made in the world with axe and saw right-clicks now. See the chapter “TFC Woodworking: Axes, Saws and Wood” for the full flow and troubleshooting. Obtain any saw, then saw your first lumber."
 	]
-	quest.51184230EDEDC0EC.quest_subtitle: "Woodworking starts in the Copper Age"
+	quest.51184230EDEDC0EC.quest_subtitle: "Woodworking starts in the Copper Age · work in the world"
 	quest.51184230EDEDC0EC.title: "Saw and Lumber"
 	quest.516584C579812D81.quest_desc: [
 		"Pirns carry yarn for the power loom. Craft one from 2 IE treated wood planks and 1 treated wood rod in a vertical x / y / x recipe."
@@ -1764,7 +1831,7 @@
 	quest.553A74B39276CC74.title: "Bellows"
 	quest.5582F0F677E62C74.quest_desc: [
 		"Burnt logs craft into 4 burnt planks like normal logs, then into stairs, slabs, fences, doors and trapdoors."
-		"Burning Block TFC also lets a saw cut burnt logs or planks into TFC burnt lumber for TFC-style building. Burnt wood is still flammable, best used for dark ruins or decoration. Submit 1 Burnt Planks."
+		"Burning Block TFC also lets a saw cut burnt logs or planks into TFC burnt lumber for TFC-style building. Normal TFC lumber now uses the in-world TFC Woodworking flow, while the burnt-wood saw recipes remain in the crafting grid (saw + burnt log/planks). Burnt wood is still flammable, best used for dark ruins or decoration. Submit 1 Burnt Planks."
 	]
 	quest.5582F0F677E62C74.quest_subtitle: "Turn fire debris into building materials"
 	quest.5582F0F677E62C74.title: "Burnt Wood Building Set and TFC Burnt Lumber"
@@ -1803,7 +1870,7 @@
 	quest.57D23A963930467F.quest_subtitle: "Pumping stations, tanks and sprinklers"
 	quest.57D23A963930467F.title: "Irrigation Overhaul"
 	quest.57EE2C36443B6356.quest_desc: [
-		"Brass casings work much like andesite casings: strip a log with an axe, then right-click it with a brass ingot."
+		"Brass casings work much like andesite casings: place a log upright on open ground with air above and on all four sides, right-click it with an axe to strip it (dropping bark), then right-click the stripped log with a brass ingot."
 		"They are the shell for precision mechanism lines, mechanical arms and brass-tier machines, and this pack also requires one for the Immersive Engineering dynamo."
 		"Craft a Brass Casing; deployers and automation lines will use plenty later."
 	]
@@ -1830,7 +1897,7 @@
 	quest.5A22DE6FB20589AD.quest_subtitle: "Three pressings"
 	quest.5A22DE6FB20589AD.title: "Automated Wrought Iron"
 	quest.5A954EDC3D3F8588.quest_desc: [
-		"Strip any log with an axe or debarking tool, then right-click the stripped log with an andesite alloy ingot to wrap it into an andesite casing."
+		"Place a log upright on solid ground with air above and on all four sides, right-click it with an axe to strip it into a stripped log (dropping 1 bark), then right-click the stripped log with an andesite alloy ingot to wrap it into an andesite casing."
 		"Andesite casings are the basic casing for Create machines and many kinetic components. Once you have a deployer, this wrapping step can be automated."
 		"Craft one by hand for now; the shafts and stress step will need it right away."
 	]
@@ -2057,6 +2124,7 @@
 		"On a bronze anvil (Tier II), weld two hot wrought iron ingots with flux into double ingots; you need seven."
 		"Craft a wrought iron anvil (Tier III) in the 3×3 ring. It works wrought iron tools and sheets, welds steel (Tier IV) double ingots, and forges TFC-IE engineer tool heads."
 		"Submit 1 Wrought Iron Anvil, then make wrought iron sheets and prepare for steel."
+		"Claim a Divination Rod attuned to graphite. Hold right-click in metamorphic terrain to locate your first vein."
 	]
 	quest.68809E1859BCA4EF.quest_subtitle: "Main 07 · The next smithing tier"
 	quest.68809E1859BCA4EF.title: "Wrought Iron Anvil (Tier III)"
@@ -2319,7 +2387,7 @@
 	quest.7AD4C7069005A013.quest_subtitle: "Turn crops into grain and straw"
 	quest.7AD4C7069005A013.title: "Thresher"
 	quest.7B460DC3481AB72D.quest_desc: [
-		"The pack includes several convenience mods. Carry On only carries passive animals; blocks, hostile mobs and players cannot be picked up. Jade shows block support state, tool stats and insulation info, and TFC Hammer Time adds 3×3 hammer and shovel mining."
+		"The pack includes several convenience mods. Client Sort adds one-click sort buttons to your inventory and containers. On death, Corpse leaves a recoverable body holding your inventory and Curios trinkets; right-click it to retrieve them. Carry On only carries passive animals; blocks, hostile mobs and players cannot be picked up. Jade shows block support state, tool stats and insulation info, and TFC Hammer Time adds 3×3 hammer and shovel mining."
 		"Stackable Piles lets items stack on the ground, SeasonHud shows the season on screen, and JourneyMap’s TFC integration shows climate and rock layers. Remember the two main lookups: JEI for recipes and the TFC Field Guide for mechanics."
 		"Click complete after reading."
 	]
@@ -2361,8 +2429,8 @@
 	quest.7C187EABBB4A94A8.quest_subtitle: "Main 10 · The blast furnace chimney lining"
 	quest.7C187EABBB4A94A8.title: "Fire Bricks and Reinforced Fire Bricks"
 	quest.7C5B1177C0BEA64C.quest_desc: [
-		"Sneak-right-click the ground with a log to place a log pile on a solid block; keep adding logs until it is full, leave space around and stay clear of buildings and forests."
-		"Surround the piles with solid, non-flammable blocks on all sides and the top, leaving one spot to light. Light one pile and close the gap; rising smoke means it worked."
+		"Sneak-right-click solid ground with any log, debarked log, half or quarter to place a log pile; right-click with logs to add them (sneak-right-click adds the whole stack), or right-click empty-handed to take one out. Leave space around it and stay clear of buildings and forests."
+		"Log piles count 1 log = 2 halves = 4 quarters, up to 16 logs’ worth per pile. Surround the pile with solid, non-flammable blocks on all sides and the top, leaving one spot to light. Light one pile and close the gap; rising smoke means it worked."
 		"When smoke stops, dig away the cover and collect charcoal piles with a shovel. Submit 1 Charcoal; it fuels forges, pit kilns, bloomeries and blast furnaces."
 	]
 	quest.7C5B1177C0BEA64C.quest_subtitle: "Bake charcoal from logs"

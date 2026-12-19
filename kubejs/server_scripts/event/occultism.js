@@ -4,7 +4,7 @@
   // Occultism × TFC 交互兼容（KubeJS 部分）
   //   1. 占卜棒调谐 TFC 原岩 / TFC 原木 / TFC 树叶 -> 写入
   //      occultism:divination_linked_block 组件
-  //      （TFC 锡/锌/金/银矿的调谐与矿种扫描由 TFCE 本地模组实现）
+  //      （TFC 锡/锌/金/银/石墨矿的调谐与矿种扫描由 TFCE 本地模组实现）
   //   2. 灵火生成由 TFCE 本地模组迁移实现（TFC 打火器 + 魔鬼之梦）
   //   神圣曼陀罗掉落已改由战利品表覆盖实现：
   //     kubejs/data/tfc/loot_table/blocks/plant/sacred_datura.json

@@ -1,0 +1,50 @@
+{
+  "name": "罐头",
+  "category": "tfc:mechanics",
+  "icon": "tfc:jar/green_apple",
+  "pages": [
+    {
+      "type": "patchouli:text",
+      "text": "$(thing)罐头$()是用来储存水果以让他更慢变质的容器。一开始的罐头是$(thing)空罐头$()，通过$(l:mechanics/glassworking_applications#jar)玻璃加工$()来制造。接着，$(thing)罐头盖$()必须由$(thing)锡$()锻造而成。将上述物品合成在一起将得到一个$(thing)有盖的空罐头$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "在一口锅中，将$(thing)糖$()和2-4个$(thing)水果$()放在一起煮沸。当完成这个配方后，使用有盖的空罐头$(item)$(k:key.use)$()它以做出一个 $(thing)封口的果酱罐头$()。封口的罐头靠自己就能保质非常长的一段时间。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "jammies:crafting/jar/green_apple_unsealing",
+      "text": "可以合成或右键来开罐，玩家有几率会得到一个开封的罐头与罐头盖。开封后的罐头保质期会变得很短。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "jammies:crafting/jar/green_apple_sealing",
+      "text": "开封的关头也可以被重新密封以保存更长时间。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/food/barley_bread_jam_sandwich_1_jar",
+      "text": "果酱可以用来制作三明治。果酱三明治可以包含乳制品、熟肉和果酱。用完后，将剩下一个(thing)空罐头$()。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "管子可以被右键放置在固体表面上。一个方块上最多可以放四种不同种类的罐头。"
+    },
+    {
+      "type": "patchouli:crafting",
+      "recipe": "tfc:crafting/wood/shelf/oak",
+      "text": "$(thing)架子$()能被安装在固体墙上。包括罐头在内的物品都可以右键放置在架子的上面，或者下面。"
+    },
+    {
+      "type": "tfc:instant_barrel_recipe",
+      "anchor": "jar",
+      "recipe": "tfc:barrel/clean_jar",
+      "text": "你可以在桶里把罐头洗干净，不管是腐烂的还是新鲜的罐子都可以。"
+    },
+    {
+      "type": "patchouli:text",
+      "text": "这一页面经过了群峦：果酱附属的更改。"
+    }
+  ],
+  "read_by_default": true
+}
