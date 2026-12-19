@@ -16,7 +16,7 @@ ServerEvents.recipes(event => {
     ingredients: [{ tag: 'c:flours/wheat' }, water100],
     primary_ingredient: water100,
     result: { count: 1, id: 'create:dough' }
-  }).id('kubejs:crafting/create_dough')
+  }).id('tfce:crafting/create_dough')
 
   event.remove({ id: 'create:crafting/curiosities/cake' })
   event.custom({
@@ -30,7 +30,7 @@ ServerEvents.recipes(event => {
     },
     pattern: [' M ', 'SES', ' P '],
     result: { count: 1, id: 'minecraft:cake' }
-  }).id('kubejs:crafting/create_cake')
+  }).id('tfce:crafting/create_cake')
 
   // 2. TFC 谷物通过 Create 石磨加工面粉（替代原版小麦）
   //    tfcreate-compat 1.0.1 已自带 6 条 tfcreate:milling/*_milling

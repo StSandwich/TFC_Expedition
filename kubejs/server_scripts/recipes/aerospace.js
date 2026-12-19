@@ -60,20 +60,23 @@ ServerEvents.recipes(event => {
   // 官方只有精准采集掉本体/烧炼破碎月壤；烧炼走原版熔炉，本包不可用，补 2×2 保底
   shaped('rocketnautics:lunar_regolith', ['XX', 'XX'], {
     X: 'rocketnautics:lunar_shattered_regolith'
-  }).id('kubejs:crafting/lunar_regolith_from_shattered')
+  }).id('tfce:crafting/lunar_regolith_from_shattered')
 
   // 官方：末地石 → 粉碎 → 末地石粉（本包无末地，断链）
   // 魔改：月壤 → 粉碎 → 末地石粉（月尘），同时删除旧岩浆岩路线（见 aeronautics.js）
   event.remove({ id: 'aeronautics:crushing/end_stone_powder' })
+  event.remove({ id: 'rocketnautics:crushing/lunar_regolith' })
   event.custom({
     type: 'create:crushing',
     ingredients: [{ item: 'rocketnautics:lunar_regolith' }],
     processing_time: 250,
     results: [
       { id: 'aeronautics:end_stone_powder' },
+      { id: 'rocketnautics:lunar_shattered_regolith' },
+      { id: 'rocketnautics:lunar_loose_regolith' },
       { chance: 0.5, id: 'aeronautics:end_stone_powder' }
     ]
-  }).id('kubejs:crushing/moon_dust_from_lunar_regolith')
+  }).id('tfce:crushing/moon_dust_from_lunar_regolith')
 
   // ---------- 2. 钛合金：下界合金锭 ----------
   // 3 钛锭 + 1 下界合金锭，超级加热搅拌（对齐 TFCR2）
@@ -88,7 +91,7 @@ ServerEvents.recipes(event => {
       { item: 'minecraft:netherite_ingot' }
     ],
     results: [{ count: 4, id: 'rocketnautics:titanium_alloy' }]
-  }).id('kubejs:mixing/titanium_alloy')
+  }).id('tfce:mixing/titanium_alloy')
 
   // ---------- 3. 下界合金锭与钛锭：电弧炉路线 ----------
   // TFCR2 中全部 smelting/blasting 被移除，由电弧炉补钛锭/下界合金锭；
@@ -97,45 +100,34 @@ ServerEvents.recipes(event => {
 
   event.custom(arcFurnace(
     'minecraft:netherite_ingot',
-    '8x tfc:metal/ingot/red_steel',
-    ['8x tfc:metal/ingot/blue_steel', '32x minecraft:nether_wart'],
+    '2x tfc:metal/ingot/red_steel',
+    ['2x tfc:metal/ingot/blue_steel', '8x minecraft:nether_wart'],
     400, 102400
-  )).id('immersiveengineering:arc_furnace/netherite_ingot')
+  )).id('tfce:arc_furnace/netherite_ingot')
 
   event.custom(arcFurnace(
     'minecraft:netherite_ingot',
     '4x minecraft:netherite_scrap',
     [PURE_GOLD_INGOT_4],
     400, 102400
-  )).id('immersiveengineering:arc_furnace/netherite_ingot_from_scrap')
+  )).id('tfce:arc_furnace/netherite_ingot_from_scrap')
+
+  event.remove({ id: 'rocketnautics:splashing/crushed_raw_titanium' })
+  event.custom({
+    type: 'create:splashing',
+    ingredients: [{ item: 'rocketnautics:crushed_raw_titanium' }],
+    results: [
+      { id: 'tfce:titanium_concentrate' },
+      { id: 'minecraft:netherite_scrap', chance: 0.05 }
+    ]
+  }).id('tfce:splashing/titanium_concentrate')
 
   event.custom(arcFurnace(
-    '2x rocketnautics:titanium_ingot',
-    'rocketnautics:titanium_ore',
-    [],
-    400, 102400, true
-  )).id('immersiveengineering:arc_furnace/titanium_ingot_from_ore')
-
-  event.custom(arcFurnace(
-    '2x rocketnautics:titanium_ingot',
-    'rocketnautics:deepslate_titanium_ore',
-    [],
-    400, 102400, true
-  )).id('immersiveengineering:arc_furnace/titanium_ingot_from_deepslate_ore')
-
-  event.custom(arcFurnace(
-    'rocketnautics:titanium_ingot',
-    'rocketnautics:raw_titanium',
-    [],
-    200, 51200
-  )).id('immersiveengineering:arc_furnace/titanium_ingot_from_raw')
-
-  event.custom(arcFurnace(
-    'rocketnautics:titanium_ingot',
-    'rocketnautics:crushed_raw_titanium',
-    [],
-    100, 25600
-  )).id('immersiveengineering:arc_furnace/titanium_ingot_from_crushed')
+    ['8x rocketnautics:titanium_ingot', 'tfce:ember_slag'],
+    '8x tfce:titanium_concentrate',
+    ['tfce:bound_flux'],
+    400, 204800
+  )).id('tfce:arc_furnace/refine_titanium')
 
   // ---------- 4. 干燥海带 → AFC 橡胶条 ----------
   // 与 TFCR2 create.js 一致：原版干海带在 TFC 世界不可得，统一改用橡胶条
@@ -150,7 +142,7 @@ ServerEvents.recipes(event => {
       { type: 'neoforge:single', amount: 200, fluid: 'afc:latex' }
     ],
     results: [{ id: 'afc:rubber_bar' }]
-  }).id('create:mixing/rubber_bar')
+  }).id('tfce:mixing/rubber_bar')
 
   // ---------- 5. OEI 材料统一的定向替代 ----------
   // TFCR2 通过 One Enough Item 把原版铁锭/铁块/紫水晶碎片替换为 TFC 材料；
@@ -176,7 +168,7 @@ ServerEvents.recipes(event => {
   ], {
     T: '#c:plates/titanium_alloy',
     C: 'rocketnautics:titanium_casing'
-  }).id('kubejs:crafting/rocketnautics/thruster_mount')
+  }).id('tfce:crafting/rocketnautics/thruster_mount')
 
   // 发动机喷管：底部大喇叭
   shaped('rocketnautics:engine_nozzle', [
@@ -186,7 +178,7 @@ ServerEvents.recipes(event => {
   ], {
     S: '#c:plates/titanium_alloy',
     A: '#c:plates/obsidian'
-  }).id('kubejs:crafting/rocketnautics/engine_nozzle')
+  }).id('tfce:crafting/rocketnautics/engine_nozzle')
 
   // 发动机管路：燃料输送
   shaped('rocketnautics:engine_pipes', [
@@ -196,7 +188,7 @@ ServerEvents.recipes(event => {
   ], {
     P: 'create:fluid_pipe',
     T: '#c:plates/titanium'
-  }).id('kubejs:crafting/rocketnautics/engine_pipes')
+  }).id('tfce:crafting/rocketnautics/engine_pipes')
 
   // 软管锚：远程流体网络连接
   shaped('rocketnautics:hose_anchor', [
@@ -207,7 +199,7 @@ ServerEvents.recipes(event => {
     T: '#c:plates/titanium',
     V: 'create:fluid_valve',
     I: '#c:ingots/titanium'
-  }).id('kubejs:crafting/rocketnautics/hose_anchor')
+  }).id('tfce:crafting/rocketnautics/hose_anchor')
 
   // 航天头盔：4 蓝钢板 + 钛合金板 + 玻璃面窗（终局防护）
   shaped('rocketnautics:space_helmet', [
@@ -217,5 +209,5 @@ ServerEvents.recipes(event => {
     B: 'tfc:metal/sheet/blue_steel',
     T: '#c:plates/titanium_alloy',
     G: 'minecraft:glass'
-  }).id('kubejs:crafting/rocketnautics/space_helmet')
+  }).id('tfce:crafting/rocketnautics/space_helmet')
 })

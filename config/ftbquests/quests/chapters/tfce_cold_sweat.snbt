@@ -18,214 +18,161 @@
 				id: "cold_sweat:thermometer"
 			}
 			id: "3C79BAC3B7074869"
-			rewards: [
-				{
-					id: "65404357662ED220"
-					team_reward: false
-					type: "xp"
-					xp: 15
-				}
-			]
-			tasks: [
-				{
-					advancement: "cold_sweat:root"
-					criterion: ""
-					id: "1EECAED5CEEC6CA4"
-					type: "advancement"
-				}
-			]
-			x: 10d
-			y: 0d
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "65404357662ED220"
+				team_reward: false
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				advancement: "cold_sweat:root"
+				criterion: ""
+				id: "1EECAED5CEEC6CA4"
+				type: "advancement"
+			}]
+			x: 0d
+			y: -2.25d
 		}
 		{
-			dependencies: [
-				"3C79BAC3B7074869"
-			]
+			dependencies: ["3C79BAC3B7074869"]
 			icon: {
 				id: "cold_sweat:thermometer"
 			}
 			id: "33B77A9C4DEC641E"
-			rewards: [
-				{
-					id: "0274AC45520DDD80"
-					team_reward: false
-					type: "xp"
-					xp: 20
-				}
-			]
-			tasks: [
-				{
-					id: "754DC376975FF190"
-					item: {
-						count: 1
-						id: "cold_sweat:thermometer"
-					}
-					type: "item"
-				}
-			]
-			x: 10d
-			y: 2d
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0274AC45520DDD80"
+				team_reward: false
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "754DC376975FF190"
+				item: { count: 1, id: "cold_sweat:thermometer" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -2.25d
 		}
 		{
-			dependencies: [
-				"186F87BD3E2A0142"
-			]
+			dependencies: ["186F87BD3E2A0142"]
 			icon: {
 				id: "cold_sweat:waterskin"
 			}
 			id: "3F2A364B88E845E6"
-			rewards: [
-				{
-					id: "2AB47D1B1E271EED"
-					team_reward: false
-					type: "xp"
-					xp: 20
-				}
-			]
-			tasks: [
-				{
-					id: "03CFFC94FC475230"
-					item: {
-						count: 1
-						id: "cold_sweat:waterskin"
-					}
-					type: "item"
-				}
-			]
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2AB47D1B1E271EED"
+				team_reward: false
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "03CFFC94FC475230"
+				item: { count: 1, id: "cold_sweat:waterskin" }
+				type: "item"
+			}]
 			x: 0d
-			y: 10d
+			y: 0d
 		}
 		{
-			dependencies: [
-				"33B77A9C4DEC641E"
-			]
+			dependencies: ["33B77A9C4DEC641E"]
 			icon: {
 				id: "cold_sweat:boiler"
 			}
 			id: "7D27E9DBDAA14AFF"
-			rewards: [
-				{
-					id: "2EACE1900E914654"
-					team_reward: false
-					type: "xp"
-					xp: 25
-				}
-			]
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "2EACE1900E914654"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
 			tasks: [
 				{
 					id: "675A944B9C8856B3"
-					item: {
-						count: 1
-						id: "cold_sweat:boiler"
-					}
+					item: { count: 1, id: "cold_sweat:boiler" }
 					type: "item"
 				}
 				{
 					id: "7C40FBE5910B1916"
-					item: {
-						count: 1
-						id: "cold_sweat:icebox"
-					}
-					type: "item"
-				}
-			]
-			x: 10d
-			y: 4d
-		}
-		{
-			dependencies: [
-				"63A6450D9EEC3C9D"
-			]
-			icon: {
-				id: "cold_sweat:hearth"
-			}
-			id: "273572A8321F37D7"
-			rewards: [
-				{
-					id: "48A7A90CB2093FF1"
-					team_reward: false
-					type: "xp"
-					xp: 25
-				}
-			]
-			tasks: [
-				{
-					id: "2860BCC55344195E"
-					item: {
-						count: 4
-						id: "cold_sweat:smokestack"
-					}
-					type: "item"
-				}
-				{
-					id: "22922A15C1504E59"
-					item: {
-						count: 1
-						id: "cold_sweat:hearth"
-					}
+					item: { count: 1, id: "cold_sweat:icebox" }
 					type: "item"
 				}
 			]
 			x: 5d
-			y: 10d
+			y: -2.25d
 		}
 		{
-			dependencies: [
-				"1721012CF6D08DA8"
-			]
+			dependencies: ["63A6450D9EEC3C9D"]
 			icon: {
-				id: "cold_sweat:thermolith"
+				id: "cold_sweat:hearth"
 			}
-			id: "10ABC54ACBE03F9B"
-			rewards: [
-				{
-					id: "239EBF292562A9D3"
-					team_reward: false
-					type: "xp"
-					xp: 20
-				}
-			]
+			id: "273572A8321F37D7"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "48A7A90CB2093FF1"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
 			tasks: [
 				{
-					id: "23BAA2833F9081C9"
-					item: {
-						count: 1
-						id: "cold_sweat:thermolith"
-					}
+					id: "2860BCC55344195E"
+					item: { count: 1, id: "cold_sweat:smokestack" }
 					type: "item"
 				}
-			]
-			x: 2.5d
-			y: 10d
-		}
-		{
-			dependencies: [
-				"6D984364DA17217D"
-			]
-			icon: {
-				id: "cold_sweat:soulspring_lamp"
-			}
-			id: "1E7551B449AD5017"
-			rewards: [
 				{
-					id: "0A32A8D18BBB4592"
-					team_reward: false
-					type: "xp"
-					xp: 25
-				}
-			]
-			tasks: [
-				{
-					id: "00984705AA333FEB"
-					item: {
-						count: 1
-						id: "cold_sweat:soulspring_lamp"
-					}
+					id: "22922A15C1504E59"
+					item: { count: 1, id: "cold_sweat:hearth" }
 					type: "item"
 				}
 			]
 			x: 7.5d
-			y: 10d
+			y: -2.25d
+		}
+		{
+			dependencies: ["1721012CF6D08DA8"]
+			icon: {
+				id: "cold_sweat:thermolith"
+			}
+			id: "10ABC54ACBE03F9B"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "239EBF292562A9D3"
+				team_reward: false
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "23BAA2833F9081C9"
+				item: { count: 1, id: "cold_sweat:thermolith" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 0d
+		}
+		{
+			dependencies: ["6D984364DA17217D"]
+			icon: {
+				id: "cold_sweat:soulspring_lamp"
+			}
+			id: "1E7551B449AD5017"
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0A32A8D18BBB4592"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "00984705AA333FEB"
+				item: { count: 1, id: "cold_sweat:soulspring_lamp" }
+				type: "item"
+			}]
+			x: 5d
+			y: 0d
 		}
 		{
 			dependencies: [
@@ -236,119 +183,91 @@
 				id: "cold_sweat:sewing_table"
 			}
 			id: "3D6453D7DF93F049"
-			rewards: [
-				{
-					id: "4E14179F1F199FF7"
-					team_reward: false
-					type: "xp"
-					xp: 20
-				}
-			]
-			tasks: [
-				{
-					id: "59BA975026F66E8B"
-					item: {
-						count: 1
-						id: "cold_sweat:sewing_table"
-					}
-					type: "item"
-				}
-			]
-			x: 2.5d
-			y: 0d
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4E14179F1F199FF7"
+				team_reward: false
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "59BA975026F66E8B"
+				item: { count: 1, id: "cold_sweat:sewing_table" }
+				type: "item"
+			}]
+			x: 10d
+			y: 2.25d
 		}
 		{
-			dependencies: [
-				"3D6453D7DF93F049"
-			]
+			dependencies: ["3D6453D7DF93F049"]
 			icon: {
 				id: "tfc_coldsweat:burlap_chestplate"
 			}
 			id: "374B0DFF92970554"
-			rewards: [
-				{
-					id: "5173DD7D9043D32A"
-					team_reward: false
-					type: "xp"
-					xp: 20
-				}
-			]
-			tasks: [
-				{
-					id: "607C65035876207E"
-					item: {
-						count: 1
-						id: "tfc_coldsweat:burlap_chestplate"
-					}
-					type: "item"
-				}
-			]
-			x: 0d
-			y: 2d
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5173DD7D9043D32A"
+				team_reward: false
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "607C65035876207E"
+				item: { count: 1, id: "tfc_coldsweat:burlap_chestplate" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 2.25d
 		}
 		{
-			dependencies: [
-				"374B0DFF92970554"
-			]
+			dependencies: ["374B0DFF92970554"]
 			icon: {
 				id: "tfc_coldsweat:wool_chestplate"
 			}
 			id: "44A792B4D49582C4"
-			rewards: [
-				{
-					id: "5E847C59A6EC1837"
-					team_reward: false
-					type: "xp"
-					xp: 25
-				}
-			]
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5E847C59A6EC1837"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
 			tasks: [
 				{
 					id: "0FC4EE38AC5F0B0D"
-					item: {
-						count: 1
-						id: "tfc_coldsweat:wool_chestplate"
-					}
+					item: { count: 1, id: "tfc_coldsweat:wool_chestplate" }
 					type: "item"
 				}
 				{
 					id: "1ACA3C59ECEDE4EA"
-					item: {
-						count: 1
-						id: "tfc_coldsweat:silk_chestplate"
-					}
+					item: { count: 1, id: "tfc_coldsweat:silk_chestplate" }
 					type: "item"
 				}
 			]
-			x: 0d
-			y: 4d
+			x: 5d
+			y: 2.25d
 		}
 		{
-			dependencies: [
-				"44A792B4D49582C4"
-			]
+			dependencies: ["44A792B4D49582C4"]
 			icon: {
 				id: "cold_sweat:goat_fur_chestplate"
 			}
 			id: "1C3AEA0BD0A42746"
-			rewards: [
-				{
-					id: "6C831EE35D76105F"
-					team_reward: false
-					type: "xp"
-					xp: 15
-				}
-			]
-			tasks: [
-				{
-					advancement: "cold_sweat:insulate_armor"
-					criterion: ""
-					id: "012E0C9FA12B0F47"
-					type: "advancement"
-				}
-			]
-			x: 0d
-			y: 6d
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6C831EE35D76105F"
+				team_reward: false
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				advancement: "cold_sweat:insulate_armor"
+				criterion: ""
+				id: "012E0C9FA12B0F47"
+				type: "advancement"
+			}]
+			x: 2.5d
+			y: 2.25d
 		}
 		{
 			dependencies: [
@@ -359,55 +278,41 @@
 				id: "coldsweat_altitude:windproof_lining"
 			}
 			id: "606768A53330D650"
-			rewards: [
-				{
-					id: "27D99641C55D212E"
-					team_reward: false
-					type: "xp"
-					xp: 25
-				}
-			]
-			tasks: [
-				{
-					id: "6154EF243A725B5F"
-					item: {
-						count: 1
-						id: "coldsweat_altitude:windproof_lining"
-					}
-					type: "item"
-				}
-			]
-			x: 5d
-			y: 2d
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "27D99641C55D212E"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "6154EF243A725B5F"
+				item: { count: 1, id: "coldsweat_altitude:windproof_lining" }
+				type: "item"
+			}]
+			x: 10d
+			y: 0d
 		}
 		{
-			dependencies: [
-				"65A2FF791FD3945D"
-			]
+			dependencies: ["65A2FF791FD3945D"]
 			icon: {
 				id: "create:steam_engine"
 			}
 			id: "5FBA7962BE7A010C"
-			rewards: [
-				{
-					id: "5B19861FA8223C13"
-					team_reward: false
-					type: "xp"
-					xp: 15
-				}
-			]
-			tasks: [
-				{
-					id: "48403DE9DCBD1C18"
-					item: {
-						count: 1
-						id: "create:steam_engine"
-					}
-					type: "item"
-				}
-			]
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "5B19861FA8223C13"
+				team_reward: false
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "48403DE9DCBD1C18"
+				item: { count: 1, id: "create:steam_engine" }
+				type: "item"
+			}]
 			x: 10d
-			y: 10d
+			y: -2.25d
 		}
 	]
 }

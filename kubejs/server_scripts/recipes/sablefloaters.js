@@ -15,5 +15,5 @@ ServerEvents.recipes(event => {
   ], {
     L: '#c:plates/iron',
     Q: '#c:chests/wooden'
-  }).id('kubejs:barrel')
+  }).id('tfce:crafting/barrel')
 })

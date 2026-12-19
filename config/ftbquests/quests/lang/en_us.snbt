@@ -1,8 +1,465 @@
 {
+	quest.7FCB300000000010.title: "From Kiln to Workshop"
+	quest.7FCB300000000010.quest_subtitle: "Carry five andesite casings together"
+	quest.7FCB300000000010.quest_desc: [
+		"Mix impure white chalk with amethyst and graphite powder, then purify the purple chalk in spirit fire. Keep the fire bricks (F), white marks (W), candles (*) and golden bowl (G). Add andesite casings (C) and purple glyphs (P). Keep four bowls beside G."
+		"Make a fifth casing to start the ritual. Craft four seals with two graphite powder, a fire brick, burnt Otherstone and kaolinite powder. Save one for the press."
+		"F..C..F"
+		".WWPWW."
+		".W*.*W."
+		"CP.G.PC"
+		".W*.*W."
+		".WWPWW."
+		"F..C..F"
+	]
+	quest.7FCB200000000020.title: "Kiln Circle"
+	quest.7FCB200000000020.quest_subtitle: "Beyond the pit kiln"
+	quest.7FCB200000000020.quest_desc: [
+		"Knap five fire clay into an unfired crucible. Direct firing takes 2,200°C. Keep it unfired and build the circle on a solid 7×7 floor. Place everything on the same level."
+		"F = Fire Bricks block, W = white chalk, * = candle, G = golden bowl. Put four bowls directly north, south, east and west of G. Empty any other bowls nearby."
+		"Offer a copper ingot, a single fire brick, burnt Otherstone and a Dream Fruit separately. Put the unfired crucible in G last and wait 20 seconds."
+		"F.....F"
+		".WW.WW."
+		".W*.*W."
+		"...G..."
+		".W*.*W."
+		".WW.WW."
+		"F.....F"
+	]
+	quest.7FCB200000000010.title: "Save Eight Gold Ingots"
+	quest.7FCB200000000010.quest_subtitle: "Prepare the altar while the bricks fire"
+	quest.7FCB200000000010.quest_desc: [
+		"Cast eight gold ingots from a small vessel. Drop raw andesite into spirit fire. Make five bowls from 25 Otherstone and surround one bowl with the gold. Keep the bowls for later rituals."
+		"Heat spare Otherstone to 300°C. Craft impure white chalk with burnt Otherstone, lime and kaolinite powder, then purify it in spirit fire. Hunt with a TFC knife for tallow and combine it with wool cloth for four candles."
+	]
+	quest.7FCB400000000030.title: "An Assembly Line in a Golden Bowl"
+	quest.7FCB400000000030.quest_subtitle: "One tablet, two cores"
+	quest.7FCB400000000030.quest_desc: [
+		"Keep the Chapter 5 pentacle for titanium. Empty the bowls. Offer copper wire, coal coke, a Demon’s Dream Fruit and a Create brass sheet in separate bowls. Put the Stamped Tablet in the golden bowl last."
+		"Reserve one core for heavy engineering. Deploy a cogwheel onto the other for a precision mechanism, or mix it with a fire brick and kaolinite powder without heat for four seals."
+	]
+	quest.7FCB400000000020.title: "The First Stamped Tablet"
+	quest.7FCB400000000020.quest_subtitle: "Use the three portions left from the oven"
+	quest.7FCB400000000020.quest_desc: [
+		"Center a steel plate in the mechanical crafters. Put Spirit Mortar above, left and right, and a cogwheel below. Cut your first wire from a copper plate. Follow Chapter 5 to draw the Foliot crafting pentacle."
+		"Make two tablets, one for the dynamo and one for cores. Mix a second batch of mortar. Once you build a metal press with heavy engineering blocks, a plate mold stamps one tablet per Spirit Mortar for 2,400 IF."
+	]
+	quest.7FCB400000000010.title: "Bank the Fire"
+	quest.7FCB400000000010.quest_subtitle: "One batch for two jobs"
+	quest.7FCB400000000010.quest_desc: [
+		"Drop raw andesite or diorite into spirit fire. Heat the resulting Otherstone or Otherrock to 300°C in a charcoal forge."
+		"Mix one burnt stone with three mortar and one graphite powder in an unheated basin. Send nine Spirit Mortar to the coke oven build and store the last three."
+	]
+	quest.7FCD000000000010.title: "Before Nightfall"
+	quest.7FCD000000000010.quest_subtitle: "Practice · Check off after trying"
+	quest.7FCD000000000010.quest_desc: [
+		"Walk to fresh water and back, lighting the route. Mark the water and shelter. Keep spare sticks, straw and logs under cover. Confirm when you return."
+	]
+	quest.7FCD000000000020.title: "One Pit, Three Jobs"
+	quest.7FCD000000000020.quest_subtitle: "Practice · Check off after trying"
+	quest.7FCD000000000020.quest_desc: [
+		"Fire a vessel, jug and ingot mold together. Cover with straw and logs, light and wait. Gather copper while they fire. Fill the jug, load the vessel and prepare the mold."
+	]
+	quest.7FCD000000000030.title: "Count the Metal"
+	quest.7FCD000000000030.quest_subtitle: "Practice · Check off after trying"
+	quest.7FCD000000000030.quest_desc: [
+		"Read the metal content of each sample. Aim for 100 mB per ingot. Ten 10 mB nuggets make one ingot. Mark surface finds on the map before leaving."
+	]
+	quest.7FCD000000000040.title: "A Way Out"
+	quest.7FCD000000000040.quest_subtitle: "Practice · Check off after trying"
+	quest.7FCD000000000040.quest_desc: [
+		"Cache supplies at the entrance. Make space for supports and verify that the crossbeam connects. Mine from supported ground, mark the return path and retreat if rock shifts."
+	]
+	quest.7FCD000000000050.title: "Your First Alloy Batch"
+	quest.7FCD000000000050.quest_subtitle: "Practice · Check off after trying"
+	quest.7FCD000000000050.quest_desc: [
+		"Try a vessel first. Nine 10 mB copper samples and one 10 mB tin sample yield 100 mB at 10% tin. Convert different grades before counting. Pick one alloy for the anvil."
+	]
+	quest.7FCD000000000060.title: "Pack a Mining Camp"
+	quest.7FCD000000000060.quest_subtitle: "Practice · Check off after trying"
+	quest.7FCD000000000060.quest_desc: [
+		"Take a jug, preserved food, supports and a spare pick. Keep a second kit at the mine. Try smoking if food spoils before you return."
+	]
+	quest.7FCD000000000070.title: "From Crucible to Workshop"
+	quest.7FCD000000000070.quest_subtitle: "Practice · Check off after trying"
+	quest.7FCD000000000070.quest_desc: [
+		"Visit Chapter 3 now. Combine 120 mB molten stone with 80 mB molten cast iron for two alloys. Check heating outputs in JEI. Return for manual steel before building a press."
+	]
+	quest.7FCD000000000080.title: "Spend the First Steel"
+	quest.7FCD000000000080.quest_subtitle: "Practice · Check off after trying"
+	quest.7FCD000000000080.quest_desc: [
+		"Reserve a double steel ingot for the press. Prepare an anvil and sheets, then save advanced steels for Chapter 5. The press can refine the next batch of pig iron."
+	]
+	quest.7FCD000000000090.title: "Spin One Shaft"
+	quest.7FCD000000000090.quest_subtitle: "Practice · Check off after trying"
+	quest.7FCD000000000090.quest_desc: [
+		"Start with a wheel, shaft and cog. Check flow along the rim and the Picky Wheels rules. Connect a millstone. If the line stalls, reconnect one machine at a time."
+	]
+	quest.7FCD000000000100.title: "Two Sheet Standards"
+	quest.7FCD000000000100.quest_subtitle: "Practice · Check off after trying"
+	quest.7FCD000000000100.quest_desc: [
+		"Compare two ingots pressed individually with one TFC sheet made from two ingots. Store them separately. Check the exact plate in a stalled deployer."
+	]
+	quest.7FCD000000000110.title: "Test a Single Loop"
+	quest.7FCD000000000110.quest_subtitle: "Practice · Check off after trying"
+	quest.7FCD000000000110.quest_desc: [
+		"Feed a single brass sheet and two of each component. Return only unfinished mechanisms and filter finished ones out. After the second pass, save the first mechanism for the engineer’s hammer."
+	]
+	quest.7FCD000000000120.title: "Assemble Before Takeoff"
+	quest.7FCD000000000120.quest_subtitle: "Practice · Pick up the item"
+	quest.7FCD000000000120.quest_desc: [
+		"Build a physics assembler. Join a small platform on open ground without attaching it to the terrain. Practice assembling and disassembling before flying."
+	]
+	quest.7FCD000000000130.title: "Propeller Test Stand"
+	quest.7FCD000000000130.quest_subtitle: "Practice · Pick up the item"
+	quest.7FCD000000000130.quest_desc: [
+		"Craft a propeller bearing with a wooden slab, iron sheet and brass casing. Verify rotation on a fixed rig. Stand clear and change one variable at a time."
+	]
+	quest.7FCD000000000140.title: "First Cargo Flight"
+	quest.7FCD000000000140.quest_subtitle: "Practice · Check off after trying"
+	quest.7FCD000000000140.quest_desc: [
+		"Practice launch, turning and landing empty. Add one supply crate and observe trim. Deliver it to an unserved mine and fly home. Rail can serve it once production grows."
+	]
+	quest.7FCD000000000150.title: "Coke Oven Bill"
+	quest.7FCD000000000150.quest_subtitle: "Practice · Check off after trying"
+	quest.7FCD000000000150.quest_desc: [
+		"Gather 30 mortar, 36 fire bricks, nine brass sheets, one burnt Otherstone or Otherrock and one graphite powder. Use three mortar to mix Spirit Mortar first. Craft nine batches, build a solid 3×3×3 cube and hammer the front center. Drain creosote before it fills."
+	]
+	quest.7FCD000000000160.title: "One Load at a Time"
+	quest.7FCD000000000160.quest_subtitle: "Practice · Check off after trying"
+	quest.7FCD000000000160.quest_desc: [
+		"Wire the dynamo to storage, then one load. Check capacitor sides and idle charge. Falling charge suggests a supply problem. Unchanged charge points to wiring, recipe or mold."
+	]
+	quest.7FCD000000000170.title: "Feed the Rail Mill"
+	quest.7FCD000000000170.quest_subtitle: "Practice · Check off after trying"
+	quest.7FCD000000000170.quest_desc: [
+		"Install the rod mold. Route two steel rods to the deployers. Use creosote for treated wood. Combine the two rods with one iron nugget and treated wood for a track panel."
+	]
+	quest.7FCD000000000180.title: "Arc Furnace Preflight"
+	quest.7FCD000000000180.quest_subtitle: "Practice · Check off after trying"
+	quest.7FCD000000000180.quest_desc: [
+		"Use the manual layer view to check the base, lining, engineering blocks and ports. Leave room for electrode service. Verify power, inputs, additives and output clearance before continuous feed."
+	]
+	quest.7FCD000000000190.title: "Four-Batch Test"
+	quest.7FCD000000000190.quest_subtitle: "Practice · Check off after trying"
+	quest.7FCD000000000190.quest_desc: [
+		"Run four batches with 32 concentrates and four flux. Expect 32 titanium and four slags. Filter slag to a basin with fire clay, coke and sulfur. Confirm after recovering four flux."
+	]
+	quest.7FCD000000000200.title: "Measure Your Endurance"
+	quest.7FCD000000000200.quest_subtitle: "Practice · Check off after trying"
+	quest.7FCD000000000200.quest_desc: [
+		"Record tank levels before and after a timed single-engine test. Divide consumption by seconds. Multiply by round-trip time and simultaneous engines, then add a hover reserve."
+	]
+	quest.7FCD000000000210.title: "Before Lunar Departure"
+	quest.7FCD000000000210.quest_subtitle: "Practice · Check off after trying"
+	quest.7FCD000000000210.quest_desc: [
+		"Set aside an intact sample. Stow processing material separately and check air and fuel. Combine four shattered pieces for one block. Bring extra loose regolith for helium-3."
+	]
+	quest.7FCD000000000220.title: "Pack for a Colony"
+	quest.7FCD000000000220.quest_subtitle: "Practice · Check off after trying"
+	quest.7FCD000000000220.quest_desc: [
+		"Pack power equipment, electrodes, molds, repair supplies, fresh water and seeds. First arc smelt one local raw iron with coke. Use the wrought iron for rails or further processing."
+	]
+	quest.7FCE400000000010.quest_subtitle: "Rail 01 · Iron or zinc rods"
+	quest.7FCE400000000020.quest_subtitle: "Saw the sleeper"
+	quest.7FCE400000000030.quest_subtitle: "Rail 02 · Brass junction"
+	quest.7FCE400000000040.quest_subtitle: "Rail 03 · Semaphore"
+	quest.7FCE400000000050.quest_subtitle: "Treated wood and steel"
+	quest.7FCE400000000060.quest_subtitle: "Rail 04 · Add a timeout"
+	quest.7FCE400000000070.quest_subtitle: "Rail 05 · Portable fluid interface"
+	quest.7FCE400000000080.quest_subtitle: "Rail 06 · Two round trips"
+	quest.7FCE500000000010.quest_subtitle: "Main 01 · Review spirit fire"
+	quest.7FCE500000000020.quest_subtitle: "Main 02 · Keep impure chalk"
+	quest.7FCE500000000030.quest_subtitle: "Main 03 · Purify with spirit fire"
+	quest.7FCE500000000040.quest_subtitle: "Collect six offering bowls"
+	quest.7FCE500000000050.quest_subtitle: "Main 04 · Foliot crafting circle"
+	quest.7FCE500000000060.quest_subtitle: "Two batches"
+	quest.7FCE500000000070.quest_subtitle: "Save a starter"
+	quest.7FCE500000000080.quest_subtitle: "Overworld burner"
+	quest.7FCE500000000090.quest_subtitle: "Tier six anvil"
+	quest.7FCE500000000100.quest_subtitle: "Electrum and gems"
+	quest.7FCE500000000110.quest_subtitle: "Deep igneous rock"
+	quest.7FCE500000000120.quest_subtitle: "Wash crushed titanium"
+	quest.7FCE500000000130.quest_subtitle: "Main 05 · Six offerings"
+	quest.7FCE500000000140.quest_subtitle: "Main 06 · Heated mixing"
+	quest.7FCE500000000150.quest_subtitle: "Main 07 · Arc refining"
+	quest.7FCE500000000160.quest_subtitle: "Main 08 · Recover every four batches"
+	quest.7FCE600000000010.quest_subtitle: "Superheat fuel"
+	quest.7FCE600000000020.quest_subtitle: "Main 01 · Arc alloying"
+	quest.7FCE600000000030.quest_subtitle: "Main 02 · Three titanium per netherite"
+	quest.7FCE600000000040.quest_subtitle: "Main 03 · Two ingots and two sheets"
+	quest.7FCE600000000050.quest_subtitle: "Main 04 · Continuous lava flow"
+	quest.7FCE600000000060.quest_subtitle: "Low-altitude test"
+	quest.7FCE600000000070.quest_subtitle: "Check the whole suit"
+	quest.7FCE600000000080.quest_subtitle: "Seal the cabin"
+	quest.7FCE600000000090.quest_subtitle: "Main 05 · Static test"
+	quest.7FCE600000000100.quest_subtitle: "Main 06 · Reach deep space"
+	quest.7FCE600000000110.quest_subtitle: "Main 07 · Lunar sampling"
+	quest.7FCE600000000120.quest_subtitle: "Main 08 · Crush regolith"
+	quest.7FCE600000000130.quest_subtitle: "Crush loose regolith"
+	quest.7FCE600000000140.quest_subtitle: "Main 09 · A lunar production line"
+	quest.7FCE700000000010.quest_subtitle: "Main 01 · Fit a warp drive"
+	quest.7FCE700000000020.quest_subtitle: "Mars landing"
+	quest.7FCE700000000030.quest_subtitle: "Meteorite fragment"
+	quest.7FCE700000000040.quest_subtitle: "Venus landing"
+	quest.7FCE700000000050.quest_subtitle: "Venusian sulfur"
+	quest.7FCE700000000060.quest_subtitle: "Main 02 · Ice World landing"
+	quest.7FCE700000000070.quest_subtitle: "Main 03 · Cryo crystal"
+	quest.7FCE700000000080.quest_subtitle: "Ocean landing"
+	quest.7FCE700000000090.quest_subtitle: "King shell"
+	quest.7FCE700000000100.quest_subtitle: "Ignis landing"
+	quest.7FCE700000000110.quest_subtitle: "Magma core"
+	quest.7FCE700000000120.quest_subtitle: "Titan landing"
+	quest.7FCE700000000130.quest_subtitle: "Methane propulsion"
+	quest.7FCE700000000140.quest_subtitle: "Main 04 · Five samples"
+	quest.7FCE700000000150.quest_subtitle: "Main 05 · Build an outpost"
+	quest.7FCE700000000160.quest_subtitle: "Lightning world"
+	quest.7FCE700000000170.quest_subtitle: "Stellar ember"
+	quest.7FCE700000000180.quest_subtitle: "Main 06 · Freight trial"
+	chapter.7FCE400000000000.title: "Railways • Across the Valley"
+	quest.7FCE400000000010.title: "Timber Sleepers"
+	quest.7FCE400000000010.quest_desc: [
+		"Deploy wrought iron or zinc rods twice on a TFC oak slab, then press."
+	]
+	quest.7FCE400000000020.title: "Narrow Gauge"
+	quest.7FCE400000000020.quest_desc: [
+		"Test a short stretch with matching bogeys before laying the branch."
+	]
+	quest.7FCE400000000030.title: "Switch Operator"
+	quest.7FCE400000000030.quest_desc: [
+		"Place a brass switch at the junction and test it manually before wiring."
+	]
+	quest.7FCE400000000040.title: "Passing Loop"
+	quest.7FCE400000000040.quest_desc: [
+		"Divide a passing loop into signal sections and check both directions."
+	]
+	quest.7FCE400000000050.title: "Steel Track Panels"
+	quest.7FCE400000000050.quest_desc: [
+		"Deploy two steel rods and an iron nugget on treated wood, press and unpack into four standard tracks."
+	]
+	quest.7FCE400000000060.title: "On Schedule"
+	quest.7FCE400000000060.quest_desc: [
+		"Load at the mine and unload at the mill. Add a timeout alternative to prevent deadlock."
+	]
+	quest.7FCE400000000070.title: "Tank Train"
+	quest.7FCE400000000070.quest_desc: [
+		"Face two portable fluid interfaces toward each other. Pump lava while stopped."
+	]
+	quest.7FCE400000000080.title: "Return Freight"
+	quest.7FCE400000000080.quest_desc: [
+		"Run two unattended round trips with tools outbound and ore inbound. Confirm after testing."
+	]
+	chapter.7FCE500000000000.title: "Chapter 5 • A Crown for the Furnace"
+	quest.7FCE500000000010.title: "Fired Otherstone"
+	quest.7FCE500000000010.quest_desc: [
+		"Build the circle, forge the crown and wash titanium in parallel. Reserve one concentrate for the altar and eight for the furnace. Save wart and burner work for spaceflight."
+		"Ignite dropped Demon’s Dream with a firestarter. Throw in raw andesite, then heat the otherstone to 300°C."
+	]
+	quest.7FCE500000000020.title: "First Glyph"
+	quest.7FCE500000000020.quest_desc: [
+		"Craft impure white chalk with lime, burnt otherstone and kaolinite. Keep one for purple chalk and ignite the rest."
+	]
+	quest.7FCE500000000030.title: "Purple Glyphs"
+	quest.7FCE500000000030.quest_desc: [
+		"Mix impure white chalk with amethyst and graphite. Purify in spirit fire."
+	]
+	quest.7FCE500000000040.title: "Six Offerings"
+	quest.7FCE500000000040.quest_desc: [
+		"Reuse the Chapter 2 golden bowl or surround a new bowl with eight gold ingots. Hold six ordinary sacrificial bowls in your inventory together before placing them around the circle."
+	]
+	quest.7FCE500000000050.title: "Draw the Crafting Circle"
+	quest.7FCE500000000050.quest_desc: [
+		"Use the craft_foliot pattern. W white, P purple, C candle, B golden bowl. Leave dots empty."
+		".WPPPW."
+		"WWC.CWW"
+		"PCW.WCP"
+		"P..B..P"
+		"PCW.WCP"
+		"WWC.CWW"
+		".WPPPW."
+	]
+	quest.7FCE500000000060.title: "Refractory Seals"
+	quest.7FCE500000000060.quest_desc: [
+		"Make two batches from graphite, kaolinite, fire brick and burnt otherstone. Alternatively, cold-mix a Resonant Core with a fire brick and kaolinite powder. Both recipes yield four seals. Reserve four for the crown."
+	]
+	quest.7FCE500000000070.title: "Otherworld Culture"
+	quest.7FCE500000000070.quest_desc: [
+		"Offer a Dream fruit, sulfur, otherstone and clay ball. Activate with a seal. Save one wart to multiply in a heated mixer."
+	]
+	quest.7FCE500000000080.title: "Capture the Flame"
+	quest.7FCE500000000080.quest_desc: [
+		"Offer a seal, sulfur, coke and precision mechanism. Activate with a primitive heater. Feed blaze cakes for superheating."
+	]
+	quest.7FCE500000000090.title: "Red Steel Circlet"
+	quest.7FCE500000000090.quest_desc: [
+		"On a tier six anvil finish a red steel sheet with draw, hit, bend in that order."
+	]
+	quest.7FCE500000000100.title: "A Crown of Two Steels"
+	quest.7FCE500000000100.quest_desc: [
+		"Deploy a blue steel sheet, electrum wire and one ruby, sapphire or emerald, then press."
+	]
+	quest.7FCE500000000110.title: "Titanium Expedition"
+	quest.7FCE500000000110.quest_desc: [
+		"Look in gabbro, basalt, diorite or granite at Y -60 to 30. Attune a divination rod to a titanium ore block before mining. Reserve one concentrate for the ritual and eight for the first batch."
+	]
+	quest.7FCE500000000120.title: "White Concentrate"
+	quest.7FCE500000000120.quest_desc: [
+		"Crush raw titanium and wash the crushed ore with a fan. Bring nine portions."
+	]
+	quest.7FCE500000000130.title: "Offer the Crown"
+	quest.7FCE500000000130.quest_desc: [
+		"If the ritual stalls, compare the circle, candles and chalk colors with the dictionary. Use four bowls for four seals, one for concentrate and one for the steel component. Place the crown last."
+		"Clear the bowls. Place four seals separately, plus one concentrate and a steel component. Put the crown in the center last."
+	]
+	quest.7FCE500000000140.title: "Eight Charges"
+	quest.7FCE500000000140.quest_desc: [
+		"Heat a seed with graphite, fire clay and flux. Reserve four charges for circulation."
+	]
+	quest.7FCE500000000150.title: "First Titanium"
+	quest.7FCE500000000150.quest_desc: [
+		"Put eight concentrates in one furnace input slot and one flux in an additive slot. Supply power and electrodes."
+	]
+	quest.7FCE500000000160.title: "Keep the Embers"
+	quest.7FCE500000000160.quest_desc: [
+		"Heat four ember slags with sulfur, coke and fire clay to recover four flux. Feed them back into the furnace."
+	]
+	chapter.7FCE600000000000.title: "Chapter 6 • Earth to Moon"
+	quest.7FCE600000000010.title: "Superheat"
+	quest.7FCE600000000010.quest_desc: [
+		"Heat sulfur, coke, wart and graphite in a basin. Feed the resulting cakes to a burner."
+	]
+	quest.7FCE600000000020.title: "Eight Warts"
+	quest.7FCE600000000020.quest_desc: [
+		"Arc smelt two red steel with two blue steel and eight wart. Scrap from ore washing can also be recovered with pure gold."
+	]
+	quest.7FCE600000000030.title: "Flight Alloy"
+	quest.7FCE600000000030.quest_desc: [
+		"Superheat three titanium with one netherite. Press two of the four alloy ingots and keep two for the nozzle."
+	]
+	quest.7FCE600000000040.title: "Titanium Nozzle"
+	quest.7FCE600000000040.quest_desc: [
+		"Add one titanium sheet and a sturdy sheet. Include spare engines in the ship budget."
+	]
+	quest.7FCE600000000050.title: "Main Engine"
+	quest.7FCE600000000050.quest_desc: [
+		"Arrange mechanical crafters as shown in JEI. Leave exhaust clearance and pump lava continuously."
+	]
+	quest.7FCE600000000060.title: "Attitude Control"
+	quest.7FCE600000000060.quest_desc: [
+		"Balance thrusters across the hull and test turning and braking at low altitude."
+	]
+	quest.7FCE600000000070.title: "Pressure Test"
+	quest.7FCE600000000070.quest_desc: [
+		"Craft all four basic suit pieces. Check air reserves and protection indicators in a safe area."
+	]
+	quest.7FCE600000000080.title: "Oxygen Supply"
+	quest.7FCE600000000080.quest_desc: [
+		"Build a sealed room and test the extractor and distributor. Budget air for the return trip."
+	]
+	quest.7FCE600000000090.title: "Launch Checklist"
+	quest.7FCE600000000090.quest_desc: [
+		"Rehearse on the ground: suit up, check oxygen, pulse the engines and verify cutoff. Check return fuel and keep a crate empty for lunar samples."
+		"Secure the craft, test low flow and stop the engines before boarding. Check payload, oxygen, fuel and landing plan."
+	]
+	quest.7FCE600000000100.title: "Beyond Earth"
+	quest.7FCE600000000100.quest_desc: [
+		"Reach space. Note your home bearing and check fuel before changing course."
+	]
+	quest.7FCE600000000110.title: "On the Moon"
+	quest.7FCE600000000110.quest_desc: [
+		"Mark your landing site. Collect regolith. Four shattered pieces restore one block."
+	]
+	quest.7FCE600000000120.title: "Moon Dust"
+	quest.7FCE600000000120.quest_desc: [
+		"Crush intact regolith for moon dust, shattered and loose regolith. Save dust for navigation."
+	]
+	quest.7FCE600000000130.title: "Helium-3"
+	quest.7FCE600000000130.quest_desc: [
+		"Crush loose regolith again for a 15% chance of helium-3 per operation."
+	]
+	quest.7FCE600000000140.title: "Lunar Navigation"
+	quest.7FCE600000000140.quest_desc: [
+		"Deploy moon dust, helium-3 and a lens onto a precision mechanism, then press. This unlocks transporters and warp drives."
+	]
+	chapter.7FCE700000000000.title: "Chapter 7 • A Second Home"
+	quest.7FCE700000000010.title: "Interplanetary Warp"
+	quest.7FCE700000000010.quest_desc: [
+		"Complete the top five sample routes in any order. Label crates by destination and unload after each trip. Titan at the bottom is optional."
+		"Assemble a drive and navigation console with lunar navigation and spirit-attuned crystals. Reserve fuel for home."
+	]
+	quest.7FCE700000000020.title: "Reach Mars"
+	quest.7FCE700000000020.quest_desc: [
+		"Collect meteorite fragments for impact protection and the stellar core."
+	]
+	quest.7FCE700000000030.title: "Mars Expedition"
+	quest.7FCE700000000030.quest_desc: [
+		"Collect meteorite fragments for impact protection and the stellar core. Return the sample to the factory."
+	]
+	quest.7FCE700000000040.title: "Reach Venus"
+	quest.7FCE700000000040.quest_desc: [
+		"Bring back Venusian sulfur for a hazard upgrade template."
+	]
+	quest.7FCE700000000050.title: "Venus Expedition"
+	quest.7FCE700000000050.quest_desc: [
+		"Bring back Venusian sulfur for a hazard upgrade template. Return the sample to the factory."
+	]
+	quest.7FCE700000000060.title: "Reach Ice World"
+	quest.7FCE700000000060.quest_desc: [
+		"Find cryo crystals for glacial upgrades."
+	]
+	quest.7FCE700000000070.title: "Ice World Expedition"
+	quest.7FCE700000000070.quest_desc: [
+		"Find cryo crystals for glacial upgrades. Return the sample to the factory."
+	]
+	quest.7FCE700000000080.title: "Reach Thalassa"
+	quest.7FCE700000000080.quest_desc: [
+		"Prepare underwater supplies and recover a king shell for diving gear."
+	]
+	quest.7FCE700000000090.title: "Thalassa Expedition"
+	quest.7FCE700000000090.quest_desc: [
+		"Prepare underwater supplies and recover a king shell for diving gear. Return the sample to the factory."
+	]
+	quest.7FCE700000000100.title: "Reach Ignis"
+	quest.7FCE700000000100.quest_desc: [
+		"Check landing temperatures and retrieve a magma core."
+	]
+	quest.7FCE700000000110.title: "Ignis Expedition"
+	quest.7FCE700000000110.quest_desc: [
+		"Check landing temperatures and retrieve a magma core. Return the sample to the factory."
+	]
+	quest.7FCE700000000120.title: "Reach Titan"
+	quest.7FCE700000000120.quest_desc: [
+		"Survey methane deposits and make a methane thruster mount."
+	]
+	quest.7FCE700000000130.title: "Titan Expedition"
+	quest.7FCE700000000130.quest_desc: [
+		"Survey methane deposits and make a methane thruster mount. Return the sample to the factory."
+	]
+	quest.7FCE700000000140.title: "Stellar Warp Core"
+	quest.7FCE700000000140.quest_desc: [
+		"Combine five samples with helium-3, netherite and a spirit crystal. Use the core on the warp drive to enable interstellar travel."
+	]
+	quest.7FCE700000000150.title: "A Second Home"
+	quest.7FCE700000000150.quest_desc: [
+		"Build a Cerulea outpost. Bring generators, electrodes and crops. Arc smelt local raw iron with coke for wrought iron."
+	]
+	quest.7FCE700000000160.title: "Storm Chaser"
+	quest.7FCE700000000160.quest_desc: [
+		"Collect fulgurite on Fulgor for the stellar ritual."
+	]
+	quest.7FCE700000000170.title: "Echoes of Stars"
+	quest.7FCE700000000170.quest_desc: [
+		"Offer moon dust, a Cerulean crystal, fulgurite and helium-3. Activate with a crown. The seed produces sixteen flux."
+	]
+	quest.7FCE700000000180.title: "First Colonial Train"
+	quest.7FCE700000000180.quest_desc: [
+		"Make 64 tracks using local ore on Cerulea and run freight. Bring the first shipment home to display with copper and lunar samples."
+	]
 	chapter.1031363E4C35ECBE.title: "Life: Preserving and Grilling"
 	chapter.124474497C693B09.title: "TFC Life Add-ons: Canes, Corals and Building"
 	chapter.1A9DDC67F541ED10.title: "Chapter 2: Primitive Startup"
 	chapter.3E765D342838FC94.title: "TFC Industry Add-ons: Advanced TFC Tech"
+	chapter.438D0009EE88E954.title: "Read This First"
 	chapter.46A8CAA3EDE99E81.title: "Chapter 1: Arrival in TFC"
 	chapter.4D34F024A948B7A3.title: "Life: Farming and Cooking"
 	chapter.5CCE4B130591F905.title: "Body Temperature: Cold Sweat"
@@ -21,11 +478,11 @@
 	quest.0059152B06D3DE5A.quest_subtitle: "Advanced redstone control"
 	quest.0059152B06D3DE5A.title: "Sequenced Pulse Generators and Wireless Redstone"
 	quest.008E5E0A736B016B.quest_desc: [
-		"Leathermaking needs three liquids: limewater, clean water and tannin, ideally in three separate barrels. A barrel takes 7 lumber."
-		"Limewater is water in a barrel with flux added (1 flux per 500 mB of water). Tannin comes from sealing water with bark from oak, birch, chestnut, Douglas fir, hickory, maple or sequoia."
-		"Craft 3 Oak Barrels (any wood works, though this quest counts oak)."
+		"Leather needs three liquids: limewater, fresh water and tannin, ideally in three separate barrels. Craft a barrel from 7 lumber (any wood works; the quest counts oak)."
+		"Limewater: fill a barrel with fresh water, add flux (1 flux per 500 mB of water) and seal it. Tannin: seal oak, birch, chestnut, douglas fir, hickory, maple or sequoia logs/lumber in a barrel of water to steep the bark. Tannin concentration must be high enough to tan hides."
+		"Craft the barrels you need (three is a good start); any wood type is valid."
 	]
-	quest.008E5E0A736B016B.quest_subtitle: "Step one of leathermaking"
+	quest.008E5E0A736B016B.quest_subtitle: "The first step of leather making"
 	quest.008E5E0A736B016B.title: "Barrels, Limewater and Tannin"
 	quest.010876808E73F1A7.quest_desc: [
 		"Knap 5 clay into ingot molds (2 per pattern), or into tool molds for pickaxes, axes, shovels, hoes, knives, saw blades, prospector’s picks and more."
@@ -87,14 +544,21 @@
 		"Right-click the first connector with a wire coil, then the second, to string a wire. Right-click a connector with wirecutters to remove it."
 		"Wire the dynamo to one machine and confirm it spins and receives power. Submit 1 LV Connector."
 	]
-	quest.04046062848DD35A.quest_subtitle: "Connectors and wires"
+	quest.04046062848DD35A.quest_subtitle: "Main 08 · Connectors and wires"
 	quest.04046062848DD35A.title: "Low Voltage Grid"
+	quest.04E8EC48816B04B2.quest_desc: [
+		"Pick up twigs on the ground (tag #tfc:twigs), or turn any twig into a stick in the crafting grid. Breaking leaves bare-handed also drops sticks and saplings."
+		"Four sticks can be bundled for storage and torches. Sticks are the basis of firestarters, stone tool handles, torches, firepits and javelins."
+		"Craft and submit 4 sticks."
+	]
+	quest.04E8EC48816B04B2.quest_subtitle: "Stock up on sticks"
+	quest.04E8EC48816B04B2.title: "Sticks and Twigs"
 	quest.050273515287BEA6.quest_desc: [
 		"Craft a blast furnace block from 1 crucible and 8 wrought iron double sheets per JEI. Place it and build a chimney from reinforced fire bricks: 8 per layer, up to 5 layers, each adding ore capacity."
 		"Place a bellows on any side and a crucible directly below to catch molten iron, and keep the top open for charging. You also need a tuyere, bellows and a fire starter to run it."
 		"Submit 1 Blast Furnace block; firing it for pig iron is next."
 	]
-	quest.050273515287BEA6.quest_subtitle: "Crucible, double sheets and chimney"
+	quest.050273515287BEA6.quest_subtitle: "Main 13 · Crucible, double sheets and chimney"
 	quest.050273515287BEA6.title: "Build a Blast Furnace"
 	quest.069087591D125691.quest_desc: [
 		"Make an empty glass jar through TFC glassworking (or the pack glass press) and forge a jar lid from tin on an anvil; combine them into an empty jar with lid."
@@ -111,25 +575,26 @@
 	quest.06A44C32832F8383.quest_subtitle: "Cook five items at once"
 	quest.06A44C32832F8383.title: "Wrought Iron Grill"
 	quest.06D749A9EC551786.quest_desc: [
+		"Chapter 2 alloys are now available. Continue right for forging, or return later for welding and the charcoal forge."
 		"Copper can be cast straight into tool heads. Knap and fire clay molds for the tools you need: pickaxe, axe, shovel, hoe, knife, saw blade, prospector’s pick and more."
 		"Melt at least 100 mB of copper in a small vessel, right-click to pour it into a mold and take the cooled head to combine with a stick. A copper pickaxe mines veins, a prospector’s pick finds them and a saw cuts lumber."
 		"Obtain any copper tool to unlock the Copper Age."
 	]
-	quest.06D749A9EC551786.quest_subtitle: "Cast first, anvil later"
+	quest.06D749A9EC551786.quest_subtitle: "Main 10 · Cast first, anvil later"
 	quest.06D749A9EC551786.title: "Cast Copper Tools"
 	quest.07E7EF3B65528312.quest_desc: [
-		"Hold at least two rocks of the same type and right-click in the air to open knapping. Follow the JEI pattern to knock out a knife, axe, shovel, hoe, hammer or javelin head, then assemble it with a stick."
-		"The stone knife cuts grass for straw, the axe fells whole trees, the shovel digs soil and makes paths, the hoe tills farmland, the hammer serves as a blunt weapon and makes stone anvils, and the javelin is a throwable hunting weapon. Prioritize knife, axe, shovel, hoe and hammer."
-		"Obtain any stone tool to unlock the Stone Age; many recipes start here."
+		"Hold at least 2 loose rocks of the same type and right-click the air to open the 5×5 knapping screen. Follow the JEI pattern and chip away unwanted squares to knap a knife head, axe head, shovel head, hoe head, hammer head or javelin head. Pattern position does not matter, but a wrong chip wastes the rock."
+		"Combine a stone tool head with a stick or twig (some accept bone) to finish the tool: a stone knife cuts grass for straw and scrapes hides; a stone axe fells a whole tree; a shovel digs soil, sand, gravel and clay and makes paths; a hoe tills farmland; a hammer makes stone anvils; a javelin is a throwable hunting weapon."
+		"Only any one stone tool is required here. Make a stone knife first, then fill in axe, shovel, hoe, hammer and javelin as the following quests guide you."
 	]
-	quest.07E7EF3B65528312.quest_subtitle: "Two rocks make your first tool"
+	quest.07E7EF3B65528312.quest_subtitle: "Main 03 · Two rocks make your first tool"
 	quest.07E7EF3B65528312.title: "Stone Age: Knapping Tools"
 	quest.08CCC2BAC8713C09.quest_desc: [
 		"Black steel starts with weak steel in a crucible: melt 50–70% steel with 15–25% nickel and 15–25% black bronze to get molten weak steel."
 		"Cast weak steel ingots, then heat and weld one with a pig iron ingot on an anvil into a high carbon black steel ingot. Reheat it and work it on a steel anvil (Tier IV) or better into a black steel ingot."
 		"Black steel gates blue steel and red steel. Submit 1 Black Steel Ingot to open both top-tier alloy lines."
 	]
-	quest.08CCC2BAC8713C09.quest_subtitle: "Weak steel in the crucible"
+	quest.08CCC2BAC8713C09.quest_subtitle: "Main 18 · Weak steel in the crucible"
 	quest.08CCC2BAC8713C09.title: "Black Steel: Alloy and Forging"
 	quest.08F62125E40079E3.quest_desc: [
 		"Sails are the basic parts of wind power. This pack uses TFC materials: sticks, TFC lumber and cloth in the sail pattern."
@@ -159,6 +624,19 @@
 	]
 	quest.097A0E31C3C296DC.quest_subtitle: "Sun and drying mats"
 	quest.097A0E31C3C296DC.title: "Drying: Mats and Sun"
+	quest.09E3EDE4F77D06EA.quest_desc: [
+		"Hold at least 5 clay balls and right-click the air to open clay knapping. Follow JEI patterns to shape an unfired small vessel (tfc:ceramic/unfired_vessel), jug, pot, bowl, pan, spindle head or molds."
+		"Unlike rock knapping, a wrong clay shape does not vanish: close the screen and reopen it to retry. Unfired pottery must be fired in a pit kiln before use."
+		"Shape any unfired pottery (a small vessel is recommended for smelting metal later) to complete this advancement task."
+	]
+	quest.09E3EDE4F77D06EA.quest_subtitle: "Five clay balls per vessel"
+	quest.09E3EDE4F77D06EA.title: "Shape Clay"
+	quest.0A443D3E05577DB7.quest_desc: [
+		"Combine Demon's Dream Seeds with any book to craft the Dictionary of Spirits. It is the guide for the Occultism line and is reused in later rituals."
+		"Purify black dye into Purified Ink, a feather into an Awakened Feather and a book into a Taboo Book in Spirit Fire; add blue dye to craft a Book of Binding (Foliot). Combine it shapelessly with the Dictionary of Spirits to get a Bound Book of Binding (Foliot)."
+	]
+	quest.0A443D3E05577DB7.quest_subtitle: "Write a Spirit Name"
+	quest.0A443D3E05577DB7.title: "Dictionary of Spirits and Bound Book"
 	quest.0A54F1E6B3EB7EE2.quest_desc: [
 		"Craft a wooden walking cane from TFC lumber and sticks in the JEI bent-line recipe; no metal is needed. Holding it raises step height and reduces slowdown from certain blocks, great for hills, bushes and mud, and it works as a melee weapon in a pinch."
 		"While mounted it also stops slowdown from plants, snow and mud by default, which can be disabled in config. Submit 1 Walking Cane."
@@ -173,12 +651,12 @@
 	quest.0A5E2CFD7ED0F017.quest_subtitle: "The start of preserving and brewing"
 	quest.0A5E2CFD7ED0F017.title: "Glass Bottles and Empty Jars"
 	quest.0A86F15D8A4CA594.quest_desc: [
-		"Craft a bed from 3 high-quality cloth (wool cloth or silk cloth) and 3 lumber per JEI; dye it in a barrel if you want another color."
-		"A bed sets spawn and lets you sleep through nights and thunderstorms, though storms and some settings may keep you awake. Early on, two thatch blocks plus a large raw hide make a thatch bed that only sets spawn."
-		"Obtain any bed to finish this quest and finally skip the night."
+		"Craft a bed from 3 high-quality cloth (wool cloth or silk, #tfc:high_quality_cloth) and 3 lumber (#tfc:lumber); dye it to any color in a barrel with dye."
+		"A real bed sets spawn and skips night and thunderstorms, though thunderstorms or some settings may prevent sleep. The early thatch bed (two thatch blocks plus a large raw hide) only sets spawn; now that you have cloth, upgrade it."
+		"Obtain any bed to complete this advancement task. No more sleepless nights."
 	]
 	quest.0A86F15D8A4CA594.quest_subtitle: "Trade cloth for a good night"
-	quest.0A86F15D8A4CA594.title: "Bed and Sleep"
+	quest.0A86F15D8A4CA594.title: "Beds and Sleep"
 	quest.0C10AF67C633E03D.quest_desc: [
 		"FirmaLife HardCore adds 8 reinforced soils with medium thermal resistance for cellar and greenhouse walls."
 		"Hold a TFC support beam (IE steel scaffolding counts) in your main hand and a hammer offhand, then right-click dirt, grass, farmland or paths. Sneak-right-click reinforces up to 3 blocks downward, using 1 beam and 1 hammer durability per block. Plain reinforced soil drops ordinary soil; to get the item, place one support beam on each side along the X or Z axis before reinforcing, then break the supported form."
@@ -193,6 +671,20 @@
 	]
 	quest.0C269122993B9050.quest_subtitle: "Move fluids into your machines"
 	quest.0C269122993B9050.title: "Copper Fluid Pipes and Mechanical Pump"
+	quest.0CAFE1016208715F.quest_desc: [
+		"Kaolin clay (tfc:kaolin_clay) appears around clay or kaolin grass patches. Collect it with a shovel or by hand. Heat kaolin clay in a firepit or forge to 500°C; each piece has a 20% chance to turn into kaolinite powder (tfc:powder/kaolinite)."
+		"Kaolinite powder is a core ingredient of fire clay. White kaolin can also be crafted with hematite powder into pink or red kaolin for decoration."
+		"Submit one kaolinite powder. Heat a batch of kaolin at once for better odds."
+	]
+	quest.0CAFE1016208715F.quest_subtitle: "White powder after heating"
+	quest.0CAFE1016208715F.title: "Kaolin and Kaolinite Powder"
+	quest.0CFBDBF6B05F9376.quest_desc: [
+		"Use a stone knife (or any TFC sharp tool) on grass, ferns, reeds and crop stalks to collect straw (tfc:straw). Bare hands work slowly; a knife is faster and more reliable."
+		"Straw is the universal Stone Age material: 4 straw make 1 thatch block for roofs, pit kilns and thatch beds; 8 straw make one pit-kiln layer; straw also serves as firepit kindling, weaving material and animal feed. Cut some whenever you cross grassland."
+		"Submit 32 straw."
+	]
+	quest.0CFBDBF6B05F9376.quest_subtitle: "Main 05 · Can I have some grass?"
+	quest.0CFBDBF6B05F9376.title: "Cut Straw"
 	quest.0D91C86F2DFF06B6.quest_desc: [
 		"Filters and attribute filters decide what may pass through. This pack crafts them from TFC wool and metal rods, and right-clicking one lets you set the matching item or attribute."
 		"Brass tunnels come 2 per craft; place one at a belt or funnel junction, insert a filter and different items split into different directions."
@@ -200,6 +692,13 @@
 	]
 	quest.0D91C86F2DFF06B6.quest_subtitle: "Sort items precisely"
 	quest.0D91C86F2DFF06B6.title: "Filters and Brass Tunnels"
+	quest.0DB0B32366F11364.quest_desc: [
+		"TerraFirmaCraft changes survival completely: you cannot punch trees; tools and weapons are knapped, cast or forged; health, hunger, thirst, temperature, five nutrients and item size/weight shape survival; the world has real strata, four seasons and climate-driven crops."
+		"Finish the early chain first: pick up stones, knap a stone knife, cut straw, make thatch bales and a thatch bed, craft a firestarter and light a firepit, then move into pottery and metals."
+		"Vanilla recipes may be rewritten by this pack. Whenever a recipe differs from memory, trust JEI and the TFC Field Guide."
+	]
+	quest.0DB0B32366F11364.quest_subtitle: "This is not vanilla survival"
+	quest.0DB0B32366F11364.title: "TerraFirmaCraft"
 	quest.0DC04AB586E0452C.quest_desc: [
 		"Control cables link panels, modules and remote signals. They use copper ingots, iron ingots and insulation, with TFC dried kelp replacing vanilla dried kelp; wire strippers cut, strip and reroute them."
 		"Panel links synchronize signals between panels and use Create redstone links and transmitters in this pack. Seven-segment displays and placards mount on panels to show numbers and text; the navball depends on optional Sable and its cutting recipe is disabled here."
@@ -207,6 +706,13 @@
 	]
 	quest.0DC04AB586E0452C.quest_subtitle: "Wire panels and remote displays"
 	quest.0DC04AB586E0452C.title: "Dashpanels: Cables and Digital Displays"
+	quest.0E36558BF6A2B1FD.quest_desc: [
+		"Knap a stone axe head from the same rock type and combine it with a stick or twig. The axe is efficient on wood: chopping the bottom log of a tree fells the whole trunk and drops its logs."
+		"Find a tree, hold left-click on the base trunk to cut it down, and collect logs and saplings. Breaking leaves separately yields sticks and saplings. Logs are the basis of firepits, charcoal pits and all woodworking."
+		"Craft any stone axe and cut a log to complete this quest."
+	]
+	quest.0E36558BF6A2B1FD.quest_subtitle: "Your first log"
+	quest.0E36558BF6A2B1FD.title: "Stone Axe and Logging"
 	quest.0E7DCFD8B03188F4.quest_desc: [
 		"Steel mechanical components follow the same recipe as iron ones, replacing 4 standard iron plates with 4 standard steel plates around 1 copper ingot."
 		"They are also made in a Create mechanical crafter and feed heavy engineering blocks and advanced IE machines."
@@ -214,6 +720,13 @@
 	]
 	quest.0E7DCFD8B03188F4.quest_subtitle: "Heavy engineering and advanced machines"
 	quest.0E7DCFD8B03188F4.title: "Engineered Steel Components"
+	quest.0F68B6BB720D86F7.quest_desc: [
+		"Clay patches are often hidden under grass. The clearest clue is clay indicator plants: athyrium fern, canna, goldenrod, pampas grass, perovskia and water canna. Dig the clay grass below them (tfc:clay_grass/*) for clay balls."
+		"In wetter regions (annual rainfall over 175mm) clay forms larger patches; small patches also appear along rivers, lakes and ponds. Check the Climate tab for local rainfall."
+		"Collect at least 5 clay balls for knapping pottery next. Picking up a clay ball completes this advancement task."
+	]
+	quest.0F68B6BB720D86F7.quest_subtitle: "Follow the indicator plants"
+	quest.0F68B6BB720D86F7.title: "Find Clay"
 	quest.0FA68803231F47F4.quest_desc: [
 		"Use a copper saw to make TFC lumber and prepare a TFC knife (stone or copper will do); a cutting board needs 2 lumber."
 		"Craft a Farmer’s Delight cutting board from lumber per JEI and place it in your kitchen. Right-click it with an ingredient to place it, then right-click with a TFC knife to cut meat and vegetables."
@@ -240,7 +753,7 @@
 		"Place it near the dynamo and connect them with LV connectors and wire coils, right-clicking connectors in order to wire them. Confirm the dynamo spins and the capacitor starts charging."
 		"Submit 1 LV Capacitor; electrification comes next."
 	]
-	quest.111BEA2F4E6635CE.quest_subtitle: "Store your first FE"
+	quest.111BEA2F4E6635CE.quest_subtitle: "Main 09 · Store your first FE"
 	quest.111BEA2F4E6635CE.title: "LV Capacitor and Small Grid"
 	quest.114148DE054B472A.quest_desc: [
 		"ArborFirmaCraft adds new tree species and sap tapping: mature maples, birches and similar trees can be tapped. Craft the tapping tool per JEI, tap a trunk and hang a container to collect sap."
@@ -256,27 +769,41 @@
 	]
 	quest.118F92FBFE242024.quest_subtitle: "Copy buildings with schematics"
 	quest.118F92FBFE242024.title: "Schematic Tables and Cannon"
-	quest.12167F458CE4FEB5.quest_desc: [
-		"Movement and jumping work like vanilla, but almost everything in TFC needs the right tool: you cannot punch trees, and sticks, loose rocks and flint on the ground are your first resources."
-		"Watch the HUD: health, hunger, thirst, body temperature and five nutrients all matter. Items also have size and weight, and being overburdened slows you down and drains hunger faster. Open your inventory for the Calendar and Climate tabs, use the JourneyMap hotkey for the full map, and watch SeasonHud for the current season."
-		"Pick up any loose rock or flint to get started with gathering and inventory management."
+	quest.1215ADE462234E4F.quest_desc: [
+		"Knap a chisel mold (tfc:ceramic/unfired_chisel_head_mold) and fire it in a pit kiln, melt 100 mB copper in a vessel to cast a copper chisel head, then combine it with a stick for a copper chisel (tfc:metal/chisel/copper). With a copper anvil you can also forge the head directly."
+		"Use the chisel on stone blocks (or in crafting) to make smooth stone, slabs, stairs, walls and chiseled decoration; querns, handstones and many buildings need smooth stone. The chisel also toggles smooth/chiseled modes; experiment on blocks to learn it."
+		"Submit one copper chisel. Querns, stone bricks and decorative building all rely on it."
 	]
-	quest.12167F458CE4FEB5.quest_subtitle: "Learn the interface before heading out"
-	quest.12167F458CE4FEB5.title: "Controls and HUD"
+	quest.1215ADE462234E4F.quest_subtitle: "Beautify stone"
+	quest.1215ADE462234E4F.title: "Copper Chisel and Smooth Stone"
+	quest.12167F458CE4FEB5.quest_desc: [
+		"In TFC you cannot punch trees or break stone bare-handed. Your first resources are loose rocks, twigs/sticks and small surface ore nuggets lying on the ground; right-click or break them to pick them up."
+		"Pick up at least 2 loose rocks of the same rock type (for example two andesite or two limestone) and a few twigs. Different rock types give stone tools different durability. Twigs can be crafted straight into sticks, and breaking leaves bare-handed also yields sticks and saplings."
+		"Check the HUD: health, hunger, thirst, body temperature and five nutrients all matter. Carrying too much weight slows you down and drains food faster. Picking up any loose rock completes this quest."
+	]
+	quest.12167F458CE4FEB5.quest_subtitle: "Main 02 · You cannot punch trees"
+	quest.12167F458CE4FEB5.title: "Pick Up Stones"
 	quest.12DBBBBAA650A1DE.quest_desc: [
 		"At this point the IE chain is in place: the coke oven supplies coal coke and creosote, mechanical crafters make components, coils and engineering blocks, treated wood builds the structures, and IE windmills or water wheels spin the dynamo."
 		"Now place a kinetic dynamo in the world and connect it to your first small grid: FE flows through LV connectors and wires into an LV capacitor or your first IE machine. Remember the IE blast furnace is disabled; steelmaking stays on the TFC blast furnace."
 		"Placing a dynamo completes the advancement. Next you can power more advanced machines."
 	]
-	quest.12DBBBBAA650A1DE.quest_subtitle: "Immersive Engineering"
+	quest.12DBBBBAA650A1DE.quest_subtitle: "Main 10 · Immersive Engineering"
 	quest.12DBBBBAA650A1DE.title: "Toward Electricity"
 	quest.1344352343BC27B1.quest_desc: [
 		"Heat a bronze double ingot and work it into a sheet on the matching Tier II bronze anvil; each sheet is 200 mB. Then heat two sheets of the same bronze until weldable and weld them with flux on a copper anvil or better."
 		"A bloomery needs 8 bronze double sheets of any bronze type; mixing the three bronzes is fine. Make one first to confirm the process, then batch the rest."
 		"Obtain any bronze double sheet to complete the quest."
 	]
-	quest.1344352343BC27B1.quest_subtitle: "Eight wall panels for the bloomery"
+	quest.1344352343BC27B1.quest_subtitle: "Main 04 · Eight wall panels for the bloomery"
 	quest.1344352343BC27B1.title: "Bronze Double Sheets"
+	quest.1399BB4BE1FDA19A.quest_desc: [
+		"The HUD shows TFC survival data: health, hunger (drumstick), thirst (blue drop), body temperature and five nutrient bars (fruit, vegetable, grain, protein, dairy)."
+		"Low hunger or thirst lowers your max health, slows you down and deals damage over time. Eating only one food type lowers some nutrient bars and your max health. Food and water drain faster when sprinting, overheating or overburdened."
+		"Press E and switch to the Calendar tab for season and date, and the Climate tab for average/current temperature and rainfall. Look through these screens, then click complete."
+	]
+	quest.1399BB4BE1FDA19A.quest_subtitle: "What is all this?"
+	quest.1399BB4BE1FDA19A.title: "HUD and Status Bars"
 	quest.13E1F0E354E19CFD.quest_desc: [
 		"Craft a barrel from 7 lumber. Put meat, fish or vegetables with salt, brine or vinegar in the barrel and seal it for a while."
 		"Salt comes from grinding halite or JEI recipes. Brine mixes salt water and vinegar 9:1 in a barrel; vinegar is made by sealing fruit in a barrel of alcohol. Cured food can be smoked, canned or cellared, and salted raw meat can be cooked directly."
@@ -289,7 +816,7 @@
 		"Copper wire feeds LV coils, connector coils and circuits, so almost every electrical line starts here."
 		"Submit 1 Copper Wire and make a copper wire coil next."
 	]
-	quest.140B67F84A4E2206.quest_subtitle: "First wire"
+	quest.140B67F84A4E2206.quest_subtitle: "Main 04 · First wire"
 	quest.140B67F84A4E2206.title: "Copper Wire"
 	quest.144D107B7F62BAEF.quest_desc: [
 		"Belt connectors join two shafts into a belt. This pack uses TFC dried kelp, with a leather alternative; andesite funnels and tunnels also accept TFC dried kelp."
@@ -298,6 +825,19 @@
 	]
 	quest.144D107B7F62BAEF.quest_subtitle: "Your first item logistics line"
 	quest.144D107B7F62BAEF.title: "Belts, Funnels and Tunnels"
+	quest.14E7E2E21211A464.quest_desc: [
+		"Knap a stone hoe head and combine it with a stick. Right-click dirt or grass with a stone hoe to till farmland, the base for wheat and vegetables."
+		"The hoe also clears leaves and low plants quickly. Craft one and till a couple of blocks near your base; the Farming quest later explains seeds, seasons and moisture."
+		"Obtain any stone hoe."
+	]
+	quest.14E7E2E21211A464.quest_subtitle: "Till the land"
+	quest.14E7E2E21211A464.title: "Stone Hoe"
+	quest.158B3CD6AD2E339A.quest_desc: [
+		"Throw a TFC Oak Sapling (tfc:wood/sapling/oak) into Spirit Fire to get an Unstable Otherworld Sapling. Plant it on TFC dirt or grass; it grows into an oak-looking tree."
+		"You must harvest Otherworld logs and leaves under the Third Eye effect. Burning Otherworld logs in Spirit Fire yields Otherworld Ashes for white chalk. You can also search for natural underground Otherworld groves with a Divination Rod."
+	]
+	quest.158B3CD6AD2E339A.quest_subtitle: "Starting from a TFC Oak"
+	quest.158B3CD6AD2E339A.title: "Otherworld Sapling and Logs"
 	quest.15C567AACA6D6F0E.quest_desc: [
 		"In summer and autumn, look for wild wheat, barley, oats, rye, maize and rice in grassland. Collect them with a stone knife or by hand for seeds and crops."
 		"Right-click dirt blocks with a stone hoe to make farmland and plant seeds. Check the Calendar and Climate tabs for temperature and rainfall before planting out of season."
@@ -305,6 +845,13 @@
 	]
 	quest.15C567AACA6D6F0E.quest_subtitle: "Start with wild crops"
 	quest.15C567AACA6D6F0E.title: "Farming Basics: Seeds, Farmland and Seasons"
+	quest.15CE62853FB8DE95.quest_desc: [
+		"Knap a javelin head from a rock type (tfc:stone/javelin_head/*) and combine it with a stick or twig. Hold right-click to charge and release to throw; javelins deal piercing damage and can be picked up again."
+		"A stone javelin plus a stone axe makes a fine early hunting kit: throw from range and melee with the axe if the animal closes in. After killing large animals such as cows or bears, use a stone knife to harvest the hide, yielding a large raw hide for your thatch bed."
+		"Obtain any stone javelin. A large raw hide is included as a reward to save you one hunt."
+	]
+	quest.15CE62853FB8DE95.quest_subtitle: "Early ranged weapon"
+	quest.15CE62853FB8DE95.title: "Stone Javelin and Hunting"
 	quest.162991D25F21C8DE.quest_desc: [
 		"Prepare fruit, a sweetener (sugar, honey or syrup) and an empty jar with lid."
 		"Combine them into a candied fruit jar per JEI; check JEI for fruits and amounts."
@@ -317,14 +864,21 @@
 		"Prepare molten cast iron as well: iron ore and iron items melt into cast iron around 1535°C. Mix roughly 60% molten stone with 40% molten cast iron in the crucible to make molten andesite alloy."
 		"Pour the alloy into an ingot mold. Clay molds have a 10% break chance per pour while fire ingot molds have only 1%, so keep spares. Submit 2 Andesite Alloy ingots."
 	]
-	quest.1714F47C45580342.quest_subtitle: "Rock and iron"
+	quest.1714F47C45580342.quest_subtitle: "Main 02 · Rock and iron"
 	quest.1714F47C45580342.title: "Smelt Andesite Alloy"
-	quest.1721012CF6D08DA8.quest_desc: [
-		"Clay hides under grass, especially where annual rainfall exceeds 175mm, with smaller patches near water. Athyrium fern, canna, goldenrod, pampas grass, perovskia and water canna are all signs of clay underneath."
-		"Hold five clay and right-click to knap unfired pottery from JEI patterns. Place up to four pieces in a 1×1 hole, cover them with 8 straw or 2 thatch blocks, pile on 8 logs and light the top with a firestarter or torch."
-		"Wait about six minutes, then dig the kiln open and take the fired pottery. Lighting your first pit kiln unlocks Pit Kiln; if you mis-knap clay, close the screen and retry."
+	quest.171BB22210554F17.quest_desc: [
+		"The Metal Press is an Immersive Engineering multiblock that presses ingots into standard plates, rods, wires, gears and more. Build the structure from heavy engineering blocks, pistons, redstone engineering blocks and related parts following the IE Engineer's Manual metal press page, then right-click with an engineer's hammer to form it."
+		"Try stamping one Spirit Mortar with a plate mold. Supply FE and insert the proper mold: a plate mold presses 1 ingot into 1 standard plate (100 mB), rod/wire molds yield 2 per ingot, and a gear mold presses 4 ingots into 1 gear; each press uses 2400 FE. Molds are made in the Engineer's Workbench from blueprints or related recipes."
+		"In this pack TFC sheets are 2 ingots / 200 mB for TFC recipes, while Create/IE standard plates are 1 ingot / 100 mB, obtained by cutting a TFC sheet with wirecutters or pressing an ingot directly. Form one Metal Press to complete this advancement task."
 	]
-	quest.1721012CF6D08DA8.quest_subtitle: "Straw, logs and clay"
+	quest.171BB22210554F17.quest_subtitle: "IE standard plate production"
+	quest.171BB22210554F17.title: "Metal Press"
+	quest.1721012CF6D08DA8.quest_desc: [
+		"Clay hides beneath grass, especially where annual rainfall exceeds 175mm, and appears in small patches near water. Indicator plants such as athyrium fern, canna, goldenrod, pampas grass, perovskia and water canna often mark clay below."
+		"Hold 5 clay balls and right-click the air to open clay knapping; follow JEI patterns to shape unfired pottery (small vessel, jug, pot, bowl, molds and more). In a 1×1×1 pit (covered on all sides and bottom except the open top) place up to 4 unfired pieces with the place-item key, right-click the pit with 8 straw or 2 thatch blocks to cover it, add 8 logs, then ignite the top with a firestarter or torch."
+		"The kiln burns for about 6 minutes (7200 ticks) and heats pottery to about 1400°C. When the fire dies and smoke clears, dig open the cover and collect the fired items. Lighting one pit kiln completes this quest. Keep it away from flammable buildings and do not light it in open rain."
+	]
+	quest.1721012CF6D08DA8.quest_subtitle: "Main 06 · Straw, logs and clay"
 	quest.1721012CF6D08DA8.title: "Pit Kiln: Fire Your First Pottery"
 	quest.184C0CE2B07C9BA5.quest_desc: [
 		"Chain the machines into a full automated tannery: soak raw hides in limewater in the beamhouse, scrape them in the fleshing machine, wash them with water in the beamhouse into prepared hides, then tan them in a barrel or beamhouse. Every step must use machines to build the Machine-Made bonus."
@@ -334,19 +888,19 @@
 	quest.184C0CE2B07C9BA5.quest_subtitle: "Chain beamhouse and fleshing machine"
 	quest.184C0CE2B07C9BA5.title: "Automated Leather Production Line"
 	quest.186F87BD3E2A0142.quest_desc: [
-		"Seal the prepared hide in a barrel of tannin for at least six in-game hours to tan it."
-		"Large, medium and small hides yield 3, 2 and 1 leather, scaling with the tannin and limewater used. Leather makes armor, bellows, flasks, backpacks, sewing tables and saddles, and a knife can cut a large hide smaller."
-		"Obtain leather to complete this quest; wearing it comes next."
+		"Seal prepared hide in a barrel full of tannin and wait at least 8 game hours; the hide tans into leather."
+		"Large, medium and small hides yield 3, 2 and 1 leather respectively, using more limewater and tannin for larger hides. Leather makes armor, bellows, flasks, backpacks, sewing tables and saddles, and large pieces can be cut smaller with a knife."
+		"Obtain leather to complete this advancement task; next, wear it."
 	]
-	quest.186F87BD3E2A0142.quest_subtitle: "Into the tannin barrel"
+	quest.186F87BD3E2A0142.quest_subtitle: "From prepared hide to leather"
 	quest.186F87BD3E2A0142.title: "Tanning Leather"
 	quest.1942C9CCE09730A6.quest_desc: [
-		"Heat sticks in a firepit or charcoal forge to turn them into torches; you can heat several at once."
-		"Torches slowly burn out and can be relit with a firestarter or another torch; dropping one in water puts it out. Place them around shelters, mines and night paths, and watch both light and cave-ins underground."
-		"Submit 1 Torch for your first night trips."
+		"Put sticks in a firepit or charcoal forge heating slot and heat them to 60°C to get 2 torches (tfc:torch); heat several at once."
+		"Placed torches slowly burn out into dead torches, which can be relit with a firestarter or another torch; water extinguishes them instantly. Place plenty in caves, mines and camps at night. Watch for cave-ins and mobs in the dark."
+		"Submit one torch."
 	]
-	quest.1942C9CCE09730A6.quest_subtitle: "Light up nights and caves"
-	quest.1942C9CCE09730A6.title: "Torches and Light"
+	quest.1942C9CCE09730A6.quest_subtitle: "Light up the night and caves"
+	quest.1942C9CCE09730A6.title: "Torches and Lighting"
 	quest.1A1AEB5F353B9F8A.quest_desc: [
 		"TFC Aged Alcohol adds aged versions of TFC beer, cider, corn whiskey, mead, rum, rye whiskey, sake, vodka and whiskey."
 		"Brew base alcohol in barrels with TFC recipes, then seal it in a barrel to age; see JEI for recipes and times."
@@ -354,6 +908,13 @@
 	]
 	quest.1A1AEB5F353B9F8A.quest_subtitle: "Let good drinks grow better"
 	quest.1A1AEB5F353B9F8A.title: "Aged Alcohol and TFC Aged Alcohol"
+	quest.1B2EC1B4A7511CE9.quest_desc: [
+		"The Stressometer and Speedometer are the two key debug tools for Create lines: the Stressometer shows network stress capacity and usage, the Speedometer shows RPM and rotation direction."
+		"Craft them from shafts and related parts in JEI and attach them to a shaft or machine to read values; Engineer's Goggles also show stress and speed overlays. When a line stalls, check the Stressometer first: total stress usage above capacity overloads the network."
+		"Submit one Stressometer and one Speedometer."
+	]
+	quest.1B2EC1B4A7511CE9.quest_subtitle: "Read your kinetic network"
+	quest.1B2EC1B4A7511CE9.title: "Stressometer and Speedometer"
 	quest.1BDDADBA791A56CB.quest_desc: [
 		"The engineer’s workbench is not a normal crafting table; it uses TFC wood and metal materials per JEI, with recipes supplied by TFC-IE."
 		"Place it in your base, right-click to open it and insert an engineering blueprint to craft parts and structure blocks from that category."
@@ -386,7 +947,7 @@
 		"Use the green and red buttons to line up the green progress pointer with the red target pointer while satisfying the two or three rules at the top, such as “Bend Second Last”. Fewer steps give a better forging grade and better durability and speed; reheat when it cools."
 		"Submit 1 Copper Pickaxe. A cast pickaxe counts too, but forging one by hand teaches the anvil flow for later metals."
 	]
-	quest.1DA87CC359FBE763.quest_subtitle: "Read the anvil rules"
+	quest.1DA87CC359FBE763.quest_subtitle: "Main 14 · Read the anvil rules"
 	quest.1DA87CC359FBE763.title: "Forge Your First Copper Tool"
 	quest.1DEC777BC800229B.quest_desc: [
 		"Press curds with cheesecloth and make cheddar or other cheese wheels per JEI; Firmalife also has goat and yak milk varieties."
@@ -396,18 +957,18 @@
 	quest.1DEC777BC800229B.quest_subtitle: "From milk to cheese wheels"
 	quest.1DEC777BC800229B.title: "Firmalife Cheese"
 	quest.1E3B6B70CBD054C9.quest_desc: [
-		"Chisel stone into smooth stone with a copper chisel, craft a quern from 3 smooth stone and 3 raw stone, and craft a handstone from 3 stones and a stick."
-		"Place the handstone on the quern, right-click it to add items, right-click the handle to grind and right-click the base to collect powder. Flux comes from grinding borax, limestone, dolomite, chalk, marble or shells; flour, bone meal, dyes and ore powders are ground here too."
-		"Submit 1 Flux; welding double ingots and steelmaking both need it."
+		"Use a copper (or better) chisel to carve stone into smooth stone, craft a quern from 3 smooth stone and 3 raw stone, then craft a handstone from 3 stone and a stick. Place the handstone on the quern, right-click the handstone to load items, turn it to grind, then click the base to collect powder."
+		"Flux grinds from borax, limestone, dolomite, chalk, marble or shellfish; flour, bonemeal, dye, graphite and ore powders grind here too. Flux is required for welding double ingots and making steel."
+		"Grind and submit one flux. If you lack a chisel, complete the Copper Chisel quest first."
 	]
-	quest.1E3B6B70CBD054C9.quest_subtitle: "Grind powders with a hand stone"
+	quest.1E3B6B70CBD054C9.quest_subtitle: "Turn the handstone, get powder"
 	quest.1E3B6B70CBD054C9.title: "Quern: Flour and Flux"
 	quest.1E4F903889B88A57.quest_desc: [
 		"The arc furnace is IE’s advanced multiblock and the capstone of Chapter 4, The Age of Electricity. It needs light and heavy engineering blocks, refractory bricks, electrodes and more; build the structure from the IE manual and finish it with an engineer’s hammer."
 		"It consumes FE and graphite electrodes made by pressing or casting coke dust and similar materials. It can smelt and reprocess TFC powders, ingots and alloys, and even make steel from wrought iron plus coke dust; the IE blast furnace and preheater are disabled, but the arc furnace still handles TFC metals."
 		"Prepare the structure and power per the IE manual, form it and run it once. Forming the arc furnace completes the advancement; no item submission is needed."
 	]
-	quest.1E4F903889B88A57.quest_subtitle: "IE alloy and recycling center"
+	quest.1E4F903889B88A57.quest_subtitle: "Main 11 · IE alloy and recycling center"
 	quest.1E4F903889B88A57.title: "Arc Furnace and Advanced Smelting"
 	quest.1E7551B449AD5017.quest_desc: [
 		"This pack replaces the heart of the sea in the soulspring lamp recipe with a TFC lens, made through glassworking or the glass press; see JEI for the rest."
@@ -421,7 +982,7 @@
 		"Weld two brass ingots into a brass double ingot on an anvil, then work it into a TFC brass sheet, or use sequenced assembly to press two ingots into one sheet. Remember that TFC sheets are 2 ingots / 200 mB and are separate from the 100 mB standard plates used by Create and IE."
 		"Cut a TFC brass sheet with wirecutters into 2 standard brass plates, or press a brass ingot directly into 1 plate. Submit 1 TFC Brass Sheet for now."
 	]
-	quest.1E7F8B57BE4FE6DD.quest_subtitle: "Before precision"
+	quest.1E7F8B57BE4FE6DD.quest_subtitle: "Main 07 · Before precision"
 	quest.1E7F8B57BE4FE6DD.title: "Brass Sheet"
 	quest.1EC542BB2A48B0A6.quest_desc: [
 		"TFC-IE adds hemp and jute to the TFC world. Like other TFC crops, you can find wild plants, collect seeds and farm them; check the guide or JEI for climate and growth."
@@ -435,7 +996,7 @@
 		"Copper ores are native copper, malachite and tetrahedrite; hematite, magnetite and limonite give iron, cassiterite gives tin and sphalerite gives zinc. Note where you find pieces and what rock you stand on; river gravel can later be panned."
 		"Pick up any small ore piece to finish this quest, then look for the vein itself."
 	]
-	quest.1ECEC0591F3E0FD5.quest_subtitle: "Surface ore nuggets point to veins"
+	quest.1ECEC0591F3E0FD5.quest_subtitle: "Main 08 · Surface ore nuggets point to veins"
 	quest.1ECEC0591F3E0FD5.title: "Find Your First Copper"
 	quest.1F5F4A6777C52DA8.quest_desc: [
 		"Craft a map from paper and a compass per JEI. The TFC compass needs a lens and redstone, covered in the branch above."
@@ -452,18 +1013,18 @@
 	quest.223A77DA6AD3D9F6.quest_subtitle: "New FirmaLife HardCore cellars"
 	quest.223A77DA6AD3D9F6.title: "Firmalife Cellar"
 	quest.224119AD3073D53A.quest_desc: [
-		"Now that the first firepit is burning, settle in nearby. Use a stone axe for logs and a stone knife for grass, stock rocks, wood and straw, and turn the firepit into a windbreak for a simple camp."
-		"The firepit cooks food and heats sticks into torches. Keep the firestarter close: pit kilns and charcoal pits still need it. Once camp is set up, you can move on to knapped stone tools."
-		"Submit 1 Firestarter when you are ready."
+		"Place two sticks or twigs diagonally in the crafting grid (two slots) to craft a firestarter. Sticks come from twigs on the ground or from breaking leaves."
+		"The firestarter lights campfires, pit kilns, charcoal pits and unlit torches: hold right-click on the prepared target, smoke appears and ignition may succeed. Retry if it fails; each attempt uses durability."
+		"Later you can craft flint and pyrite, or flint and steel, for longer-lasting fire tools. Craft and submit one firestarter."
 	]
-	quest.224119AD3073D53A.quest_subtitle: "Fire first, everything else later"
-	quest.224119AD3073D53A.title: "Settle In: Stone and Fire"
+	quest.224119AD3073D53A.quest_subtitle: "Learn to make fire first"
+	quest.224119AD3073D53A.title: "Firestarter: Two Sticks"
 	quest.23228884F632DF60.quest_desc: [
 		"The deployer is the “hand” of an automation line: it right-clicks, grabs items, places blocks and takes part in sequenced assembly."
 		"Its three ingredients are an andesite casing, an electron tube and a brass hand. The tube uses polished rose quartz with a TFC wrought iron sheet; the hand is forged from a brass double sheet on a stone anvil or better."
 		"Craft a Deployer per JEI; the precision mechanism line will need it immediately."
 	]
-	quest.23228884F632DF60.quest_subtitle: "Hands of the line"
+	quest.23228884F632DF60.quest_subtitle: "Main 09 · Hands of the line"
 	quest.23228884F632DF60.title: "Deployer"
 	quest.23E42DD3C502756A.quest_desc: [
 		"Roads and Roofs TFC adds a full road and roof system. Start with crushed base course: craft it from gravel, loose stones and a hammer per JEI, 8 at a time, using hammer durability."
@@ -486,12 +1047,20 @@
 	quest.244CF1ADB02C3D2C.quest_subtitle: "From milk to butter"
 	quest.244CF1ADB02C3D2C.title: "Butter and Cream"
 	quest.252A8E2D3C63AA72.quest_desc: [
-		"Immersive Engineering focuses on multiblock machines, electricity and heavy industry. Craft an Engineer’s Manual from JEI first; it explains blueprints, the engineer’s workbench, wires, the coke oven, power and machines."
-		"This pack changes IE substantially: the IE blast furnace and preheater are disabled, so steelmaking stays on the TFC blast furnace. Engineer tools, coke bricks, components, coils, engineering blocks and the dynamo are gated behind TFC or Create progress."
-		"One key rule: the IE dynamo only takes rotation from IE windmills and water wheels, not from Create shafts or stress. Submit 1 Engineer’s Manual, then start with engineer tools."
+		"Run coke, engineering blocks and coils in parallel. Test a low-voltage circuit first, then scale generation and transmission to power the arc furnace."
+		"Immersive Engineering focuses on multiblock machines, electricity and heavy industry. Craft an Engineer's Manual (immersiveengineering:manual) from JEI; it explains blueprints, the Engineer's Workbench, wires, the coke oven, power generation and machines."
+		"This pack changes many IE recipes: the IE blast furnace and preheater are disabled and steel still comes from the TFC blast furnace; engineer tools, coke bricks, machine components, coils, engineering blocks and the dynamo are gated behind TFC or Create progression."
+		"Crucially, IE dynamos only spin from IE windmills or watermills; Create shafts and stress do not connect. Submit one Engineer's Manual, then start with engineer tools."
 	]
-	quest.252A8E2D3C63AA72.quest_subtitle: "Engineer manual and blueprints"
-	quest.252A8E2D3C63AA72.title: "Immersive Engineering Basics"
+	quest.252A8E2D3C63AA72.quest_subtitle: "Main 01 · Engineer's Manual and blueprints"
+	quest.252A8E2D3C63AA72.title: "Immersive Engineering Intro"
+	quest.2546870289280BBD.quest_desc: [
+		"Open the fullscreen JourneyMap (check its keybind), then add waypoints for home, water, clay, ore and spawn."
+		"JourneyMap integration shows TFC strata, climate and death points; FTB Chunks handles claiming and chunk loading. Check the map before travelling and avoid blind exploration at night or in storms."
+		"Open the map and add a waypoint, then click complete."
+	]
+	quest.2546870289280BBD.quest_subtitle: "Do not get lost at night"
+	quest.2546870289280BBD.title: "Map"
 	quest.264F503FAD4D93F9.quest_desc: [
 		"Craft a TFC sewing table from logs, planks, leather and shears. With a bone needle, string or yarn and cloth it makes banner patterns and smithing templates, following the on-screen guides."
 		"A scribing table is crafted from planks, slabs, a feather and black dye and renames items; dye is required."
@@ -500,11 +1069,11 @@
 	quest.264F503FAD4D93F9.quest_subtitle: "Banners, trims and renaming"
 	quest.264F503FAD4D93F9.title: "Sewing Table and Scribing Table"
 	quest.26F663A835302951.quest_desc: [
-		"Alloying copper with other metals gives tougher bronze-tier tools. Bronze needs 88–92% copper and 8–12% tin; bismuth bronze uses 50–65% copper, 20–30% zinc and 10–20% bismuth; black bronze uses 50–70% copper, 10–25% silver and 10–25% gold."
-		"Melt the matching ores or metals in a small vessel or crucible and pour the alloy into tool or ingot molds. All three bronzes outlast copper and each has a matching anvil."
-		"Obtain any bronze-tier tool to unlock the Bronze Age."
+		"Alloy copper with other metals for tougher tools: bronze 88–92% copper + 8–12% tin; bismuth bronze 50–65% copper + 20–30% zinc + 10–20% bismuth; black bronze 50–70% copper + 10–25% silver + 10–25% gold."
+		"Melt the ingredients in a crucible or vessel at the right ratio and cast into tool or ingot molds. All three alloys beat pure copper and each has its own anvil tier; watch the ratio if using a vessel."
+		"Obtain any copper alloy tool to complete this advancement task."
 	]
-	quest.26F663A835302951.quest_subtitle: "Pick any of three copper alloys"
+	quest.26F663A835302951.quest_subtitle: "Main 02 · Pick one of three copper alloys"
 	quest.26F663A835302951.title: "Bronze Age"
 	quest.273572A8321F37D7.quest_desc: [
 		"Smokestacks craft from cobblestone, 4 at a time; a hearth uses a smokestack, TFC fire bricks, TFC brass mechanisms and a TFC steel sheet."
@@ -525,14 +1094,21 @@
 		"The direct manual route is to combine a TFC copper sheet with engineer’s wirecutters to cut 2 standard copper plates."
 		"Once you have an IE metal press or Create press, you can press 1 copper ingot into 1 standard plate instead. Submit 1 Standard Copper Plate."
 	]
-	quest.2A40D705A7B22A4D.quest_subtitle: "Material for copper wire"
+	quest.2A40D705A7B22A4D.quest_subtitle: "Main 03 · Material for copper wire"
 	quest.2A40D705A7B22A4D.title: "Standard Copper Plate (100 mB)"
+	quest.2A80C4BDBE5C11A5.quest_desc: [
+		"Graphite ore (tfc:ore/graphite/*) only generates in metamorphic rock such as gneiss, marble, quartzite and schist. Mine graphite ore with a pickaxe, then grind it in a quern for 4 graphite powder per ore."
+		"Graphite powder is used for fire clay, gunpowder and several alchemy/industrial recipes. Grind extra; blast-furnace work consumes plenty."
+		"Submit one graphite powder (tfc:powder/graphite)."
+	]
+	quest.2A80C4BDBE5C11A5.quest_subtitle: "Half of fire clay"
+	quest.2A80C4BDBE5C11A5.title: "Graphite Powder"
 	quest.2ABC15DB79477951.quest_desc: [
-		"The kinetic dynamo converts rotation into FE power. In this pack its recipe needs a Create brass casing: 2 redstone dust, 1 brass casing, 2 iron ingots and 1 LV coil per JEI."
+		"Add two bowls to the Chapter 3 Workshop Circle. Offer a brass casing, a Stamped Tablet, two redstone dust and two iron ingots, one per bowl. Place the LV coil in the golden bowl last and wait 20 seconds."
 		"Place it at the connection point of an IE windmill or water wheel and confirm its shaft turns. Create shafts and stress cannot drive it."
 		"Submit 1 Kinetic Dynamo, then give it rotational power next."
 	]
-	quest.2ABC15DB79477951.quest_subtitle: "Turn rotation into FE power"
+	quest.2ABC15DB79477951.quest_subtitle: "Main 07 · Turn rotation into FE power"
 	quest.2ABC15DB79477951.title: "Kinetic Dynamo"
 	quest.2B120B4A8DD63AF1.quest_desc: [
 		"Referencing Leap The Top, this pack gives all three IE steel scaffoldings—standard, grate-top and wooden-top—TFC support behavior. Place them near rock that needs support; no connected vertical beam tower is required."
@@ -569,12 +1145,18 @@
 	]
 	quest.2C49B1F22F5A7F61.quest_subtitle: "Wear your leather"
 	quest.2C49B1F22F5A7F61.title: "Leather Flask and Leather Armor"
+	quest.2D2668508B67D094.quest_desc: [
+		"Throw TFC Raw Andesite (tfc:rock/raw/andesite) into Spirit Fire to get Otherstone; throw TFC Raw Diorite (tfc:rock/raw/diorite) to get Otherrock. Vanilla andesite/diorite do not exist in TFC; this is the replacement route."
+		"Otherstone is the base for sacrificial bowls, white chalk and Otherworld building blocks; Otherrock can substitute in some recipes. Dropping a clay block (minecraft:clay) into Spirit Fire also converts it into TFC Kaolin Clay (tfc:kaolin_clay)."
+	]
+	quest.2D2668508B67D094.quest_subtitle: "Transmute TFC Rocks"
+	quest.2D2668508B67D094.title: "Otherstone and Otherrock"
 	quest.2D510546063721C6.quest_desc: [
 		"On a copper anvil (Tier I), weld two hot ingots of the same bronze alloy with flux into double ingots; you need seven of the same alloy."
 		"Craft the matching bronze, bismuth bronze or black bronze anvil in a 3×3 ring. A bronze anvil is Tier II: it works bronze tools and sheets and welds wrought iron (Tier III) double ingots."
 		"Obtain any bronze anvil to unlock the milestone and move on to sheets and the bloomery."
 	]
-	quest.2D510546063721C6.quest_subtitle: "Smithing and welding upgrade"
+	quest.2D510546063721C6.quest_subtitle: "Main 03 · Smithing and welding upgrade"
 	quest.2D510546063721C6.title: "Bronze Anvil (Tier II)"
 	quest.2D6AA5710C26DEEC.quest_desc: [
 		"Copycats+ also provides slopes, slabs, stairs, walls, doors, trapdoors, ladders and pressure plates. Most can be cut from TFC zinc ingots in a stonecutter or converted in the crafting grid."
@@ -590,6 +1172,12 @@
 	]
 	quest.2D8A5D54A2805513.quest_subtitle: "More exploration, materials and building"
 	quest.2D8A5D54A2805513.title: "TFC Life Add-ons Overview"
+	quest.2E6B1307B15F3F89.quest_desc: [
+		"TFC has its own Otherworld herb: wild Sacred Datura (tfc:plant/sacred_datura)."
+		"Break a wild Sacred Datura with any TFC sharp tool (#tfc:tools/sharp, such as a TFC knife) or shears; it now drops 2 plantable Demon's Dream Seeds (tfce:datura_seeds) and no longer drops Sacred Datura itself. Plant the seeds on TFC farmland and they mature in about 2 game days, yielding Demon's Dream Fruit (tfce:datura) and more seeds. The seeds can craft the Dictionary of Spirits, or 9 of them can craft Demon's Dream Essence to be purified in Spirit Fire into Otherworld Essence for the Third Eye."
+	]
+	quest.2E6B1307B15F3F89.quest_subtitle: "Demon's Dream Seeds"
+	quest.2E6B1307B15F3F89.title: "The Otherworld Dream: Sacred Datura"
 	quest.2EBBBB2E04646152.quest_desc: [
 		"The mechanical saw cuts logs, stone and processed wood automatically. In this pack, forge a saw blade from a wrought iron double sheet on a wrought iron anvil (Tier III), then combine it with an andesite casing."
 		"It is a basic processing unit for automation. Next you can add mechanical drills, harvesters, ploughs, millstones, crushing wheels, mixers and basins, and fluid handling."
@@ -597,6 +1185,12 @@
 	]
 	quest.2EBBBB2E04646152.quest_subtitle: "What to build next"
 	quest.2EBBBB2E04646152.title: "Mechanical Saw and Automation Tour"
+	quest.2EE2760FCE210DD5.quest_desc: [
+		"Follow the Summon Foliot pattern in the Dictionary of Spirits: draw the pentacle with white chalk, place candles and sacrificial bowls, with a Golden Sacrificial Bowl in the center."
+		"Put your Bound Book of Binding (Foliot) into the central bowl to activate the ritual, and place one TFC wrought iron ingot, one gold ingot, one copper ingot and one silver ingot (c:ingots/iron, gold, copper, silver) on the surrounding bowls. Choose the Foliot Crusher job and submit this quest to officially begin your Occultism journey."
+	]
+	quest.2EE2760FCE210DD5.quest_subtitle: "Summon Your First Spirit with White Chalk"
+	quest.2EE2760FCE210DD5.title: "First Pact: Foliot"
 	quest.302F6A73B57FB178.quest_desc: [
 		"Forge a fishing hook on an anvil and combine it with a stick to make a rod. Bait it in the crafting grid: seeds or shellfish for small fish, raw fish for larger ones."
 		"Right-click to cast and right-click when the bobber is pulled; keep the reel bar steady, because pulling too fast lets the fish escape. Drag fish onto land and kill them with a knife or weapon."
@@ -609,7 +1203,7 @@
 		"Place a bellows one block up beside the forge and right-click it to blow air, briefly raising the maximum temperature. Bellows need leather, so visit the leather line in TFC Handicrafts first."
 		"The forge GUI has five fuel slots at the bottom, five heating slots in the middle and output slots on the right for vessels or molds. It also heats a crucible placed above it. Lighting a forge once unlocks Charcoal Forge."
 	]
-	quest.3033722649B31181.quest_subtitle: "The core heat source for smithing and smelting"
+	quest.3033722649B31181.quest_subtitle: "Main 13 · The core heat source for smithing and smelting"
 	quest.3033722649B31181.title: "Charcoal Forge and Bellows"
 	quest.31F266697E1566A0.quest_desc: [
 		"Melt 50–55% black steel, 20–25% steel, 10–15% brass and 10–15% rose gold (70–85% gold, 15–30% copper) in a crucible to make weak red steel."
@@ -640,15 +1234,15 @@
 	quest.324DEACCBBC981D3.quest_subtitle: "From grain to loaf"
 	quest.324DEACCBBC981D3.title: "Fresh Bread"
 	quest.3254B804546C3309.quest_desc: [
-		"Use a stone knife on grass, reeds or crops to collect straw; punching leaves also yields a few sticks."
-		"Four straw craft into one thatch block. Straw and thatch feed pit kilns, thatch beds and roofs, and straw also makes kindling. Thatch blocks block neither players nor rain, so do not use them as solid walls."
-		"Once you have straw, finish this quest and prepare for a pit kiln."
+		"The stone knife is the best first stone tool: cheap and versatile, it cuts grass, trims plants, scrapes hides and slices meat."
+		"Hold at least 2 loose rocks of the same type, right-click the air to open knapping, and chip the JEI knife-head pattern (tfc:stone/knife_head/*). Combine the knife head with a stick or twig to get a stone knife (tfc:stone/knife/*). Any rock type counts: sedimentary, metamorphic, igneous intrusive or igneous extrusive."
+		"A knife is not an axe and chops trees poorly. Test it on grass first; cutting straw is the next step."
 	]
-	quest.3254B804546C3309.quest_subtitle: "Thatch, pit kilns and bedding all start with grass"
-	quest.3254B804546C3309.title: "Stone Knife and Straw"
+	quest.3254B804546C3309.quest_subtitle: "Main 04 · The first edge of civilization"
+	quest.3254B804546C3309.title: "Stone Knife"
 	quest.335B05AEFAF25504.quest_desc: [
-		"Heavy engineering blocks are the frame of advanced multiblocks such as diesel generators, refineries and the arc furnace. They come after light engineering blocks and steel components."
-		"Make steel sheetmetal from 4 standard steel plates, then prepare 2 electrum ingots (TFC-IE alloy and casting) and a precision mechanism. On the mechanical crafter arrange 4 steel sheetmetal, 4 steel mechanical components, 2 electrum ingots and 1 precision mechanism in the center to make 5 heavy engineering blocks."
+		"Heavy engineering blocks are the frame of advanced multiblocks such as diesel generators, refineries and the arc furnace. Prepare steel components and a Resonant Core first."
+		"Make steel sheetmetal from 4 standard steel plates, then prepare 2 electrum ingots (TFC-IE alloy and casting) and a Resonant Core. On the mechanical crafter arrange 4 steel sheetmetal, 4 steel mechanical components, 2 electrum ingots and 1 Resonant Core in the center to make 5 heavy engineering blocks."
 		"Submit 1 Heavy Engineering Block; the arc furnace is next."
 	]
 	quest.335B05AEFAF25504.quest_subtitle: "Framework for advanced multiblocks"
@@ -688,12 +1282,12 @@
 	quest.359A0766728DABBC.quest_subtitle: "Automated crafting grid"
 	quest.359A0766728DABBC.title: "Mechanical Crafter"
 	quest.3609CB6E868B72A7.quest_desc: [
-		"Create runs on rotational power: sources provide speed and stress capacity, while shafts, gears and belts carry rotation to machines. Every machine consumes stress, and if total demand exceeds supply the whole network stalls."
-		"Before building anything, hover a Create item in JEI and hold W to open its Ponder scene. It shows block orientation, connections and stress usage far better than text alone."
-		"Use a hand crank for early testing, then move to a water wheel for real production. Remember that Create stress cannot drive Immersive Engineering dynamos directly."
-		"The rough route is: craft a crucible in TFC Craft, smelt andesite alloy, make andesite casings, then set up shafts and stress. Click complete after reading."
+		"Create runs on rotational power: sources provide speed (RPM) and stress capacity; shafts, gears and belts transmit rotation. Every machine consumes stress; if total usage exceeds capacity the whole network stalls."
+		"Before building, hover an item in JEI and hold W to open the Ponder scene. It shows placement, connection sides and stress needs far better than text."
+		"A hand crank is handy for early tests; switch to a water wheel for real production soon. Create stress cannot drive Immersive Engineering dynamos directly."
+		"The route: craft a TFC fire clay crucible, smelt andesite alloy, wrap andesite casings, then lay out shafts and stress. Click complete when done."
 	]
-	quest.3609CB6E868B72A7.quest_subtitle: "Stress, speed and Ponder"
+	quest.3609CB6E868B72A7.quest_subtitle: "Main 01 · Stress, speed and Ponder"
 	quest.3609CB6E868B72A7.title: "Create Basics"
 	quest.362BDE2AF48BE316.quest_desc: [
 		"The mattock is the core Roads and Roofs tool: forge a metal mattock head on a TFC anvil and combine it with sticks."
@@ -726,7 +1320,7 @@
 		"Wrought iron makes Tier III anvils, tools, armor and sheets, and gates Create machines such as the mechanical press."
 		"Submit 1 Wrought Iron Ingot; its anvil comes next."
 	]
-	quest.377C367CC05DB02D.quest_subtitle: "Bloom to refined bloom to wrought iron"
+	quest.377C367CC05DB02D.quest_subtitle: "Main 06 · Bloom to refined bloom to wrought iron"
 	quest.377C367CC05DB02D.title: "Wrought Iron"
 	quest.3780CFEDFACDF3C8.quest_desc: [
 		"Craft a Farmer’s Delight stove from TFC metals and stone or brick per JEI and place it on the ground."
@@ -768,7 +1362,7 @@
 		"Both ingots must be hot and at least one flux is required. A successful weld turns two steel ingots into one steel double ingot."
 		"Bring back 1 Steel Double Ingot; the mechanical press is next."
 	]
-	quest.3A2097C3D21B8C0F.quest_subtitle: "Last material for the mechanical press"
+	quest.3A2097C3D21B8C0F.quest_subtitle: "Main 05 · Last material for the mechanical press"
 	quest.3A2097C3D21B8C0F.title: "Steel Double Ingot"
 	quest.3AA73E5D53D968B9.quest_desc: [
 		"Hunt a cow with a TFC knife or weapon for raw beef, or take it from your livestock, then place the beef on a cutting board."
@@ -802,7 +1396,7 @@
 		"Steel makes Tier IV anvils, tools, armor and sheets, and two steel ingots weld into the steel double ingot that gates the Create mechanical press."
 		"Submit 1 Steel Ingot to enter the Steel Age."
 	]
-	quest.3DF3D91CC1A04C51.quest_subtitle: "Pig iron to high carbon steel to steel"
+	quest.3DF3D91CC1A04C51.quest_subtitle: "Main 15 · Pig iron to high carbon steel to steel"
 	quest.3DF3D91CC1A04C51.title: "Steelmaking: Pig Iron to Steel"
 	quest.3E8843C52B06F5ED.quest_desc: [
 		"Get rennet from ruminants such as cows and sheep. Seal milk with rennet in a barrel for about 3 minutes 20 seconds to curdle it."
@@ -811,6 +1405,15 @@
 	]
 	quest.3E8843C52B06F5ED.quest_subtitle: "Step one of cheesemaking"
 	quest.3E8843C52B06F5ED.title: "Curds: Milk and Rennet"
+	quest.3EC3D7C22E8230EB.quest_desc: [
+		"Diamonds offer optional practice. Gears link to existing quests without a second turn-in. Crossing lines are not junctions. Pick up items before placing them. Advancement tasks check game progress; tick checkboxes after trying the activity. Rewards are personal."
+		"Welcome to TFC: Expedition! This pack centers on TerraFirmaCraft and blends Create, Immersive Engineering, Cold Sweat, Firmalife, Occultism, aeronautics and many TFC add-ons."
+		"The pack is still under development: content and recipes keep changing and breaking changes are possible. Back up worlds you care about, and report issues with logs and reproduction steps."
+		"Follow the central octagons from left to right. Chapters 1–4 take you from stone tools to the arc furnace. Then bind titanium, make a lunar round trip and found a colony. The seven gears above link to chapter goals."
+		"Click complete after reading this page, then read the other pages beside it."
+	]
+	quest.3EC3D7C22E8230EB.quest_subtitle: "This pack is in development and may contain breaking changes"
+	quest.3EC3D7C22E8230EB.title: "Read Me"
 	quest.3ED12FCB54217213.quest_desc: [
 		"Train schedules are crafted from sturdy sheets and paper, 4 at a time. Put one in a station or train GUI to set stops and wait times for automatic service."
 		"Train signals use railway casings and electron tubes to divide track into blocks and prevent collisions; track observers emit redstone when a train passes for crossings or platforms."
@@ -824,10 +1427,17 @@
 	]
 	quest.3F2A364B88E845E6.quest_subtitle: "Carry and temperature-regulate water"
 	quest.3F2A364B88E845E6.title: "Waterskin"
+	quest.3F315ED28B71195C.quest_desc: [
+		"Copper is soft; alloy it with other metals for tougher tools. Melt the ratio in a crucible or vessel: bronze = 88–92% copper + 8–12% tin; bismuth bronze = 50–65% copper + 20–30% zinc + 10–20% bismuth; black bronze = 50–70% copper + 10–25% silver + 10–25% gold."
+		"Start with a ceramic vessel and a pit kiln. Fire an ingot mold in advance so you can cast the alloy while it is still liquid."
+		"Cast a bronze, bismuth bronze or black bronze ingot. Cool it, remove it from the mold and put it in your inventory. Any one counts. Use a tool mold next."
+	]
+	quest.3F315ED28B71195C.quest_subtitle: "Main 01 · Pick one of three copper alloys"
+	quest.3F315ED28B71195C.title: "Mix and Cast Bronze Alloys"
 	quest.3FE835BE04FE5C1B.quest_desc: [
 		"Create Liquid Fuel lets any fluid with fuel data feed a blaze burner directly, without blaze cakes. This pack enables only lava by default: burn time 20, 1 mB per tick, no super heating; other entries activate only when their mods are present."
-		"Craft an empty blaze burner from 4 standard iron plates around a netherrack block. TFC disables normal nether portals by default; to reach the Beneath, follow its guide and use a scythe to offer seven offerings near a pig, goat or sheep (heads, an anvil, gold or black steel blocks, or stacks of gold, pig iron or black steel ingots)."
-		"In the Beneath, right-click a blaze with an empty burner to capture it (blaze spawners work too). Back home, place a mechanical pump and fluid pipes by a TFC lava pool, pump lava into the burner from the bottom or side and control flow with wrenches and smart pipes. Vanilla lava buckets are unavailable, so use pipes. Submit 1 Blaze Burner."
+		"Skip the Nether with the Chapter 5 burner ritual. Put a primitive heater in the center and a seal, sulfur, coke and a precision mechanism around it."
+		"Keep the burner in your inventory before placing it under the basin. Point the pump toward the burner and pipe in lava. Use a blaze cake instead for superheating."
 	]
 	quest.3FE835BE04FE5C1B.quest_subtitle: "Pipe lava straight into blaze burners"
 	quest.3FE835BE04FE5C1B.title: "Create Liquid Fuel: Liquid Fuels"
@@ -838,6 +1448,13 @@
 	]
 	quest.404F8F2E45A2489B.quest_subtitle: "Early copper and tin from rivers"
 	quest.404F8F2E45A2489B.title: "Panning for Ore"
+	quest.407D8BAF60551F49.quest_desc: [
+		"Place two thatch blocks next to each other on the ground, hold a large raw hide (tfc:large_raw_hide, dropped by cows, bears and other large animals) and right-click the thatch to build a thatch bed (tfc:thatch_bed)."
+		"A thatch bed is too uncomfortable to skip the night, but using it sets your spawn point so you do not have to run back from world spawn after dying. Later, high-quality cloth (wool cloth or silk) and 3 lumber make a real bed that skips night and thunderstorms."
+		"Build or use a thatch bed to complete this observation task. Without a large hide, do the javelin quest first to hunt a large animal."
+	]
+	quest.407D8BAF60551F49.quest_subtitle: "Not comfy, but it sets spawn"
+	quest.407D8BAF60551F49.title: "Thatch Bed"
 	quest.408392F828B54806.quest_desc: [
 		"The grist mill turns grain into double flour. Build the structure per the mod guide and right-click the block of steel on the side opposite the redstone engineering block with an engineer’s hammer to form it."
 		"Feed TFC grain from the top and connect IE power. It uses 80 IF/t by default and produces 2 matching TFC flour per grain while copying food freshness, great for large-scale baking."
@@ -853,11 +1470,12 @@
 	quest.40E7495E4E0633F7.quest_subtitle: "Hide your transmission lines"
 	quest.40E7495E4E0633F7.title: "Copycats+: Kinetic Disguises"
 	quest.40E9BDE193A5F724.quest_desc: [
-		"Knap 5 fire clay into an unfired crucible and fire it at 1399°C in a pit kiln or charcoal forge to get a crucible."
+		"Split here: one player can start Chapter 3 water power while another builds a blast furnace. The paths meet at the mechanical press."
+		"Use the Kiln Circle twice. One crucible goes into the blast furnace block and one catches iron below it. Later, an arc furnace can fire one unfired crucible with one coal coke."
 		"Place it directly above a charcoal forge to heat it, or beneath a blast furnace to catch molten iron. Right-click to open its nine input slots: it melts ores, metals and alloy ingredients, shows the current alloy composition and fills molds or vessels in the output slot. Breaking the crucible keeps its contents."
 		"Submit 1 Crucible; it is also the core component of a blast furnace."
 	]
-	quest.40E9BDE193A5F724.quest_subtitle: "Precise smelting and alloying"
+	quest.40E9BDE193A5F724.quest_subtitle: "Main 11 · Precise smelting and alloying"
 	quest.40E9BDE193A5F724.title: "Crucible"
 	quest.417BA22386C2686B.quest_desc: [
 		"IE kinetic dynamos only run on IE windmills and water wheels. A windmill needs 8 windmill blades and an iron ingot, with blades made from treated wood planks and rods; a water wheel needs 4 water wheel blades and a steel ingot."
@@ -866,6 +1484,12 @@
 	]
 	quest.417BA22386C2686B.quest_subtitle: "Drive the Kinetic Dynamo"
 	quest.417BA22386C2686B.title: "Rotational Power: Windmill and Water Wheel"
+	quest.440C2D90BC1C80C5.quest_desc: [
+		"Fill a 3x3 crafting grid with 9 Demon's Dream Seeds (or fruit) to craft Demon's Dream Essence; drop it into Spirit Fire to purify it into Otherworld Essence without negative effects."
+		"Drink Otherworld Essence to gain the Third Eye, allowing you to see and harvest Otherworld trees, Otherstone and other Otherworld materials, and safely look for underground Otherworld groves."
+	]
+	quest.440C2D90BC1C80C5.quest_subtitle: "See the Otherworld"
+	quest.440C2D90BC1C80C5.title: "Third Eye: Otherworld Essence"
 	quest.441C76FDC07A2996.quest_desc: [
 		"Craft a loom from lumber and sticks. Right-click it with materials to load it, hold right-click to weave and right-click to take the cloth."
 		"16 wool yarn makes wool cloth, 24 string makes silk cloth, 12 jute fiber makes burlap cloth and 4 soaked papyrus strips make unrefined paper."
@@ -887,6 +1511,13 @@
 	]
 	quest.44B33E35814E5619.quest_subtitle: "Tier 0 welds copper double ingots"
 	quest.44B33E35814E5619.title: "Stone Anvil and Raw Rock"
+	quest.45109A7568C29B5D.quest_desc: [
+		"Knap a stone hammer head and combine it with a stick. The hammer is a blunt weapon, but its real job is forging and welding; without a hammer you cannot use anvils, crucibles or forges later."
+		"With a hammer, right-click the top face of raw igneous rock (granite, diorite, gabbro, andesite, basalt, rhyolite or dacite) to turn its surface into a stone anvil (Tier 0)."
+		"Obtain any stone hammer; the Stone Anvil quest next puts it to work."
+	]
+	quest.45109A7568C29B5D.quest_subtitle: "The hammer that makes an anvil"
+	quest.45109A7568C29B5D.title: "Stone Hammer"
 	quest.459EBC0125B7D699.quest_desc: [
 		"Dashpanels adds industrial control panels and modules. A control panel uses iron ingots, planks and redstone; right-click it with a module to install it, and right-click empty-handed to open the GUI for positions and labels."
 		"Modules include switches, buttons, levers, knobs, joysticks and indicator bulbs. Many modded items can be cut from iron ingots in a stonecutter, and this pack restores stonecutter recipes. Use a panel wrench and paintbrush to adjust them; modules output redstone that can drive Create machines or other redstone devices."
@@ -901,6 +1532,13 @@
 	]
 	quest.45B01F0D97061DA7.quest_subtitle: "Automated liming, washing and tanning"
 	quest.45B01F0D97061DA7.title: "Beamhouse"
+	quest.4620581B0086FF25.quest_desc: [
+		"Forge a steel pickaxe head on a steel anvil (Tier IV) from a steel ingot following the JEI rules (usually punch_last, draw_not_last, bend_not_last; align the indicators), then combine it with a stick into a steel pickaxe (tfc:metal/pickaxe/steel)."
+		"A steel pickaxe mines most ores and deep rock much faster and lasts longer than copper or bronze. The same tier offers steel axe, shovel, hoe, knife, scythe and hammer."
+		"Submit one steel pickaxe. Raise mining efficiency before steel sheets and the arc furnace."
+	]
+	quest.4620581B0086FF25.quest_subtitle: "Faster mining and digging"
+	quest.4620581B0086FF25.title: "Steel Tools"
 	quest.46C2D60C26BD7D22.quest_desc: [
 		"Obtain cast iron through the TFC blast furnace and crucible chain, forge cast iron sheets and a cast iron double sheet, and fire two ceramic handles from clay per JEI."
 		"Craft a Farmer’s Delight cooking pot from cast iron sheets, a cast iron double sheet, ceramic handles and water per JEI. Place it on a firepit, stove or other heat source, right-click to add ingredients (some recipes need water) and scoop the result into bowls."
@@ -908,6 +1546,13 @@
 	]
 	quest.46C2D60C26BD7D22.quest_subtitle: "Cast iron and ceramic handles"
 	quest.46C2D60C26BD7D22.title: "Cooking Pot"
+	quest.46CB9EA757B133C2.quest_desc: [
+		"After hunting or killing an animal, use a stone knife or any knife to collect raw meat (or pick up the drop). Raw meat spoils quickly and is less safe; cooking extends shelf life and keeps nutrition reliable."
+		"Put raw beef in a firepit heating slot and add fuel such as charcoal or logs on the left. Once hot enough it becomes cooked beef (tfc:food/cooked_beef). Firepits, grills, pots and ovens all cook food; avoid overcooking in very hot forges."
+		"Submit one cooked beef. Cooked meals restore hunger and multiple nutrients, a solid base for long survival."
+	]
+	quest.46CB9EA757B133C2.quest_subtitle: "Do not eat it raw"
+	quest.46CB9EA757B133C2.title: "First Cooked Meal"
 	quest.474B376207838896.quest_desc: [
 		"Gather minced beef, potatoes, carrots, onions and salt. Grow or forage potatoes and carrots in season; grind halite for salt or use other JEI recipes."
 		"Place the cooking pot on a heat source, add ingredients and water per JEI, wait for it to finish and scoop into a bowl. Stew supplies several nutrients at once and makes a great daily meal; eat it before it expires or preserve it."
@@ -937,11 +1582,11 @@
 	quest.4817AE3A19F2E3A9.quest_subtitle: "Craft splashing and blasting catalysts with spouts"
 	quest.4817AE3A19F2E3A9.title: "Fan Catalysts"
 	quest.48314017154A5213.quest_desc: [
-		"The TFC Field Guide is the official manual. Find the Patchouli guide book in your inventory or press its hotkey; it is organized into core mechanics, crafting, food, metalworking and the world, with exact temperatures, times and ratios."
-		"JEI is your recipe lookup: hover an item and press R for recipes or U for uses. If nothing shows up, check whether the item comes from another mod."
-		"The quest book gives the shortest route and key gates; when stuck, check the Field Guide and JEI before re-reading the quest text. Click complete after reading."
+		"The TFC Field Guide is the official manual. You start with a Patchouli guide book; open it with its hotkey. It covers core mechanics, crafting, food, metalworking and the world, including temperatures, timings, ratios and multiblock layouts."
+		"JEI shows recipes: hover an item and press R for how to craft it, or U for what it is used in. Hovering certain items with W opens Create Ponder 3D scenes."
+		"This quest book only gives the shortest route and key gates. When stuck, read the quest text, press R in JEI, then check the Field Guide. Click complete when done."
 	]
-	quest.48314017154A5213.quest_subtitle: "Look it up instead of guessing"
+	quest.48314017154A5213.quest_subtitle: "Look it up, do not guess"
 	quest.48314017154A5213.title: "TFC Field Guide and JEI"
 	quest.48DA69825EF251BD.quest_desc: [
 		"Display boards use electron tubes and andesite alloy; paired with display links they read values from inventories and gauges and show them, keeping factory status visible."
@@ -955,14 +1600,14 @@
 		"Place two hot copper ingots on the stone anvil with at least one flux (made in a quern) and right-click the anvil with any hammer to weld a copper double ingot."
 		"An anvil welds only one tier above itself: stone welds copper, copper welds bronze, bronze welds wrought iron and wrought iron welds steel. Obtain any double ingot to unlock Welding."
 	]
-	quest.4A044095AB24C378.quest_subtitle: "Double ingots and the stone anvil"
+	quest.4A044095AB24C378.quest_subtitle: "Main 11 · Double ingots and the stone anvil"
 	quest.4A044095AB24C378.title: "Welding on an Anvil"
 	quest.4A1C27AC51678800.quest_desc: [
 		"Two andesite alloy ingots stacked vertically make 8 shafts. Shafts are the veins of rotational power, linking sources, gears and machines."
 		"Craft cogwheels from planks and shafts, then stick a cogwheel onto a shaft end to watch them mesh. Add a hand crank or water wheel as a source and watch the stress meter to learn how the network behaves."
 		"A wrench makes turning and removing parts much easier, so keep one nearby. Submit 1 Shaft and move on to gears, cranks and water wheels."
 	]
-	quest.4A1C27AC51678800.quest_subtitle: "Make it turn"
+	quest.4A1C27AC51678800.quest_subtitle: "Main 03 · Make it turn"
 	quest.4A1C27AC51678800.title: "Shafts and Stress"
 	quest.4A4F1738948A2E0A.quest_desc: [
 		"Treated wood is the skeleton of IE machines and buildings. Saw logs into TFC lumber, then seal TFC lumber with 50 mB creosote in a barrel to get TFC-IE treated lumber."
@@ -983,7 +1628,7 @@
 		"Heat the brass double sheet until it can be worked, then forge it into a brass hand on a stone anvil or better, following the JEI rule order. A stone anvil is easy to make by right-clicking raw igneous rock with a hammer."
 		"Keep 1 Brass Hand; the deployer quest needs one right away."
 	]
-	quest.4B7E48A51C5DBC3C.quest_subtitle: "Forge a brass hand on a rock anvil or better"
+	quest.4B7E48A51C5DBC3C.quest_subtitle: "Main 08 · Forge a brass hand on a rock anvil or better"
 	quest.4B7E48A51C5DBC3C.title: "Brass Hand"
 	quest.4C37CF636A039889.quest_desc: [
 		"TFC Better Blast Furnace adds blast furnace insulation; craft it per JEI and attach it to the outside of reinforced fire bricks to keep the chimney compact and warm."
@@ -992,6 +1637,13 @@
 	]
 	quest.4C37CF636A039889.quest_subtitle: "A more compact furnace"
 	quest.4C37CF636A039889.title: "Blast Furnace Insulation"
+	quest.4C42992C212A2CEC.quest_desc: [
+		"JEI is the recipe browser: hover an item and press R to see crafting, heating, casting, anvil forging, sequenced assembly and more; press U to see what it is used for."
+		"Use the search bar at the bottom for item names, mod names (@create, @tfc) or tags (#tfc:tools/knife); click ingredients to drill down and use the back arrow to return."
+		"Most mods in this pack have TFC-styled recipes; do not rely on vanilla memory, check R first."
+	]
+	quest.4C42992C212A2CEC.quest_subtitle: "R for recipes, U for uses"
+	quest.4C42992C212A2CEC.title: "JEI"
 	quest.4C5900DC1CD0516B.quest_desc: [
 		"The Create water wheel is crafted from andesite alloy and planks and is your first reliable automatic power source. Place it in flowing water so the current passes through the paddles."
 		"Still ponds will not turn it; use rivers or wide moving water instead. Check the Ponder scene for placement, then run shafts and gears to presses or millstones."
@@ -1011,8 +1663,15 @@
 		"Drop iron ore and charcoal into the top; each layer holds a limited amount and overflow spills from the front. Light the front with a firestarter or torch and wait about twelve in-game hours."
 		"When smoke stops, a bloom block remains; mine it repeatedly with a pickaxe to collect raw iron blooms. Submit 1 Raw Iron Bloom."
 	]
-	quest.4D77A712F85C252D.quest_subtitle: "Smelt iron ore into a bloom"
+	quest.4D77A712F85C252D.quest_subtitle: "Main 05 · Smelt iron ore into a bloom"
 	quest.4D77A712F85C252D.title: "Bloomery"
+	quest.4E0C86BAD189A1AE.quest_desc: [
+		"The Encased Fan is the heart of Create bulk processing: give it rotation and it blows or pulls items and entities in front of it. Place water, lava, fire, soul fire or a matching catalyst block in the airflow to bulk-wash, blast, smoke or haunt passing items."
+		"Craft an Encased Fan from andesite casing, shafts and a propeller in JEI. Combine it with a basin, belt or depot to start automated ore washing, bulk cooking and catalyst lines."
+		"Submit one Encased Fan (create:encased_fan). The Fan Catalysts quest next adds washing and blasting catalysts."
+	]
+	quest.4E0C86BAD189A1AE.quest_subtitle: "Push items and bulk-process them"
+	quest.4E0C86BAD189A1AE.title: "Encased Fan"
 	quest.4F6162B1ABFD105A.quest_desc: [
 		"Smelt cast iron and forge a cast iron double sheet; check JEI for the required anvil tier."
 		"Forge the cast iron double sheet into a cast iron grill on an anvil per JEI."
@@ -1020,6 +1679,13 @@
 	]
 	quest.4F6162B1ABFD105A.quest_subtitle: "An iron plate over the campfire"
 	quest.4F6162B1ABFD105A.title: "Cast Iron Grill"
+	quest.4FF9E80128FB9CA4.quest_desc: [
+		"Common defaults: K opens FTB Quests, R shows recipes, U shows uses, hold W while hovering certain items for Create Ponder scenes, E opens inventory, Esc opens the menu."
+		"TFC adds keys for placing items, drinking, chisel modes and more under Options → Controls → Key Binds; the place-item key is usually near V, check the menu for your exact binding. JourneyMap keys are listed there too."
+		"Open the key bind menu to check your bindings, then click complete."
+	]
+	quest.4FF9E80128FB9CA4.quest_subtitle: "Remember the essentials"
+	quest.4FF9E80128FB9CA4.title: "Key Binds"
 	quest.50D3FBC89E62F5E0.quest_desc: [
 		"A millstone grinds grain when powered. Put in the six TFC grains—wheat, barley, oat, rye, maize and rice—and it turns them into the matching TFC flour; this pack includes recipes for all six."
 		"Crushing wheels work in facing pairs on the same level, turning in opposite directions. They crush ores, stone and other materials into powders or chunks but consume a lot of stress."
@@ -1027,6 +1693,12 @@
 	]
 	quest.50D3FBC89E62F5E0.quest_subtitle: "Grind flour and process ores"
 	quest.50D3FBC89E62F5E0.title: "Millstones and Crushing Wheels"
+	quest.50DA20D06EBA8913.quest_desc: [
+		"Craft a Divination Rod from gold ingots, TFC lenses and a Spirit Attuned Gem; the gem is made from a TFC diamond in Spirit Fire."
+		"Shift-right-click TFC Raw Andesite/Diorite to attune to Otherstone/Otherrock; shift-right-click TFC logs, stripped logs or leaves to attune to Otherworld logs/leaves. Then hold right-click to scan for the nearest matching Otherworld block."
+	]
+	quest.50DA20D06EBA8913.quest_subtitle: "Find Underground Otherworld Groves"
+	quest.50DA20D06EBA8913.title: "Divination Rod"
 	quest.51184230EDEDC0EC.quest_desc: [
 		"Knap and fire a saw blade mold, cast a copper or bronze saw blade and combine it with a stick, or forge one later on a copper anvil."
 		"Use the saw to cut logs into lumber; each wood type has its own lumber. Lumber underpins barrels, chests, tool racks, support beams and most woodwork."
@@ -1042,19 +1714,19 @@
 	quest.516584C579812D81.quest_subtitle: "Prepare yarn for the power loom"
 	quest.516584C579812D81.title: "Pirns and Winded Pirns"
 	quest.51E7290CBE1C1310.quest_desc: [
-		"Light engineering blocks are basic building blocks for the coke oven, metal press, arc furnace and other IE multiblocks. This pack moves them to the Create mechanical crafter and requires a precision mechanism."
+		"Light engineering blocks are basic building blocks for multiblocks such as the power loom. This pack moves them to the Create mechanical crafter and requires a precision mechanism."
 		"Craft iron sheetmetal from 4 standard iron plates (4 at a time), then arrange 4 iron sheetmetal in the corners, 4 iron mechanical components on the edges and 1 precision mechanism in the center to make 4 light engineering blocks."
 		"Submit 1 Light Engineering Block; advanced machines build on it."
 	]
 	quest.51E7290CBE1C1310.quest_subtitle: "Building blocks for machines"
 	quest.51E7290CBE1C1310.title: "Light Engineering Blocks"
 	quest.51F07A0FB3DF3DB0.quest_desc: [
-		"Cut grass with a stone knife for straw and craft 4 straw into a thatch block, which keeps rain out but not players. Right-click dirt with fresh water to make mud, then mix mud with straw into wet mud bricks."
-		"Leave wet mud bricks in a dry spot for a day to harden, then craft mud brick blocks, stairs, slabs and walls; styles vary by soil type."
-		"Wattle and daub works too: weave wattle with sticks, then apply daub for a solid wall that can be dyed. Clay blocks and peat are early options as well. Obtain any mud brick item to finish."
+		"Cut straw with a stone knife and press 4 straw into 1 thatch block; thatch fills roof frames as a thatch roof but is not a solid wall. Mix dirt with fresh water to make mud (tfc:mud/*), mix mud with straw into wet mud bricks, and dry them in a dry place for a day (rain stops drying) to harden them."
+		"Mud bricks make mud brick blocks, stairs, slabs and walls in colors and styles that vary by soil type; loam soils (entisol, mollisol and similar) make common reddish-brown bricks."
+		"Wattle and daub is another Stone Age building method: weave sticks into wattle, cover it with daub to make a solid wall, and dye it any color. Clay blocks and peat also work as early walls. Obtain any mud brick item to complete this quest."
 	]
-	quest.51F07A0FB3DF3DB0.quest_subtitle: "Building materials from the Stone Age"
-	quest.51F07A0FB3DF3DB0.title: "Thatch, Mud Bricks and Wattle"
+	quest.51F07A0FB3DF3DB0.quest_subtitle: "Stone Age building blocks"
+	quest.51F07A0FB3DF3DB0.title: "Thatch, Mud Bricks and Wattle and Daub"
 	quest.5404FE37FE83F637.quest_desc: [
 		"Craft a wooden beehive from lumber and frames (frames are made from lumber per JEI) and place it near flowers at a suitable temperature."
 		"Use frames to attract wild bees; in good temperatures they fill frames, and the GUI shows status and progress."
@@ -1081,14 +1753,14 @@
 		"Assembling the hammer also needs a stick and a Create precision mechanism, so the Create precision mechanism line comes first; the wirecutter head simply combines with a stick."
 		"The hammer builds and dismantles multiblocks, while the wirecutters cut wires and trim plates; every later step depends on them. Submit both tools."
 	]
-	quest.5505D3607243EFED.quest_subtitle: "IE tools on a TFC anvil"
+	quest.5505D3607243EFED.quest_subtitle: "Main 02 · IE tools on a TFC anvil"
 	quest.5505D3607243EFED.title: "Engineer's Tools"
 	quest.553A74B39276CC74.quest_desc: [
-		"Per JEI, craft bellows from three rows: three lumber on top, three leather in the middle and three lumber on the bottom."
-		"Place it one block up beside a forge, firepit or blast furnace and right-click to blow air, briefly raising the maximum temperature. Blowing burns fuel faster."
-		"Copper smelting, bronze forging, crucible alloying and blast furnace steelmaking all need it. Submit 1 Bellows."
+		"Craft bellows from 6 lumber and 3 leather in the JEI pattern: three lumber on the top and bottom rows, three leather in the middle row."
+		"Place the bellows diagonally above and adjacent to a charcoal forge, firepit or blast furnace, facing it; right-click to blow air and temporarily raise the maximum temperature. Blowing uses fuel faster."
+		"Melting copper, forging bronze, crucible smelting and blast-furnace steel all need bellows. Submit one bellows."
 	]
-	quest.553A74B39276CC74.quest_subtitle: "Blow air into forges and blast furnaces"
+	quest.553A74B39276CC74.quest_subtitle: "Blow air into forges and furnaces"
 	quest.553A74B39276CC74.title: "Bellows"
 	quest.5582F0F677E62C74.quest_desc: [
 		"Burnt logs craft into 4 burnt planks like normal logs, then into stairs, slabs, fences, doors and trapdoors."
@@ -1096,6 +1768,12 @@
 	]
 	quest.5582F0F677E62C74.quest_subtitle: "Turn fire debris into building materials"
 	quest.5582F0F677E62C74.title: "Burnt Wood Building Set and TFC Burnt Lumber"
+	quest.5592F9D4A558E5E8.quest_desc: [
+		"Heat Otherstone in a TFC firepit, charcoal forge or other heat source to about 300°C to get Burnt Otherstone; Otherrock works the same way."
+		"Burnt Otherstone is the base ingredient for white chalk and a common material for later alchemy and rituals."
+	]
+	quest.5592F9D4A558E5E8.quest_subtitle: "TFC Heating"
+	quest.5592F9D4A558E5E8.title: "Burnt Otherstone and Otherrock"
 	quest.55DA2E50C8378F53.quest_desc: [
 		"TFC More Coal adds anthracite, charcoal briquettes, coal briquettes and more; check JEI for burn values and recipes."
 		"Each extra blast furnace chimney layer needs 8 reinforced fire bricks and holds 4 more ore items, up to 5 layers. Keep fuel supplied so the furnace does not stall."
@@ -1108,7 +1786,7 @@
 		"It works steel tools, armor and sheets and welds black steel (Tier V) double ingots; all late-game tools start on this anvil."
 		"Submit 1 Steel Anvil."
 	]
-	quest.55EF2A1AABB14ABC.quest_subtitle: "The gate to black steel and late-game tools"
+	quest.55EF2A1AABB14ABC.quest_subtitle: "Main 16 · The gate to black steel and late-game tools"
 	quest.55EF2A1AABB14ABC.title: "Steel Anvil (Tier IV)"
 	quest.563C45D67A47E6E5.quest_desc: [
 		"Cogwheels and large cogwheels are made from shafts and planks. Adjacent gears drive each other; a large gear turning a small one increases speed, while the reverse lowers speed and raises torque."
@@ -1142,7 +1820,7 @@
 		"The LV coil is the core of dynamos, connectors and much electrical equipment. This pack moves it to the Create mechanical crafter: 8 copper wire coils around 1 iron ingot (TFC wrought iron works) in a 3×3 ring make 1 LV coil."
 		"Craft copper wire coils from copper wire and sticks, gather eight and craft the coil. Submit 1 LV Coil before making the kinetic dynamo."
 	]
-	quest.598A22EC09626DF0.quest_subtitle: "First electricity"
+	quest.598A22EC09626DF0.quest_subtitle: "Main 06 · First electricity"
 	quest.598A22EC09626DF0.title: "Low Voltage Coil"
 	quest.5A22DE6FB20589AD.quest_desc: [
 		"Wrought iron can be automated as well. Smelt raw blooms in a TFC bloomery first, then set up a loop with a mechanical press and belts."
@@ -1156,7 +1834,7 @@
 		"Andesite casings are the basic casing for Create machines and many kinetic components. Once you have a deployer, this wrapping step can be automated."
 		"Craft one by hand for now; the shafts and stress step will need it right away."
 	]
-	quest.5A954EDC3D3F8588.quest_subtitle: "Wrap a stripped log"
+	quest.5A954EDC3D3F8588.quest_subtitle: "Main 04 · Wrap a stripped log"
 	quest.5A954EDC3D3F8588.title: "Andesite Casing"
 	quest.5B44B4209513C403.quest_desc: [
 		"Chisel two raw rock blocks of the same type into 16 flagstones; use smooth sandstone for sandstone flagstones. Each rock type has its own look, so match your architecture."
@@ -1172,12 +1850,12 @@
 	quest.5B5D973ED4D1951A.quest_subtitle: "Automate TFC processing with IE power"
 	quest.5B5D973ED4D1951A.title: "Advanced TFC Tech Overview"
 	quest.5B80FC2D2F3AFA2A.quest_desc: [
-		"Pick up a few sticks and craft a firestarter from two of them. Find at least two rocks of the same type, right-click to open knapping and follow the JEI patterns for a stone knife and axe, then attach them to sticks. A knife cuts grass for straw; an axe fells trees for logs."
-		"Drop one log, three sticks and optional kindling on the same block, then right-click it with the firestarter to light your first firepit. It cooks food and turns sticks into torches."
-		"Stay by the fire or in a simple shelter at night, and do not pick fights with large animals empty-handed. Detailed stone and pottery steps come next in the main line."
+		"Prepare 1 log, 3 sticks and optional kindling (straw, paper, leaves, pinecones and similar, up to 5 items, each adding 10% ignition chance). Drop them on the same block, then hold right-click that block with a firestarter until a firepit forms."
+		"Right-click the firepit: 4 fuel slots on the left (the bottom fuel burns first) and item slots on the right for cooking or heating. Heating a stick to 60°C yields 2 torches; raw meat cooks and dough bakes. Right-click with a shovel to extinguish it."
+		"A firepit gives light and heat but can ignite nearby flammable blocks. Do not build it against thatch, wooden houses or forest. Light your first firepit to complete this quest."
 	]
 	quest.5B80FC2D2F3AFA2A.quest_subtitle: "Survive the first night"
-	quest.5B80FC2D2F3AFA2A.title: "First Hour: Stone Knife, Sticks and Fire"
+	quest.5B80FC2D2F3AFA2A.title: "Your First Firepit"
 	quest.5BFB198174FF757F.quest_desc: [
 		"Create: Connected makes transmission layouts more flexible. The brass gearbox uses cogwheels and a rotation speed controller; it is still a six-sided node and can convert to a vertical form. Six-way and parallel gearboxes allow more direction combinations."
 		"The cross connector combines a gearbox and shafts for clean junctions. Right-click faces with a wrench to adjust connections, and hold W in JEI for Ponder scenes."
@@ -1210,14 +1888,14 @@
 		"Keep the two tiers straight: TFC sheets are 2 ingots / 200 mB for TFC recipes, while Create and IE use 1-ingot / 100 mB standard plates. Cut this TFC sheet with IE wirecutters into 2 standard iron plates, or press 1 wrought iron ingot into 1 plate with Create or the IE metal press."
 		"Submit 1 TFC Wrought Iron Sheet."
 	]
-	quest.5F1D7876F8CE1987.quest_subtitle: "TFC sheets are not standard plates"
+	quest.5F1D7876F8CE1987.quest_subtitle: "Main 08 · TFC sheets are not standard plates"
 	quest.5F1D7876F8CE1987.title: "Wrought Iron Sheet (TFC 200 mB)"
 	quest.5FAEBB232D023DCE.quest_desc: [
 		"Fire clay is required for high-temperature equipment. Heating kaolin clay has about a 20% chance to yield kaolinite powder, while graphite ore is ground in a quern into graphite powder."
 		"Combine 4 kaolinite powder, 4 graphite powder and 1 clay ball per JEI to make one fire clay. It makes crucibles, fire bricks and fire ingot molds; ordinary clay will not do."
 		"Submit 1 Fire Clay."
 	]
-	quest.5FAEBB232D023DCE.quest_subtitle: "Kaolin and graphite"
+	quest.5FAEBB232D023DCE.quest_subtitle: "Main 09 · Kaolin and graphite"
 	quest.5FAEBB232D023DCE.title: "Fire Clay"
 	quest.5FBA7962BE7A010C.quest_desc: [
 		"Create: Cold Sweat connects Create blocks and fluids to temperature: default water is 0 and lava is 8, configurable in the mod config."
@@ -1266,7 +1944,7 @@
 		"It works copper tool heads and sheets and welds copper-alloy (Tier II) double ingots. Place it in your workshop with a heat source, water and storage nearby; higher-tier anvils use the same layout."
 		"Submit 1 Copper Anvil before forging real copper tools on it."
 	]
-	quest.61DED62A69444B63.quest_subtitle: "Seven copper double ingots"
+	quest.61DED62A69444B63.quest_subtitle: "Main 12 · Seven copper double ingots"
 	quest.61DED62A69444B63.title: "Copper Anvil and Smithing"
 	quest.62D9018AB5E6B2EF.quest_desc: [
 		"Engineer’s goggles show stress, speed and working state on Create machines and kinetic parts, making them the most useful tool for debugging a line."
@@ -1294,14 +1972,16 @@
 		"For 100 mB standard steel plates, cut this TFC sheet with engineer’s wirecutters into two plates, or press one steel ingot into one standard plate with a Create press or IE metal press."
 		"Submit 1 TFC Steel Sheet; the steel plate quest in Chapter 4 needs it next."
 	]
-	quest.63A6450D9EEC3C9D.quest_subtitle: "Feedstock for standard steel plates"
+	quest.63A6450D9EEC3C9D.quest_subtitle: "Main 17 · Feedstock for standard steel plates"
 	quest.63A6450D9EEC3C9D.title: "Steel Sheet (TFC 200 mB)"
 	quest.646A0A4A3A61FED3.quest_desc: [
-		"Welcome to TFC: Expedition. This is a hardcore survival pack built around TerraFirmaCraft; the quest book gives you the route while the in-game TFC Field Guide explains the details."
-		"For any unknown item, press the JEI key to check recipes, uses and sources. Create items also have 3D Ponder tutorials when you hold the Ponder key in JEI. The main route is split into four chapters: Arrival in TFC takes you from stones and sticks to copper, Primitive Startup runs from copper alloys to red and blue steel, Gears in Motion introduces Create, and The Age of Electricity leads into Immersive Engineering. Occultism and selected farming and preservation quests are woven through these chapters, while the remaining Life and Add-on chapters are optional."
-		"Stay near spawn at first: death drops your items and resets nutrition. The first advancement unlocks automatically on joining, and you can move on once you have read this."
+		"Follow Main numbers. If you are thirsty or cold, open the temperature gear above the start. Diamond exercises are optional."
+		"This is the main questline of TFC: Expedition. The pack is still under development and may contain breaking changes; back up worlds you care about."
+		"Mark fresh water, light a fire and fire a vessel. Then collect copper and cast your first tool. Keep one ore sample for your final display."
+		"Start with the Read This First chapter: learn the HUD, JEI, the map and the TFC Field Guide. Then follow the early chain step by step: pick up stones, knap a stone knife, cut straw, build a thatch bed and a firepit, then move on to pottery and copper."
+		"Every new step lists what to prepare, how to do it and what to submit. When stuck, read the quest text, press R in JEI, and press K to reopen this book."
 	]
-	quest.646A0A4A3A61FED3.quest_subtitle: "Read these four points first"
+	quest.646A0A4A3A61FED3.quest_subtitle: "Main 01 · Survive first, then thrive"
 	quest.646A0A4A3A61FED3.title: "Welcome to TFC: Expedition"
 	quest.64987D63E7AE7578.quest_desc: [
 		"Mix milk and vinegar in a barrel at about 9:1 and seal for about twelve hours to curdle."
@@ -1316,14 +1996,14 @@
 		"Your first copper ingot marks the start of the Copper Age. Submit 1 Copper Ingot."
 		"After producing your first copper ingot, you can choose either a Mule Spawn Egg or a Horse Spawn Egg as a reward."
 	]
-	quest.64D6A49A1AD207DE.quest_subtitle: "Your first metal ingot"
+	quest.64D6A49A1AD207DE.quest_subtitle: "Main 09 · Your first metal ingot"
 	quest.64D6A49A1AD207DE.title: "Copper Age"
 	quest.65A2FF791FD3945D.quest_desc: [
-		"The mechanical press is your first heavy Create machine. Its recipe is deliberately gated behind TFC steel: it needs a shaft, an andesite casing and a TFC steel double ingot."
+		"Offer a steel double ingot, shaft, seal and Dream Fruit in separate bowls in the Workshop Circle. Place a spare andesite casing in the golden bowl last. Wait 15 seconds. Leave the four outer casings for the dynamo."
 		"Weld two heated steel ingots on a wrought iron anvil to make the double ingot, as covered in the Steel Double Ingot quest. Feed rotation into the press and it can press materials."
 		"With deployers and belts the press runs sequenced assembly: two ingots of a metal become a TFC sheet after deploying and pressing three times, and two sheets become a double sheet at the same material cost as anvil work. Submit 1 Mechanical Press."
 	]
-	quest.65A2FF791FD3945D.quest_subtitle: "Automate metalworking"
+	quest.65A2FF791FD3945D.quest_subtitle: "Main 06 · Automate metalworking"
 	quest.65A2FF791FD3945D.title: "Mechanical Press"
 	quest.66AF755691EB3056.quest_desc: [
 		"FirmaLife HardCore detects greenhouses automatically without a climate station; enclose a room with thermal-resistance blocks."
@@ -1337,14 +2017,14 @@
 		"Light it with a firestarter or flint and steel. Once the temperature reaches the charcoal limit, keep pumping the bellows beside it. Melted ore becomes molten pig iron and drips into the crucible below; cast it in ingot molds from the crucible output slot and let it cool."
 		"Pig iron is brittle and mostly goes on to steelmaking. Submit 1 Pig Iron Ingot."
 	]
-	quest.66FB6172EBEFC077.quest_subtitle: "Iron ore, flux and charcoal"
+	quest.66FB6172EBEFC077.quest_subtitle: "Main 14 · Iron ore, flux and charcoal"
 	quest.66FB6172EBEFC077.title: "Smelt Pig Iron"
 	quest.671B9C0537690B83.quest_desc: [
-		"TFC food decays over time; hover an item to see its expiry date, nutrients and water value. Rotten food barely feeds you and can poison you or make you hungrier."
-		"There are five nutrient groups: fruit, vegetables, grain, protein and dairy. Missing any group for long lowers your max health, so eat a variety; stews and sandwiches combine several groups at once. Thirst drains faster when sprinting or in heat. Right-click fresh water to drink, never seawater, and carry a ceramic jug or leather flask once you can make one."
-		"Click complete after reading; farming, husbandry, basic cooking and food preservation are woven into the main chapters, while specialised cooking and preserving branches remain in the Life chapters."
+		"TFC food decays over time. Hover an item (hold Shift for details) to see shelf life, nutrition and hydration; rotten food barely feeds you and can poison or starve you."
+		"There are five nutrients: fruit, vegetable, grain, protein and dairy. Missing any one lowers your max health, so eat a variety; soups, stews and sandwiches cover several at once. Thirst drains faster when sprinting, hot or overburdened. Right-click clean fresh water to drink; never drink salt water, it worsens thirst."
+		"Carry water early: rivers and lakes are usually fresh, and a ceramic jug or leather flask lets you bring some. Click complete when done; farming, husbandry, cooking and preservation appear through the mainline, with dedicated branches in the Life chapters."
 	]
-	quest.671B9C0537690B83.quest_subtitle: "Five nutrient groups and thirst"
+	quest.671B9C0537690B83.quest_subtitle: "Five nutrients and thirst"
 	quest.671B9C0537690B83.title: "Food, Nutrition and Water"
 	quest.67DC888201490089.quest_desc: [
 		"The engineer’s workbench is where blueprints are used. Craft it from TFC materials per JEI, place it, and insert an engineering blueprint to browse and craft recipes by category."
@@ -1353,6 +2033,12 @@
 	]
 	quest.67DC888201490089.quest_subtitle: "How IE crafting works"
 	quest.67DC888201490089.title: "Blueprints and Workbench"
+	quest.68373C0EE3E58085.quest_desc: [
+		"Throw Demon's Dream Seeds on the ground near a replaceable block, then right-click with a TFC Firestarter (tfc:firestarter) to light Spirit Fire."
+		"Spirit Fire does not harm living beings. Drop items into it to convert or purify them, such as turning TFC rocks into Otherworld materials or purifying impure chalk."
+	]
+	quest.68373C0EE3E58085.quest_subtitle: "With a TFC Firestarter"
+	quest.68373C0EE3E58085.title: "Light the Spirit Fire"
 	quest.6849EB1CA6BE437E.quest_desc: [
 		"Mechanical arms move items on automation lines, take from and place into containers, or deploy blocks at a target position."
 		"Prepare 3 TFC brass sheets, an andesite alloy, a precision mechanism and a brass casing per JEI. Place the arm where it should work, feed it rotation and configure range and filters in its GUI."
@@ -1360,12 +2046,19 @@
 	]
 	quest.6849EB1CA6BE437E.quest_subtitle: "Automated logistics"
 	quest.6849EB1CA6BE437E.title: "Mechanical Arm"
+	quest.685555291DE4B98E.quest_desc: [
+		"After learning fire, thatch beds and a simple shelter, pick a long-term base site carefully. A good site saves hours of running:"
+		"1. Near a reliable fresh water source, ideally a long river or lake. 2. Near forest but with open flat land for farms and buildings. 3. Ideally calcareous sedimentary rock (dolomite, chalk, marble) or clay-rich ground, judged by loose rocks on the surface. 4. Average temperature 15–25°C is comfortable, 20–22°C best. 5. Fertile soil (mollisols/alfisols and similar) rather than poor sand, for farming."
+		"Check the Calendar and Climate tabs, and mark your base, water, ore and clay spots on JourneyMap. After placing torches, a bed and a chest as markers, click complete."
+	]
+	quest.685555291DE4B98E.quest_subtitle: "A good site speeds everything up"
+	quest.685555291DE4B98E.title: "Choose a Base Site"
 	quest.68809E1859BCA4EF.quest_desc: [
 		"On a bronze anvil (Tier II), weld two hot wrought iron ingots with flux into double ingots; you need seven."
 		"Craft a wrought iron anvil (Tier III) in the 3×3 ring. It works wrought iron tools and sheets, welds steel (Tier IV) double ingots, and forges TFC-IE engineer tool heads."
 		"Submit 1 Wrought Iron Anvil, then make wrought iron sheets and prepare for steel."
 	]
-	quest.68809E1859BCA4EF.quest_subtitle: "The next smithing tier"
+	quest.68809E1859BCA4EF.quest_subtitle: "Main 07 · The next smithing tier"
 	quest.68809E1859BCA4EF.title: "Wrought Iron Anvil (Tier III)"
 	quest.6896214F1815E511.quest_desc: [
 		"Prepare cooked meat and animal fat or tallow, or the meats listed in Kuba’s TFC Additions (check JEI)."
@@ -1477,8 +2170,15 @@
 		"Right-click two connectors with wire coils to string a wire between them; distance and elevation affect transmission loss."
 		"Submit 1 Copper Wire Coil."
 	]
-	quest.6F918D26A6B4C468.quest_subtitle: "LV coils and connectors"
+	quest.6F918D26A6B4C468.quest_subtitle: "Main 05 · LV coils and connectors"
 	quest.6F918D26A6B4C468.title: "Copper Wire Coil"
+	quest.70151E24C025338B.quest_desc: [
+		"Arrange 4 straw in a 2×2 crafting grid to press 1 thatch block (tfc:thatch); a thatch block can be broken back into 4 straw."
+		"Thatch is light and unaffected by gravity, but it has no collision box: you can walk through it, so it is not a solid wall. It is mainly used to fill roof frames, cover pit kilns, build thatch beds, and as cheap building material or fuel."
+		"Craft 2 thatch blocks from 8 straw and submit them; keep one for the bed in the next step."
+	]
+	quest.70151E24C025338B.quest_subtitle: "Straw... blocks?"
+	quest.70151E24C025338B.title: "Thatch Bales"
 	quest.70864552E491AA2E.quest_desc: [
 		"Farmer’s Delight organic compost enriches soil directly or can be composted per JEI; TFC’s nitrogen, phosphorus and potassium still affect yields, so apply compost, bone meal, wood ash or saltpeter as needed."
 		"Crop rotation and fallow fields matter too. Submit 1 Farmer’s Delight Organic Compost."
@@ -1486,12 +2186,12 @@
 	quest.70864552E491AA2E.quest_subtitle: "Farmer’s Delight composting"
 	quest.70864552E491AA2E.title: "Organic Compost and Soil Fertility"
 	quest.70AC00F0F7A33B5E.quest_desc: [
-		"Use a stone axe and shovel to gather wood and dirt, then build a small house with walls, a door and a roof. A roof keeps rain out and the inside stays warmer, while a firepit provides light and heat."
-		"Cut grass with a stone knife for straw and craft thatch blocks from four straw. Place two thatch blocks side by side and right-click them with a large raw hide to make a thatch bed that sets spawn, though you cannot sleep in it. Heat sticks in a firepit for torches; they burn out and can be relit. A real bed needs cloth and comes after the woodwork, textile and sewing quests."
-		"Click complete once the shelter is built and lit, and stay indoors at night."
+		"Use a stone axe and shovel to gather wood, stone and dirt, then build a small house with walls on at least three sides, a roof and a door or doorway. A roof stops rain and keeps the interior warmer; a firepit adds light and heat. Cheapest early materials are thatch (roof filler only, no collision), mud bricks and wattle and daub; clay and peat blocks work in a pinch."
+		"Inside, place a firepit or torches, a thatch bed and a chest: the thatch bed sets spawn, torches light the room and reduce mob spawning, and chests store supplies. Keep food in ceramic vessels for long storage because chests attract rats."
+		"When your house, light and spawn point are ready, click complete and avoid wandering at night."
 	]
-	quest.70AC00F0F7A33B5E.quest_subtitle: "Build a windproof home first"
-	quest.70AC00F0F7A33B5E.title: "Shelter, Light and Sleep"
+	quest.70AC00F0F7A33B5E.quest_subtitle: "A windproof home first"
+	quest.70AC00F0F7A33B5E.title: "Shelter and Lighting"
 	quest.7192FB718A918705.quest_desc: [
 		"Firmalife adds red and white grapes; grow them on trellises made from posts and jute fiber and harvest when ripe."
 		"Stomp grapes in a stomping barrel for juice, bottle it and add a cork. Age bottles in a cellar; flavor varies with origin and climate. Open with a knife to drink."
@@ -1525,22 +2225,23 @@
 		"A blast furnace needs a tuyere in the top-right slot to reach steelmaking temperatures; tuyeres wear out over time. In parallel, craft reinforced fire bricks from fire brick blocks plus wrought iron or steel sheets; each chimney layer needs eight."
 		"Submit 1 Wrought Iron Tuyere to prepare for the blast furnace."
 	]
-	quest.7396CB900846B584.quest_subtitle: "The throat of the blast furnace"
+	quest.7396CB900846B584.quest_subtitle: "Main 12 · The throat of the blast furnace"
 	quest.7396CB900846B584.title: "Tuyere and Reinforced Fire Bricks"
 	quest.744E11D97FC8C487.quest_desc: [
+		"Handoff: make engineering tools with precision mechanisms and use mechanical crafters from the brass casing branch for parts and coils. Rail and flight practice can wait."
 		"Precision mechanisms unlock the mid and late Create game, gating advanced machines and mechanical arms. This pack starts from a standard brass plate and runs two loops of sequenced assembly."
 		"Build a looped belt line with deployers and a press. The transitional item is deployed with a cogwheel, a large cogwheel, an iron nugget and a zinc nugget, then pressed once; two full loops produce the mechanism."
 		"Watch machine facing, filters and stress supply; any missing part stalls the whole loop. Submit 1 Precision Mechanism before moving on to arms and advanced machines."
 	]
-	quest.744E11D97FC8C487.quest_subtitle: "The key to automation"
+	quest.744E11D97FC8C487.quest_subtitle: "Main 10 · The key to automation"
 	quest.744E11D97FC8C487.title: "Precision Mechanism"
 	quest.746D8636403987AE.quest_desc: [
-		"Cows, bears, sheep and similar animals drop raw hides in large, medium and small sizes. Seal a hide in a barrel of limewater for at least six in-game hours."
-		"Take out the soaked hide, place it on the side of a log and right-click each part with a knife to scrape off the leftovers; break the finished hide to pick it up."
-		"Seal the scraped hide in a barrel of clean water for six hours to get a prepared hide. Obtain any scraped hide to finish this quest."
+		"Hunting cows, bears, sheep, alpacas and similar animals yields raw hides in small, medium and large sizes. Seal a raw hide in a barrel of limewater for at least 8 game hours."
+		"Place the soaked hide on the side of a log and right-click each section with a knife to scrape off leftovers. Break the fully scraped hide to collect scraped hide (tfc:scraped_hide)."
+		"Then seal scraped hide in a barrel of fresh water for at least 8 hours to make prepared hide. Obtain any scraped hide to complete this advancement task."
 	]
-	quest.746D8636403987AE.quest_subtitle: "Barrels, limewater and a knife"
-	quest.746D8636403987AE.title: "Hides: Soaking and Scraping"
+	quest.746D8636403987AE.quest_subtitle: "Barrel, limewater and knife"
+	quest.746D8636403987AE.title: "Hides: Soak and Scrape"
 	quest.7499AF96017A1D1C.quest_desc: [
 		"Prepare an empty jar with lid, then combine meat, salt and the jar into a salted meat jar per JEI."
 		"Sterilize the jar in a Firmalife canner, a pot, or the JEI sterilization process for long-term storage."
@@ -1596,12 +2297,19 @@
 	]
 	quest.78AC8621C52ED24B.quest_subtitle: "Put a real roof on your house"
 	quest.78AC8621C52ED24B.title: "Roof Frames and Roof Tiles"
-	quest.79A0101B6305BF46.quest_desc: [
-		"Five clay make an unfired small vessel; shape ingot molds, a jug or a pot at the same time and fire them together in a pit kiln. The fired vessel has four slots and holds ore that melts when heated."
-		"Put a filled vessel in a pit kiln or charcoal forge until the ore melts, then right-click the vessel to open the casting screen and pour metal into molds."
-		"The small vessel is the core metal container before the Bronze Age. Submit 1 Small Vessel."
+	quest.792C20E69558D312.quest_desc: [
+		"Knap a stone shovel head and combine it with a stick. The shovel digs dirt, grass, sand and gravel quickly, and right-clicking grass or dirt makes a dirt path."
+		"You will need it for clay, foundations and flattening your base. Digging grass blocks with a shovel also collects the grass block itself."
+		"Obtain any stone shovel."
 	]
-	quest.79A0101B6305BF46.quest_subtitle: "You need a container before you can smelt copper"
+	quest.792C20E69558D312.quest_subtitle: "Dig soil and lay paths"
+	quest.792C20E69558D312.title: "Stone Shovel"
+	quest.79A0101B6305BF46.quest_desc: [
+		"Five clay balls shape an unfired small vessel (tfc:ceramic/unfired_vessel); shape ingot molds, jugs, pots, bowls and tool molds alongside it and fire them in the pit kiln."
+		"A fired small vessel has 4 slots for ore or metal and can be heated in a pit kiln, charcoal forge, firepit or near a crucible. Once ore melts, right-click the vessel to open the casting screen and pour metal into a fired mold."
+		"The small vessel is the core metal container before the Copper Age. Submit one fired vessel."
+	]
+	quest.79A0101B6305BF46.quest_subtitle: "Main 07 · A container before copper"
 	quest.79A0101B6305BF46.title: "Small Vessel and Molds"
 	quest.7AD4C7069005A013.quest_desc: [
 		"The thresher turns crops into grain and straw. Build the multiblock per the mod guide and right-click the light engineering block in the middle layer opposite the steel sheetmetal with an engineer’s hammer to form it."
@@ -1638,12 +2346,19 @@
 	]
 	quest.7BD0AA24B5AA0D9A.quest_subtitle: "Cure the clay oven into a brick oven"
 	quest.7BD0AA24B5AA0D9A.title: "Firmalife Brick Oven"
+	quest.7BF560D97A8B1EF0.quest_desc: [
+		"TFC: Expedition is in development; future versions may change recipes, quests, worldgen or mod configuration, and old worlds may not be fully compatible. Back up worlds regularly before long playthroughs."
+		"Quest progress is stored per team; all rewards are personal and are not shared with teammates. If the quest book does not refresh, press K to reopen it or run /ftbquests reload with permission."
+		"When stuck on a quest or suspect a bug, note the quest ID, steps taken, logs and screenshots and report them. Click complete after reading."
+	]
+	quest.7BF560D97A8B1EF0.quest_subtitle: "Back up often during development"
+	quest.7BF560D97A8B1EF0.title: "Progress and World Backup"
 	quest.7C187EABBB4A94A8.quest_desc: [
 		"Knap fire clay into unfired fire bricks (3 per pattern) and fire them at 1399°C in a pit kiln or charcoal forge to get fire bricks."
 		"Combine fire bricks with mortar per JEI into fire brick blocks, 4 at a time. A fire brick block plus a wrought iron or steel sheet makes a reinforced fire brick for the blast furnace chimney."
 		"Submit 1 Fire Bricks block; crucible and tuyere come next."
 	]
-	quest.7C187EABBB4A94A8.quest_subtitle: "The blast furnace chimney lining"
+	quest.7C187EABBB4A94A8.quest_subtitle: "Main 10 · The blast furnace chimney lining"
 	quest.7C187EABBB4A94A8.title: "Fire Bricks and Reinforced Fire Bricks"
 	quest.7C5B1177C0BEA64C.quest_desc: [
 		"Sneak-right-click the ground with a log to place a log pile on a solid block; keep adding logs until it is full, leave space around and stay clear of buildings and forests."
@@ -1659,6 +2374,13 @@
 	]
 	quest.7D27E9DBDAA14AFF.quest_subtitle: "Change your base temperature"
 	quest.7D27E9DBDAA14AFF.title: "Boilers and Iceboxes"
+	quest.7D5200DC653EC8AE.quest_desc: [
+		"No otherworld tree? Combine lime, kaolinite powder and burnt otherstone for two impure white chalks. Leave one impure for purple chalk in Chapter 5."
+		"Drop Otherworld logs into Spirit Fire to get Otherworld Ashes. Arrange 3 Burnt Otherstone and 3 Otherworld Ashes in a 2x3 pattern to craft Impure White Chalk, then purify it in Spirit Fire to get White Chalk."
+		"White Chalk is used to draw the most basic Foliot pentacle and is the key to your first ritual."
+	]
+	quest.7D5200DC653EC8AE.quest_subtitle: "The First Stroke of the Ritual"
+	quest.7D5200DC653EC8AE.title: "White Chalk"
 	quest.7D5FB2F508507158.quest_desc: [
 		"Electron tubes are key parts for deployers, mechanical crafters and brass-tier machines. This pack keeps the TFC-style recipe: polished rose quartz plus 1 TFC wrought iron sheet (200 mB)."
 		"Make rose quartz from quartz and redstone per JEI, then polish it with TFC sandpaper or Create sandpaper polishing."
@@ -1688,70 +2410,11 @@
 	quest.7EC4EC69FBE99895.quest_subtitle: "Build your first train"
 	quest.7EC4EC69FBE99895.title: "Tracks, Railway Casing and Stations"
 	quest.7F07EF37C1926464.quest_desc: [
-		"Coke bricks are the base of the IE coke oven. This pack uses TFC materials: 4 TFC mortar, 4 TFC fire bricks and 1 standard brass plate yield 3 coke bricks."
+		"Coke bricks are the base of the IE coke oven. This pack uses TFC materials: 1 Spirit Mortar, 3 TFC mortar, 4 TFC fire bricks and 1 standard brass plate yield 3 coke bricks."
 		"Once you have 27 coke bricks, build a 3×3×3 cube and right-click the center of any face with an engineer’s hammer to form a coke oven."
 		"The oven turns coal into coal coke and produces creosote oil, covered in the next quest. Submit 1 Coke Brick for now."
 	]
 	quest.7F07EF37C1926464.quest_subtitle: "Your first coke oven"
 	quest.7F07EF37C1926464.title: "Coke Bricks and Coal Coke"
-	quest.2E6B1307B15F3F89.title: "The Otherworld Dream: Sacred Datura"
-	quest.2E6B1307B15F3F89.quest_subtitle: "Demon's Dream Seeds"
-	quest.2E6B1307B15F3F89.quest_desc: [
-		"TFC has its own Otherworld herb: wild Sacred Datura (tfc:plant/sacred_datura)."
-		"Break a wild Sacred Datura with any TFC sharp tool (#tfc:tools/sharp, such as a TFC knife) or shears; it now drops 2 plantable Demon's Dream Seeds (tfce:datura_seeds) and no longer drops Sacred Datura itself. Plant the seeds on TFC farmland and they mature in about 2 game days, yielding Demon's Dream Fruit (tfce:datura) and more seeds. The seeds can craft the Dictionary of Spirits, or 9 of them can craft Demon's Dream Essence to be purified in Spirit Fire into Otherworld Essence for the Third Eye."
-	]
-	quest.68373C0EE3E58085.title: "Light the Spirit Fire"
-	quest.68373C0EE3E58085.quest_subtitle: "With a TFC Firestarter"
-	quest.68373C0EE3E58085.quest_desc: [
-		"Throw Demon's Dream Seeds on the ground near a replaceable block, then right-click with a TFC Firestarter (tfc:firestarter) to light Spirit Fire."
-		"Spirit Fire does not harm living beings. Drop items into it to convert or purify them, such as turning TFC rocks into Otherworld materials or purifying impure chalk."
-	]
-	quest.2D2668508B67D094.title: "Otherstone and Otherrock"
-	quest.2D2668508B67D094.quest_subtitle: "Transmute TFC Rocks"
-	quest.2D2668508B67D094.quest_desc: [
-		"Throw TFC Raw Andesite (tfc:rock/raw/andesite) into Spirit Fire to get Otherstone; throw TFC Raw Diorite (tfc:rock/raw/diorite) to get Otherrock. Vanilla andesite/diorite do not exist in TFC; this is the replacement route."
-		"Otherstone is the base for sacrificial bowls, white chalk and Otherworld building blocks; Otherrock can substitute in some recipes. Dropping a clay block (minecraft:clay) into Spirit Fire also converts it into TFC Kaolin Clay (tfc:kaolin_clay)."
-	]
-	quest.440C2D90BC1C80C5.title: "Third Eye: Otherworld Essence"
-	quest.440C2D90BC1C80C5.quest_subtitle: "See the Otherworld"
-	quest.440C2D90BC1C80C5.quest_desc: [
-		"Fill a 3x3 crafting grid with 9 Demon's Dream Seeds (or fruit) to craft Demon's Dream Essence; drop it into Spirit Fire to purify it into Otherworld Essence without negative effects."
-		"Drink Otherworld Essence to gain the Third Eye, allowing you to see and harvest Otherworld trees, Otherstone and other Otherworld materials, and safely look for underground Otherworld groves."
-	]
-	quest.5592F9D4A558E5E8.title: "Burnt Otherstone and Otherrock"
-	quest.5592F9D4A558E5E8.quest_subtitle: "TFC Heating"
-	quest.5592F9D4A558E5E8.quest_desc: [
-		"Heat Otherstone in a TFC firepit, charcoal forge or other heat source to about 300°C to get Burnt Otherstone; Otherrock works the same way."
-		"Burnt Otherstone is the base ingredient for white chalk and a common material for later alchemy and rituals."
-	]
-	quest.158B3CD6AD2E339A.title: "Otherworld Sapling and Logs"
-	quest.158B3CD6AD2E339A.quest_subtitle: "Starting from a TFC Oak"
-	quest.158B3CD6AD2E339A.quest_desc: [
-		"Throw a TFC Oak Sapling (tfc:wood/sapling/oak) into Spirit Fire to get an Unstable Otherworld Sapling. Plant it on TFC dirt or grass; it grows into an oak-looking tree."
-		"You must harvest Otherworld logs and leaves under the Third Eye effect. Burning Otherworld logs in Spirit Fire yields Otherworld Ashes for white chalk. You can also search for natural underground Otherworld groves with a Divination Rod."
-	]
-	quest.7D5200DC653EC8AE.title: "White Chalk"
-	quest.7D5200DC653EC8AE.quest_subtitle: "The First Stroke of the Ritual"
-	quest.7D5200DC653EC8AE.quest_desc: [
-		"Drop Otherworld logs into Spirit Fire to get Otherworld Ashes. Arrange 3 Burnt Otherstone and 3 Otherworld Ashes in a 2x3 pattern to craft Impure White Chalk, then purify it in Spirit Fire to get White Chalk."
-		"White Chalk is used to draw the most basic Foliot pentacle and is the key to your first ritual."
-	]
-	quest.50DA20D06EBA8913.title: "Divination Rod"
-	quest.50DA20D06EBA8913.quest_subtitle: "Find Underground Otherworld Groves"
-	quest.50DA20D06EBA8913.quest_desc: [
-		"Craft a Divination Rod from gold ingots, TFC lenses and a Spirit Attuned Gem; the gem is made from a TFC diamond in Spirit Fire."
-		"Shift-right-click TFC Raw Andesite/Diorite to attune to Otherstone/Otherrock; shift-right-click TFC logs, stripped logs or leaves to attune to Otherworld logs/leaves. Then hold right-click to scan for the nearest matching Otherworld block."
-	]
-	quest.0A443D3E05577DB7.title: "Dictionary of Spirits and Bound Book"
-	quest.0A443D3E05577DB7.quest_subtitle: "Write a Spirit Name"
-	quest.0A443D3E05577DB7.quest_desc: [
-		"Combine Demon's Dream Seeds with any book to craft the Dictionary of Spirits. It is the guide for the Occultism line and is reused in later rituals."
-		"Purify black dye into Purified Ink, a feather into an Awakened Feather and a book into a Taboo Book in Spirit Fire; add blue dye to craft a Book of Binding (Foliot). Combine it shapelessly with the Dictionary of Spirits to get a Bound Book of Binding (Foliot)."
-	]
-	quest.2EE2760FCE210DD5.title: "First Pact: Foliot"
-	quest.2EE2760FCE210DD5.quest_subtitle: "Summon Your First Spirit with White Chalk"
-	quest.2EE2760FCE210DD5.quest_desc: [
-		"Follow the Summon Foliot pattern in the Dictionary of Spirits: draw the pentacle with white chalk, place candles and sacrificial bowls, with a Golden Sacrificial Bowl in the center."
-		"Put your Bound Book of Binding (Foliot) into the central bowl to activate the ritual, and place one TFC wrought iron ingot, one gold ingot, one copper ingot and one silver ingot (c:ingots/iron, gold, copper, silver) on the surrounding bowls. Choose the Foliot Crusher job and submit this quest to officially begin your Occultism journey."
-	]
+	reward_table.FFFFFFFFFFFFFFFF.title: "Internal"
 }

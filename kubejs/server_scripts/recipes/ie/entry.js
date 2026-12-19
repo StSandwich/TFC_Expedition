@@ -18,12 +18,13 @@ ServerEvents.recipes(event => {
     p: 'create:precision_mechanism'
   }).id('tfce:crafting/ie_hammer')
 
-  // 焦炉砖：TFC 砂浆 + 耐火砖 + 标准黄铜板 create:brass_sheet（3 个/次）
+  // 焦炉砖：灵火灰浆 + TFC 砂浆 + 耐火砖 + 标准黄铜板 create:brass_sheet（3 个/次）
   shaped('3x immersiveengineering:cokebrick', [
-    'csc',
+    'bsc',
     'sms',
     'csc'
   ], {
+    b: 'tfce:spirit_mortar',
     c: 'tfc:mortar',
     s: 'tfc:ceramic/fire_brick',
     m: 'create:brass_sheet'
@@ -69,7 +70,7 @@ ServerEvents.recipes(event => {
     p: 'create:precision_mechanism'
   }).id('tfce:mechanical_crafting/light_engineering')
 
-  // 重型工程块：钢板金属 + 钢组件 + 2 琥珀金锭 + 精密构件（5 个/次）
+  // 重型工程块：钢板金属 + 钢组件 + 2 琥珀金锭 + 谐振机芯（5 个/次）
   mechanical_crafting('5x immersiveengineering:heavy_engineering', [
     ' clc ',
     'laral',
@@ -78,17 +79,8 @@ ServerEvents.recipes(event => {
     c: '#c:sheetmetals/steel',
     l: 'immersiveengineering:component_steel',
     a: '#c:ingots/electrum',
-    r: 'create:precision_mechanism'
+    r: 'tfce:resonant_core'
   }).id('tfce:mechanical_crafting/heavy_engineering')
 
-  // 发电机：需要 Create 黄铜机壳（第一台 IE 发电设备的明确门槛）
-  shaped('immersiveengineering:dynamo', [
-    'rcr',
-    'ili'
-  ], {
-    r: '#c:dusts/redstone',
-    c: 'create:brass_casing',
-    i: '#c:ingots/iron',
-    l: 'immersiveengineering:coil_lv'
-  }).id('tfce:crafting/dynamo')
+  // 动能发电机已迁至 data/tfce/recipe/ritual/dynamo.json。
 })

@@ -1,0 +1,369 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tfce_stars"
+	group: "15642836F275E029"
+	icon: { id: "planetary_expansion:warp_drive" }
+	id: "7FCE700000000000"
+	order_index: 7
+	quest_links: [
+		{ id: "7FCC700000000001", linked_quest: "7FCE400000000080", x: 14d, y: -2d, shape: "gear", hide_dependency_lines: true }
+		{ id: "7FCC700000000002", linked_quest: "7FCE600000000140", x: -2d, y: 0d, shape: "gear", hide_dependency_lines: true }
+		{ id: "7FCC700000000003", linked_quest: "7FCE500000000100", x: 12d, y: 4d, shape: "gear", hide_dependency_lines: true }
+	]
+	quests: [
+		{
+			dependencies: ["7FCE600000000140"]
+			icon: { id: "planetary_expansion:warp_drive" }
+			id: "7FCE700000000010"
+			rewards: [{
+				id: "7FCE700000000012"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "7FCE700000000011"
+				item: { count: 1, id: "planetary_expansion:warp_drive" }
+				type: "item"
+			}]
+			x: 0d
+			y: 0d
+		}
+		{
+			dependencies: ["7FCE700000000010"]
+			icon: { id: "planetary_expansion:meteorite_fragment" }
+			id: "7FCE700000000020"
+			rewards: [{
+				id: "7FCE700000000022"
+				team_reward: false
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "7FCE700000000021"
+				dimension: "planetary_expansion:mars"
+				type: "dimension"
+			}]
+			x: 2d
+			y: -4d
+		}
+		{
+			dependencies: ["7FCE700000000020"]
+			icon: { id: "planetary_expansion:meteorite_fragment" }
+			id: "7FCE700000000030"
+			rewards: [{
+				id: "7FCE700000000032"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7FCE700000000031"
+				item: { count: 1, id: "planetary_expansion:meteorite_fragment" }
+				type: "item"
+			}]
+			x: 8d
+			y: -4d
+		}
+		{
+			dependencies: ["7FCE700000000010"]
+			icon: { id: "planetary_expansion:venusian_sulfur" }
+			id: "7FCE700000000040"
+			rewards: [{
+				id: "7FCE700000000042"
+				team_reward: false
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "7FCE700000000041"
+				dimension: "planetary_expansion:venus"
+				type: "dimension"
+			}]
+			x: 4d
+			y: -2d
+		}
+		{
+			dependencies: ["7FCE700000000040"]
+			icon: { id: "planetary_expansion:venusian_sulfur" }
+			id: "7FCE700000000050"
+			rewards: [{
+				id: "7FCE700000000052"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7FCE700000000051"
+				item: { count: 1, id: "planetary_expansion:venusian_sulfur" }
+				type: "item"
+			}]
+			x: 6d
+			y: -2d
+		}
+		{
+			dependencies: ["7FCE700000000010"]
+			icon: { id: "planetary_expansion:cryo_crystal" }
+			id: "7FCE700000000060"
+			rewards: [{
+				id: "7FCE700000000062"
+				team_reward: false
+				type: "xp"
+				xp: 100
+			}]
+			shape: "octagon"
+			size: 1.2d
+			tasks: [{
+				id: "7FCE700000000061"
+				dimension: "planetary_expansion:ice_world"
+				type: "dimension"
+			}]
+			x: 4d
+			y: 0d
+		}
+		{
+			dependencies: ["7FCE700000000060"]
+			icon: { id: "planetary_expansion:cryo_crystal" }
+			id: "7FCE700000000070"
+			rewards: [{
+				id: "7FCE700000000072"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			shape: "octagon"
+			size: 1.2d
+			tasks: [{
+				id: "7FCE700000000071"
+				item: { count: 1, id: "planetary_expansion:cryo_crystal" }
+				type: "item"
+			}]
+			x: 6d
+			y: 0d
+		}
+		{
+			dependencies: ["7FCE700000000010"]
+			icon: { id: "planetary_expansion:king_shell" }
+			id: "7FCE700000000080"
+			rewards: [{
+				id: "7FCE700000000082"
+				team_reward: false
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "7FCE700000000081"
+				dimension: "planetary_expansion:thalassa"
+				type: "dimension"
+			}]
+			x: 4d
+			y: 2d
+		}
+		{
+			dependencies: ["7FCE700000000080"]
+			icon: { id: "planetary_expansion:king_shell" }
+			id: "7FCE700000000090"
+			rewards: [{
+				id: "7FCE700000000092"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7FCE700000000091"
+				item: { count: 1, id: "planetary_expansion:king_shell" }
+				type: "item"
+			}]
+			x: 6d
+			y: 2d
+		}
+		{
+			dependencies: ["7FCE700000000010"]
+			icon: { id: "planetary_expansion:magma_core" }
+			id: "7FCE700000000100"
+			rewards: [{
+				id: "7FCE700000000102"
+				team_reward: false
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "7FCE700000000101"
+				dimension: "planetary_expansion:ignis"
+				type: "dimension"
+			}]
+			x: 2d
+			y: 4d
+		}
+		{
+			dependencies: ["7FCE700000000100"]
+			icon: { id: "planetary_expansion:magma_core" }
+			id: "7FCE700000000110"
+			rewards: [{
+				id: "7FCE700000000112"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7FCE700000000111"
+				item: { count: 1, id: "planetary_expansion:magma_core" }
+				type: "item"
+			}]
+			x: 8d
+			y: 4d
+		}
+		{
+			dependencies: ["7FCE700000000010"]
+			icon: { id: "planetary_expansion:methane_thruster_mount" }
+			id: "7FCE700000000120"
+			rewards: [{
+				id: "7FCE700000000122"
+				team_reward: false
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "7FCE700000000121"
+				dimension: "planetary_expansion:titan"
+				type: "dimension"
+			}]
+			x: 0d
+			y: 6d
+		}
+		{
+			dependencies: ["7FCE700000000120"]
+			icon: { id: "planetary_expansion:methane_thruster_mount" }
+			id: "7FCE700000000130"
+			rewards: [{
+				id: "7FCE700000000132"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7FCE700000000131"
+				item: { count: 1, id: "planetary_expansion:methane_thruster_mount" }
+				type: "item"
+			}]
+			x: 2d
+			y: 6d
+		}
+		{
+			dependencies: ["7FCE700000000030","7FCE700000000050","7FCE700000000070","7FCE700000000090","7FCE700000000110"]
+			icon: { id: "planetary_expansion:stellar_warp_core" }
+			id: "7FCE700000000140"
+			rewards: [{
+				id: "7FCE700000000142"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			shape: "octagon"
+			size: 1.2d
+			tasks: [{
+				id: "7FCE700000000141"
+				item: { count: 1, id: "planetary_expansion:stellar_warp_core" }
+				type: "item"
+			}]
+			x: 10d
+			y: 0d
+		}
+		{
+			dependencies: ["7FCE700000000140"]
+			icon: { id: "planetary_expansion:cerulean_crystal" }
+			id: "7FCE700000000150"
+			rewards: [{
+				id: "7FCE700000000152"
+				team_reward: false
+				type: "xp"
+				xp: 100
+			}]
+			shape: "octagon"
+			size: 1.2d
+			tasks: [{
+				id: "7FCE700000000151"
+				dimension: "planetary_expansion:cerulea"
+				type: "dimension"
+			}]
+			x: 12d
+			y: 0d
+		}
+		{
+			dependencies: ["7FCE700000000140"]
+			icon: { id: "planetary_expansion:fulgurite" }
+			id: "7FCE700000000160"
+			rewards: [{
+				id: "7FCE700000000162"
+				team_reward: false
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "7FCE700000000161"
+				dimension: "planetary_expansion:fulgor"
+				type: "dimension"
+			}]
+			x: 12d
+			y: 2d
+		}
+		{
+			dependencies: ["7FCE700000000150","7FCE700000000160"]
+			icon: { id: "tfce:star_seed" }
+			id: "7FCE700000000170"
+			rewards: [{
+				id: "7FCE700000000172"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7FCE700000000171"
+				item: { count: 1, id: "tfce:star_seed" }
+				type: "item"
+			}]
+			x: 14d
+			y: 2d
+		}
+		{
+			dependencies: ["7FCE700000000150"]
+			icon: { id: "create:track" }
+			id: "7FCE700000000180"
+			rewards: [{
+				id: "7FCE700000000182"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "7FCE700000000181"
+				type: "checkmark"
+			}]
+			x: 14d
+			y: 0d
+		}
+		{
+			dependencies: ["7FCE700000000150"]
+			icon: { id: "tfc:metal/ingot/wrought_iron" }
+			id: "7FCD000000000220"
+			rewards: [{
+				id: "7FCD000000000222"
+				team_reward: false
+				type: "xp"
+				xp: 20
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "7FCD000000000221"
+				type: "checkmark"
+			}]
+			x: 12d
+			y: -4d
+		}
+	]
+}

@@ -1,0 +1,78 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "immersiveengineering:treated_wood_horizontal"
+  },
+  "transitional_item": {
+    "id": "tfce:unfinished_rail"
+  },
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "tfce:unfinished_rail"
+        },
+        {
+          "tag": "c:rods/steel"
+        }
+      ],
+      "results": [
+        {
+          "id": "tfce:unfinished_rail"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "tfce:unfinished_rail"
+        },
+        {
+          "tag": "c:rods/steel"
+        }
+      ],
+      "results": [
+        {
+          "id": "tfce:unfinished_rail"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "tfce:unfinished_rail"
+        },
+        {
+          "item": "minecraft:iron_nugget"
+        }
+      ],
+      "results": [
+        {
+          "id": "tfce:unfinished_rail"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "tfce:unfinished_rail"
+        }
+      ],
+      "results": [
+        {
+          "id": "tfce:unfinished_rail"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "tfce:rail_bundle"
+    }
+  ],
+  "loops": 1
+}

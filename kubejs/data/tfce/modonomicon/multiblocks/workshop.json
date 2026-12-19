@@ -1,0 +1,57 @@
+{
+  "type": "modonomicon:dense",
+  "mapping": {
+    "0": {
+      "type": "modonomicon:tag",
+      "tag": "#occultism:center_sacrificial_bowl",
+      "display": "occultism:golden_sacrificial_bowl"
+    },
+    "W": {
+      "type": "modonomicon:tag",
+      "tag": "#occultism:foundation_glyphs_any",
+      "display": "occultism:chalk_glyph_white"
+    },
+    "1": {
+      "type": "modonomicon:tag",
+      "tag": "#minecraft:candles",
+      "display": "minecraft:candle"
+    },
+    "F": {
+      "type": "modonomicon:block",
+      "block": "tfc:fire_bricks"
+    },
+    "*": {
+      "type": "modonomicon:display",
+      "display": "occultism:otherstone"
+    },
+    "C": {
+      "type": "modonomicon:block",
+      "block": "create:andesite_casing"
+    },
+    "X": {
+      "type": "modonomicon:tag",
+      "tag": "#occultism:glyphs_purple",
+      "display": "occultism:chalk_glyph_purple"
+    }
+  },
+  "pattern": [
+    [
+      "F__C__F",
+      "_WWXWW_",
+      "_W1_1W_",
+      "CX_0_XC",
+      "_W1_1W_",
+      "_WWXWW_",
+      "F__C__F"
+    ],
+    [
+      "*******",
+      "*******",
+      "*******",
+      "*******",
+      "*******",
+      "*******",
+      "*******"
+    ]
+  ]
+}

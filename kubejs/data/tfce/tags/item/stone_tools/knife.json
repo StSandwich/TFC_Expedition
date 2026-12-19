@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "tfc:stone/knife/igneous_extrusive",
+    "tfc:stone/knife/igneous_intrusive",
+    "tfc:stone/knife/metamorphic",
+    "tfc:stone/knife/sedimentary"
+  ]
+}

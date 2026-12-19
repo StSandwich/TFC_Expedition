@@ -1,0 +1,31 @@
+{
+  "type": "occultism:ritual",
+  "activation_item": {
+    "item": "create:andesite_casing"
+  },
+  "ingredients": [
+    {
+      "item": "tfc:metal/double_ingot/steel"
+    },
+    {
+      "item": "create:shaft"
+    },
+    {
+      "item": "tfce:seal"
+    },
+    {
+      "item": "tfce:datura"
+    }
+  ],
+  "pentacle_id": "tfce:workshop",
+  "ritual_type": "occultism:craft",
+  "duration": 300,
+  "result": {
+    "id": "create:mechanical_press",
+    "count": 1
+  },
+  "ritual_dummy": {
+    "id": "create:mechanical_press",
+    "count": 1
+  }
+}

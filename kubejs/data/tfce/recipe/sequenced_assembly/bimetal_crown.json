@@ -1,0 +1,78 @@
+{
+  "type": "create:sequenced_assembly",
+  "ingredient": {
+    "item": "tfce:crown_blank"
+  },
+  "transitional_item": {
+    "id": "tfce:unfinished_crown"
+  },
+  "sequence": [
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "tfce:unfinished_crown"
+        },
+        {
+          "item": "tfc:metal/sheet/blue_steel"
+        }
+      ],
+      "results": [
+        {
+          "id": "tfce:unfinished_crown"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "tfce:unfinished_crown"
+        },
+        {
+          "item": "immersiveengineering:wire_electrum"
+        }
+      ],
+      "results": [
+        {
+          "id": "tfce:unfinished_crown"
+        }
+      ]
+    },
+    {
+      "type": "create:deploying",
+      "ingredients": [
+        {
+          "item": "tfce:unfinished_crown"
+        },
+        {
+          "tag": "tfce:crown_gems"
+        }
+      ],
+      "results": [
+        {
+          "id": "tfce:unfinished_crown"
+        }
+      ]
+    },
+    {
+      "type": "create:pressing",
+      "ingredients": [
+        {
+          "item": "tfce:unfinished_crown"
+        }
+      ],
+      "results": [
+        {
+          "id": "tfce:unfinished_crown"
+        }
+      ]
+    }
+  ],
+  "results": [
+    {
+      "id": "tfce:bimetal_crown"
+    }
+  ],
+  "loops": 1
+}

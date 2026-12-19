@@ -9,10 +9,17 @@
 	}
 	id: "46A8CAA3EDE99E81"
 	images: [ ]
-	order_index: 0
+	order_index: 1
 	quest_enhance_decorative_lines: [ ]
 	quest_enhance_hidden_dependency_lines: [ ]
-	quest_links: [ ]
+	quest_links: [
+		{ id: "7FCC100000000001", linked_quest: "3C79BAC3B7074869", x: 4d, y: -8d, shape: "gear", hide_dependency_lines: true }
+		{ id: "7FCC100000000002", linked_quest: "76736ED46B757B52", x: 10d, y: -8d, shape: "gear", hide_dependency_lines: true }
+		{ id: "7FCC100000000003", linked_quest: "47D0782190076D66", x: 12d, y: -8d, shape: "gear", hide_dependency_lines: true }
+		{ id: "7FCC100000000004", linked_quest: "02E6393CA6F8E6DB", x: 14d, y: -8d, shape: "gear", hide_dependency_lines: true }
+		{ id: "7FCC100000000005", linked_quest: "2D8A5D54A2805513", x: -2d, y: 2d, shape: "gear", hide_dependency_lines: true }
+		{ id: "7FCC100000000006", linked_quest: "3F315ED28B71195C", x: 18d, y: 4d, shape: "gear", hide_dependency_lines: true }
+	]
 	quests: [
 		{
 			icon: {
@@ -28,21 +35,43 @@
 				}
 			]
 			shape: "octagon"
+			size: 1.5d
 			tasks: [
 				{
+					id: "3B29DB1798600B94"
 					advancement: "tfc:story/root"
 					criterion: ""
-					id: "3B29DB1798600B94"
 					type: "advancement"
 				}
 			]
 			x: 0d
 			y: 0d
-		}
+		},
 		{
-			dependencies: [
-				"646A0A4A3A61FED3"
+			dependencies: ["646A0A4A3A61FED3"]
+			icon: {
+				id: "tfc:calendar_clock"
+			}
+			id: "1399BB4BE1FDA19A"
+			rewards: [
+				{
+					id: "535B4C3EEAD74B0D"
+					team_reward: false
+					type: "xp"
+					xp: 15
+				}
 			]
+			tasks: [
+				{
+					id: "1489F4C6301A2ABE"
+					type: "checkmark"
+				}
+			]
+			x: 0d
+			y: -2d
+		},
+		{
+			dependencies: ["646A0A4A3A61FED3"]
 			icon: {
 				id: "tfc:rock/loose/andesite"
 			}
@@ -55,21 +84,49 @@
 					xp: 10
 				}
 			]
+			shape: "octagon"
+			size: 1.2d
 			tasks: [
 				{
+					id: "24DC83795FE3E4A1"
 					advancement: "tfc:story/find_rock"
 					criterion: ""
-					id: "24DC83795FE3E4A1"
 					type: "advancement"
 				}
 			]
-			x: 0d
-			y: 2.5d
-		}
+			x: 2d
+			y: 0d
+		},
 		{
-			dependencies: [
-				"12167F458CE4FEB5"
+			dependencies: ["12167F458CE4FEB5"]
+			icon: {
+				id: "tfc:wood/twig/oak"
+			}
+			id: "04E8EC48816B04B2"
+			rewards: [
+				{
+					id: "3A15F4DB6382597F"
+					team_reward: false
+					type: "xp"
+					xp: 15
+				}
 			]
+			tasks: [
+				{
+					id: "0943D5185D2B23E1"
+					count: 4L
+					item: {
+						count: 1
+						id: "minecraft:stick"
+					}
+					type: "item"
+				}
+			]
+			x: 2d
+			y: -4d
+		},
+		{
+			dependencies: ["646A0A4A3A61FED3"]
 			icon: {
 				id: "patchouli:guide_book"
 			}
@@ -88,13 +145,11 @@
 					type: "checkmark"
 				}
 			]
-			x: 0d
-			y: 5d
-		}
+			x: -2d
+			y: -2d
+		},
 		{
-			dependencies: [
-				"48314017154A5213"
-			]
+			dependencies: ["224119AD3073D53A","0E36558BF6A2B1FD"]
 			icon: {
 				id: "tfc:firepit"
 			}
@@ -109,19 +164,44 @@
 			]
 			tasks: [
 				{
+					id: "71C3131BAFD7191A"
 					advancement: "tfc:story/firepit"
 					criterion: ""
-					id: "71C3131BAFD7191A"
 					type: "advancement"
 				}
 			]
-			x: 0d
-			y: 7.5d
-		}
+			x: 6d
+			y: -6d
+		},
 		{
-			dependencies: [
-				"12167F458CE4FEB5"
+			dependencies: ["5B80FC2D2F3AFA2A"]
+			icon: {
+				id: "tfc:food/cooked_beef"
+			}
+			id: "46CB9EA757B133C2"
+			rewards: [
+				{
+					id: "0392E462B05F8C04"
+					team_reward: false
+					type: "xp"
+					xp: 15
+				}
 			]
+			tasks: [
+				{
+					id: "675CCBFC779A3044"
+					item: {
+						count: 1
+						id: "tfc:food/cooked_beef"
+					}
+					type: "item"
+				}
+			]
+			x: 8d
+			y: -4d
+		},
+		{
+			dependencies: ["5B80FC2D2F3AFA2A"]
 			icon: {
 				id: "waterflasks:leather_flask"
 			}
@@ -140,15 +220,13 @@
 					type: "checkmark"
 				}
 			]
-			x: 7.5d
-			y: 5d
-		}
+			x: 8d
+			y: -6d
+		},
 		{
-			dependencies: [
-				"12167F458CE4FEB5"
-			]
+			dependencies: ["407D8BAF60551F49"]
 			icon: {
-				id: "minecraft:white_bed"
+				id: "tfc:thatch_bed"
 			}
 			id: "70AC00F0F7A33B5E"
 			rewards: [
@@ -165,13 +243,36 @@
 					type: "checkmark"
 				}
 			]
-			x: -7.5d
-			y: 5d
-		}
+			x: 8d
+			y: 6d
+		},
 		{
-			dependencies: [
-				"5B80FC2D2F3AFA2A"
+			dependencies: ["70AC00F0F7A33B5E"]
+			icon: {
+				id: "tfc:wood/chest/oak"
+			}
+			id: "685555291DE4B98E"
+			rewards: [
+				{
+					id: "0F39BA2603EE35C7"
+					team_reward: false
+					type: "xp"
+					xp: 25
+				}
 			]
+			shape: "gear"
+			size: 1.5d
+			tasks: [
+				{
+					id: "1EFCE4829A1A3018"
+					type: "checkmark"
+				}
+			]
+			x: 10d
+			y: 6d
+		},
+		{
+			dependencies: ["5B80FC2D2F3AFA2A"]
 			icon: {
 				id: "minecraft:clock"
 			}
@@ -190,13 +291,11 @@
 					type: "checkmark"
 				}
 			]
-			x: -5d
-			y: 10d
-		}
+			x: 6d
+			y: -8d
+		},
 		{
-			dependencies: [
-				"70AC00F0F7A33B5E"
-			]
+			dependencies: ["70AC00F0F7A33B5E"]
 			icon: {
 				id: "tfc:wood/tool_rack/oak"
 			}
@@ -215,13 +314,11 @@
 					type: "checkmark"
 				}
 			]
-			x: -7.5d
-			y: 7.5d
-		}
+			x: 6d
+			y: 6d
+		},
 		{
-			dependencies: [
-				"5B80FC2D2F3AFA2A"
-			]
+			dependencies: ["04E8EC48816B04B2"]
 			icon: {
 				id: "tfc:firepit"
 			}
@@ -244,13 +341,11 @@
 					type: "item"
 				}
 			]
-			x: 0d
-			y: 10d
-		}
+			x: 4d
+			y: -4d
+		},
 		{
-			dependencies: [
-				"224119AD3073D53A"
-			]
+			dependencies: ["12167F458CE4FEB5"]
 			icon: {
 				id: "tfc:stone/axe/sedimentary"
 			}
@@ -264,21 +359,79 @@
 				}
 			]
 			shape: "octagon"
+			size: 1.2d
 			tasks: [
 				{
+					id: "7074CCFD945D636A"
 					advancement: "tfc:story/stone_age"
 					criterion: ""
-					id: "7074CCFD945D636A"
 					type: "advancement"
 				}
 			]
-			x: 0d
-			y: 12.5d
-		}
+			x: 4d
+			y: 0d
+		},
 		{
-			dependencies: [
-				"07E7EF3B65528312"
+			dependencies: ["07E7EF3B65528312"]
+			icon: {
+				id: "tfc:stone/axe/sedimentary"
+			}
+			id: "0E36558BF6A2B1FD"
+			rewards: [
+				{
+					id: "79FEDF1A8B5E41AA"
+					team_reward: false
+					type: "xp"
+					xp: 20
+				}
 			]
+			tasks: [
+				{
+					id: "35AE2855A9304B5C"
+					advancement: "tfce:story/stone_axe"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 6d
+			y: -2d
+		},
+		{
+			dependencies: ["07E7EF3B65528312"]
+			icon: {
+				id: "tfc:stone/javelin/sedimentary"
+			}
+			id: "15CE62853FB8DE95"
+			rewards: [
+				{
+					id: "453C6311A74E3429"
+					team_reward: false
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "2610F6FFD98A61EB"
+					item: {
+						count: 1
+						id: "tfc:large_raw_hide"
+					}
+					team_reward: false
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					id: "1BE0F84FA44F30C6"
+					advancement: "tfce:story/stone_javelin"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 4d
+			y: -2d
+		},
+		{
+			dependencies: ["07E7EF3B65528312"]
 			icon: {
 				id: "tfc:stone/knife/sedimentary"
 			}
@@ -291,21 +444,51 @@
 					xp: 15
 				}
 			]
+			shape: "octagon"
+			size: 1.2d
 			tasks: [
 				{
-					advancement: "tfc:story/get_straw"
-					criterion: ""
 					id: "3CF366BB2F35AB33"
+					advancement: "tfce:story/stone_knife"
+					criterion: ""
 					type: "advancement"
 				}
 			]
-			x: 0d
-			y: 15d
-		}
+			x: 6d
+			y: 0d
+		},
 		{
-			dependencies: [
-				"3254B804546C3309"
+			dependencies: ["3254B804546C3309"]
+			icon: {
+				id: "tfc:straw"
+			}
+			id: "0CFBDBF6B05F9376"
+			rewards: [
+				{
+					id: "28888C3B818E58FF"
+					team_reward: false
+					type: "xp"
+					xp: 20
+				}
 			]
+			shape: "octagon"
+			size: 1.2d
+			tasks: [
+				{
+					id: "3ACF155B57AB8FBA"
+					count: 32L
+					item: {
+						count: 1
+						id: "tfc:straw"
+					}
+					type: "item"
+				}
+			]
+			x: 8d
+			y: 0d
+		},
+		{
+			dependencies: ["09E3EDE4F77D06EA","0CFBDBF6B05F9376","0E36558BF6A2B1FD"]
 			icon: {
 				id: "tfc:ceramic/unfired_vessel"
 			}
@@ -318,21 +501,21 @@
 					xp: 20
 				}
 			]
+			shape: "octagon"
+			size: 1.2d
 			tasks: [
 				{
+					id: "2946673D39D499E2"
 					advancement: "tfc:story/pit_kiln"
 					criterion: ""
-					id: "2946673D39D499E2"
 					type: "advancement"
 				}
 			]
-			x: 0d
-			y: 17.5d
-		}
+			x: 10d
+			y: 0d
+		},
 		{
-			dependencies: [
-				"1721012CF6D08DA8"
-			]
+			dependencies: ["1721012CF6D08DA8"]
 			icon: {
 				id: "tfc:ceramic/vessel"
 			}
@@ -345,6 +528,8 @@
 					xp: 30
 				}
 			]
+			shape: "octagon"
+			size: 1.2d
 			tasks: [
 				{
 					id: "4287E850C97B6674"
@@ -355,13 +540,11 @@
 					type: "item"
 				}
 			]
-			x: 0d
-			y: 20d
-		}
+			x: 12d
+			y: 0d
+		},
 		{
-			dependencies: [
-				"79A0101B6305BF46"
-			]
+			dependencies: ["79A0101B6305BF46"]
 			icon: {
 				id: "tfc:ore/small_native_copper"
 			}
@@ -374,22 +557,21 @@
 					xp: 20
 				}
 			]
+			shape: "octagon"
+			size: 1.2d
 			tasks: [
 				{
+					id: "2BEA9BDDC56B6C1B"
 					advancement: "tfc:world/nugget"
 					criterion: ""
-					id: "2BEA9BDDC56B6C1B"
 					type: "advancement"
 				}
 			]
-			x: 0d
-			y: 22.5d
-		}
+			x: 14d
+			y: 0d
+		},
 		{
-			dependencies: [
-				"1ECEC0591F3E0FD5"
-				"010876808E73F1A7"
-			]
+			dependencies: ["1ECEC0591F3E0FD5"]
 			icon: {
 				id: "tfc:metal/ingot/copper"
 			}
@@ -431,6 +613,7 @@
 				}
 			]
 			shape: "octagon"
+			size: 1.2d
 			tasks: [
 				{
 					id: "219D99AEDB954C8A"
@@ -441,13 +624,38 @@
 					type: "item"
 				}
 			]
-			x: 0d
-			y: 25d
-		}
+			x: 16d
+			y: 0d
+		},
 		{
-			dependencies: [
-				"64D6A49A1AD207DE"
+			dependencies: ["64D6A49A1AD207DE"]
+			icon: {
+				id: "tfc:metal/chisel/copper"
+			}
+			id: "1215ADE462234E4F"
+			rewards: [
+				{
+					id: "65E7180DABC30D48"
+					team_reward: false
+					type: "xp"
+					xp: 20
+				}
 			]
+			tasks: [
+				{
+					id: "14544BBBC1E258B3"
+					item: {
+						count: 1
+						id: "tfc:metal/chisel/copper"
+					}
+					type: "item"
+				}
+			]
+			x: 16d
+			y: 2d
+		},
+		{
+			dependencies: ["64D6A49A1AD207DE"]
 			icon: {
 				id: "tfc:ceramic/pickaxe_head_mold"
 			}
@@ -460,22 +668,21 @@
 					xp: 25
 				}
 			]
+			shape: "octagon"
+			size: 1.2d
 			tasks: [
 				{
+					id: "6D1EF9A918D79D31"
 					advancement: "tfc:story/copper_age"
 					criterion: ""
-					id: "6D1EF9A918D79D31"
 					type: "advancement"
 				}
 			]
-			x: 0d
-			y: 27.5d
-		}
+			x: 18d
+			y: 0d
+		},
 		{
-			dependencies: [
-				"06D749A9EC551786"
-				"1E3B6B70CBD054C9"
-			]
+			dependencies: ["06D749A9EC551786"]
 			icon: {
 				id: "tfc:metal/double_ingot/copper"
 			}
@@ -488,21 +695,21 @@
 					xp: 25
 				}
 			]
+			shape: "octagon"
+			size: 1.2d
 			tasks: [
 				{
+					id: "18835F49BC8463CC"
 					advancement: "tfc:story/welding"
 					criterion: ""
-					id: "18835F49BC8463CC"
 					type: "advancement"
 				}
 			]
-			x: 0d
-			y: 30d
-		}
+			x: 20d
+			y: 0d
+		},
 		{
-			dependencies: [
-				"4A044095AB24C378"
-			]
+			dependencies: ["4A044095AB24C378"]
 			icon: {
 				id: "tfc:metal/anvil/copper"
 			}
@@ -515,6 +722,8 @@
 					xp: 40
 				}
 			]
+			shape: "octagon"
+			size: 1.2d
 			tasks: [
 				{
 					id: "23F0EF2E8886BCE5"
@@ -525,14 +734,11 @@
 					type: "item"
 				}
 			]
-			x: 0d
-			y: 32.5d
-		}
+			x: 22d
+			y: 0d
+		},
 		{
-			dependencies: [
-				"61DED62A69444B63"
-				"553A74B39276CC74"
-			]
+			dependencies: ["61DED62A69444B63","7C5B1177C0BEA64C"]
 			icon: {
 				id: "tfc:rock/cobble/andesite"
 			}
@@ -545,21 +751,21 @@
 					xp: 25
 				}
 			]
+			shape: "octagon"
+			size: 1.2d
 			tasks: [
 				{
+					id: "38C8E7A7C1067DB8"
 					advancement: "tfc:story/forge"
 					criterion: ""
-					id: "38C8E7A7C1067DB8"
 					type: "advancement"
 				}
 			]
-			x: 0d
-			y: 35d
-		}
+			x: 24d
+			y: 0d
+		},
 		{
-			dependencies: [
-				"3033722649B31181"
-			]
+			dependencies: ["3033722649B31181"]
 			icon: {
 				id: "tfc:metal/pickaxe/copper"
 			}
@@ -572,6 +778,8 @@
 					xp: 20
 				}
 			]
+			shape: "octagon"
+			size: 1.5d
 			tasks: [
 				{
 					id: "3CE18F9DB641D927"
@@ -582,13 +790,11 @@
 					type: "item"
 				}
 			]
-			x: 0d
-			y: 37.5d
-		}
+			x: 26d
+			y: 0d
+		},
 		{
-			dependencies: [
-				"224119AD3073D53A"
-			]
+			dependencies: ["5B80FC2D2F3AFA2A"]
 			icon: {
 				id: "tfc:torch"
 			}
@@ -611,13 +817,11 @@
 					type: "item"
 				}
 			]
-			x: -7.5d
-			y: 12.5d
-		}
+			x: 4d
+			y: -6d
+		},
 		{
-			dependencies: [
-				"07E7EF3B65528312"
-			]
+			dependencies: ["45109A7568C29B5D"]
 			icon: {
 				id: "tfc:rock/anvil/granite"
 			}
@@ -632,19 +836,17 @@
 			]
 			tasks: [
 				{
+					id: "24F819EC91AFEED7"
 					advancement: "tfc:story/stone_anvil"
 					criterion: ""
-					id: "24F819EC91AFEED7"
 					type: "advancement"
 				}
 			]
-			x: 5d
-			y: 12.5d
-		}
+			x: 4d
+			y: 8d
+		},
 		{
-			dependencies: [
-				"07E7EF3B65528312"
-			]
+			dependencies: ["0E36558BF6A2B1FD"]
 			icon: {
 				id: "minecraft:charcoal"
 			}
@@ -667,13 +869,11 @@
 					type: "item"
 				}
 			]
-			x: -12.5d
-			y: 15d
-		}
+			x: 16d
+			y: -4d
+		},
 		{
-			dependencies: [
-				"1721012CF6D08DA8"
-			]
+			dependencies: ["1721012CF6D08DA8"]
 			icon: {
 				id: "tfc:pan/empty"
 			}
@@ -688,19 +888,17 @@
 			]
 			tasks: [
 				{
+					id: "4FC68D47B77E5835"
 					advancement: "tfc:world/pan"
 					criterion: ""
-					id: "4FC68D47B77E5835"
 					type: "advancement"
 				}
 			]
-			x: -5d
-			y: 20d
-		}
+			x: 12d
+			y: -2d
+		},
 		{
-			dependencies: [
-				"1721012CF6D08DA8"
-			]
+			dependencies: ["1721012CF6D08DA8"]
 			icon: {
 				id: "tfc:ceramic/jug"
 			}
@@ -723,13 +921,11 @@
 					type: "item"
 				}
 			]
-			x: -5d
-			y: 22.5d
-		}
+			x: 10d
+			y: 4d
+		},
 		{
-			dependencies: [
-				"1721012CF6D08DA8"
-			]
+			dependencies: ["1721012CF6D08DA8"]
 			icon: {
 				id: "tfc:ceramic/ingot_mold"
 			}
@@ -752,13 +948,11 @@
 					type: "item"
 				}
 			]
-			x: 5d
-			y: 20d
-		}
+			x: 12d
+			y: 4d
+		},
 		{
-			dependencies: [
-				"64D6A49A1AD207DE"
-			]
+			dependencies: ["64D6A49A1AD207DE"]
 			icon: {
 				id: "tfc:quern"
 			}
@@ -781,13 +975,11 @@
 					type: "item"
 				}
 			]
-			x: -5d
-			y: 27.5d
-		}
+			x: 18d
+			y: -4d
+		},
 		{
-			dependencies: [
-				"64D6A49A1AD207DE"
-			]
+			dependencies: ["64D6A49A1AD207DE"]
 			icon: {
 				id: "tfc:metal/propick/copper"
 			}
@@ -802,19 +994,17 @@
 			]
 			tasks: [
 				{
+					id: "3AC12E442D0208B6"
 					advancement: "tfc:story/propick"
 					criterion: ""
-					id: "3AC12E442D0208B6"
 					type: "advancement"
 				}
 			]
-			x: 10d
-			y: 22.5d
-		}
+			x: 18d
+			y: 2d
+		},
 		{
-			dependencies: [
-				"07E7EF3B65528312"
-			]
+			dependencies: ["12167F458CE4FEB5"]
 			icon: {
 				id: "tfc:wood/workbench/oak"
 			}
@@ -834,13 +1024,11 @@
 					type: "checkmark"
 				}
 			]
-			x: 12.5d
-			y: 15d
-		}
+			x: 0d
+			y: 2d
+		},
 		{
-			dependencies: [
-				"1E3B6B70CBD054C9"
-			]
+			dependencies: ["1E3B6B70CBD054C9"]
 			icon: {
 				id: "tfc:wood/barrel/oak"
 			}
@@ -856,20 +1044,19 @@
 			tasks: [
 				{
 					id: "79D49A0EB23EA20B"
+					count: 3L
 					item: {
-						count: 3
+						count: 1
 						id: "tfc:wood/barrel/oak"
 					}
 					type: "item"
 				}
 			]
-			x: -10d
-			y: 27.5d
-		}
+			x: 18d
+			y: -6d
+		},
 		{
-			dependencies: [
-				"008E5E0A736B016B"
-			]
+			dependencies: ["008E5E0A736B016B"]
 			icon: {
 				id: "tfc:large_raw_hide"
 			}
@@ -884,19 +1071,17 @@
 			]
 			tasks: [
 				{
+					id: "78428CB36B700224"
 					advancement: "tfc:story/scraped_hide"
 					criterion: ""
-					id: "78428CB36B700224"
 					type: "advancement"
 				}
 			]
-			x: -10d
-			y: 30d
-		}
+			x: 20d
+			y: -6d
+		},
 		{
-			dependencies: [
-				"746D8636403987AE"
-			]
+			dependencies: ["746D8636403987AE"]
 			icon: {
 				id: "minecraft:leather"
 			}
@@ -911,19 +1096,17 @@
 			]
 			tasks: [
 				{
+					id: "53B7DC37BF03A505"
 					advancement: "tfc:story/leather"
 					criterion: ""
-					id: "53B7DC37BF03A505"
 					type: "advancement"
 				}
 			]
-			x: -10d
-			y: 32.5d
-		}
+			x: 22d
+			y: -6d
+		},
 		{
-			dependencies: [
-				"186F87BD3E2A0142"
-			]
+			dependencies: ["186F87BD3E2A0142"]
 			icon: {
 				id: "waterflasks:leather_flask"
 			}
@@ -946,13 +1129,11 @@
 					type: "item"
 				}
 			]
-			x: -15d
-			y: 35d
-		}
+			x: 24d
+			y: -6d
+		},
 		{
-			dependencies: [
-				"186F87BD3E2A0142"
-			]
+			dependencies: ["186F87BD3E2A0142"]
 			icon: {
 				id: "tfc:bellows"
 			}
@@ -975,13 +1156,11 @@
 					type: "item"
 				}
 			]
-			x: -7.5d
-			y: 35d
-		}
+			x: 22d
+			y: -8d
+		},
 		{
-			dependencies: [
-				"64D6A49A1AD207DE"
-			]
+			dependencies: ["64D6A49A1AD207DE"]
 			icon: {
 				id: "tfc:metal/saw/copper"
 			}
@@ -996,19 +1175,17 @@
 			]
 			tasks: [
 				{
+					id: "282DE8350E39F457"
 					advancement: "tfc:story/saw"
 					criterion: ""
-					id: "282DE8350E39F457"
 					type: "advancement"
 				}
 			]
-			x: -17.5d
-			y: 22.5d
-		}
+			x: 18d
+			y: -2d
+		},
 		{
-			dependencies: [
-				"51184230EDEDC0EC"
-			]
+			dependencies: ["51184230EDEDC0EC"]
 			icon: {
 				id: "tfc:wood/chest/oak"
 			}
@@ -1039,13 +1216,11 @@
 					type: "item"
 				}
 			]
-			x: -17.5d
-			y: 25d
-		}
+			x: 20d
+			y: -4d
+		},
 		{
-			dependencies: [
-				"4760373D19B1B683"
-			]
+			dependencies: ["4760373D19B1B683"]
 			icon: {
 				id: "tfc:wood/support/oak"
 			}
@@ -1061,20 +1236,19 @@
 			tasks: [
 				{
 					id: "4DC5FD86D53E0A4B"
+					count: 8L
 					item: {
-						count: 8
+						count: 1
 						id: "tfc:wood/support/oak"
 					}
 					type: "item"
 				}
 			]
-			x: -17.5d
-			y: 27.5d
-		}
+			x: 22d
+			y: -2d
+		},
 		{
-			dependencies: [
-				"0402195F3DC56686"
-			]
+			dependencies: ["0402195F3DC56686"]
 			icon: {
 				id: "tfc:wooden_bucket"
 			}
@@ -1097,13 +1271,11 @@
 					type: "item"
 				}
 			]
-			x: -17.5d
-			y: 30d
-		}
+			x: 24d
+			y: -2d
+		},
 		{
-			dependencies: [
-				"3987D1961B73299C"
-			]
+			dependencies: ["3987D1961B73299C"]
 			icon: {
 				id: "tfc:mud_bricks/entisol"
 			}
@@ -1118,20 +1290,17 @@
 			]
 			tasks: [
 				{
+					id: "27EF91B768C57A1D"
 					advancement: "tfc:world/mud_bricks"
 					criterion: ""
-					id: "27EF91B768C57A1D"
 					type: "advancement"
 				}
 			]
-			x: -17.5d
-			y: 32.5d
-		}
+			x: 24d
+			y: -4d
+		},
 		{
-			dependencies: [
-				"32164096FE4AA652"
-				"5933213F7D939B9A"
-			]
+			dependencies: ["32164096FE4AA652"]
 			icon: {
 				id: "tfc:spindle"
 			}
@@ -1146,19 +1315,17 @@
 			]
 			tasks: [
 				{
+					id: "067804FFC0B81241"
 					advancement: "tfc:world/spindle"
 					criterion: ""
-					id: "067804FFC0B81241"
 					type: "advancement"
 				}
 			]
-			x: 17.5d
-			y: 15d
-		}
+			x: -2d
+			y: 4d
+		},
 		{
-			dependencies: [
-				"6B3FE17E3D2E0154"
-			]
+			dependencies: ["6B3FE17E3D2E0154"]
 			icon: {
 				id: "tfc:wood/loom/oak"
 			}
@@ -1173,19 +1340,17 @@
 			]
 			tasks: [
 				{
+					id: "6468A00B3E96E550"
 					advancement: "tfc:world/loom"
 					criterion: ""
-					id: "6468A00B3E96E550"
 					type: "advancement"
 				}
 			]
-			x: 22.5d
-			y: 17.5d
-		}
+			x: -2d
+			y: 6d
+		},
 		{
-			dependencies: [
-				"441C76FDC07A2996"
-			]
+			dependencies: ["441C76FDC07A2996"]
 			icon: {
 				id: "minecraft:white_bed"
 			}
@@ -1200,19 +1365,17 @@
 			]
 			tasks: [
 				{
+					id: "0F37F13C9498C669"
 					advancement: "tfc:world/bed"
 					criterion: ""
-					id: "0F37F13C9498C669"
 					type: "advancement"
 				}
 			]
-			x: 27.5d
-			y: 20d
-		}
+			x: 0d
+			y: 8d
+		},
 		{
-			dependencies: [
-				"0A86F15D8A4CA594"
-			]
+			dependencies: ["0A86F15D8A4CA594"]
 			icon: {
 				id: "tfc:wood/sewing_table/oak"
 			}
@@ -1235,13 +1398,11 @@
 					type: "item"
 				}
 			]
-			x: 32.5d
-			y: 22.5d
-		}
+			x: 0d
+			y: 10d
+		},
 		{
-			dependencies: [
-				"441C76FDC07A2996"
-			]
+			dependencies: ["441C76FDC07A2996"]
 			icon: {
 				id: "minecraft:paper"
 			}
@@ -1257,20 +1418,19 @@
 			tasks: [
 				{
 					id: "6B935DA8FF003708"
+					count: 2L
 					item: {
-						count: 2
+						count: 1
 						id: "minecraft:paper"
 					}
 					type: "item"
 				}
 			]
-			x: 22.5d
-			y: 20d
-		}
+			x: -2d
+			y: 8d
+		},
 		{
-			dependencies: [
-				"671B9C0537690B83"
-			]
+			dependencies: ["671B9C0537690B83"]
 			icon: {
 				id: "tfc:seeds/wheat"
 			}
@@ -1293,13 +1453,11 @@
 					type: "item"
 				}
 			]
-			x: 7.5d
-			y: 7.5d
-		}
+			x: 10d
+			y: -6d
+		},
 		{
-			dependencies: [
-				"15C567AACA6D6F0E"
-			]
+			dependencies: ["15C567AACA6D6F0E"]
 			icon: {
 				id: "tfc:food/beef"
 			}
@@ -1314,19 +1472,17 @@
 			]
 			tasks: [
 				{
+					id: "1137B0A6015289FB"
 					advancement: "tfc:world/familiarity"
 					criterion: ""
-					id: "1137B0A6015289FB"
 					type: "advancement"
 				}
 			]
-			x: 7.5d
-			y: 10d
-		}
+			x: 12d
+			y: -6d
+		},
 		{
-			dependencies: [
-				"5933213F7D939B9A"
-			]
+			dependencies: ["5933213F7D939B9A"]
 			icon: {
 				id: "minecraft:egg"
 			}
@@ -1345,13 +1501,11 @@
 					type: "checkmark"
 				}
 			]
-			x: 7.5d
-			y: 12.5d
-		}
+			x: 14d
+			y: -6d
+		},
 		{
-			dependencies: [
-				"64D6A49A1AD207DE"
-			]
+			dependencies: ["64D6A49A1AD207DE"]
 			icon: {
 				id: "farmersdelight:cutting_board"
 			}
@@ -1374,14 +1528,11 @@
 					type: "item"
 				}
 			]
-			x: 12.5d
-			y: 30d
-		}
+			x: 14d
+			y: -2d
+		},
 		{
-			dependencies: [
-				"15C567AACA6D6F0E"
-				"3254B804546C3309"
-			]
+			dependencies: ["3254B804546C3309"]
 			icon: {
 				id: "tfce:datura_seeds"
 			}
@@ -1404,13 +1555,11 @@
 					type: "item"
 				}
 			]
-			x: 45d
-			y: 27.5d
-		}
+			x: 6d
+			y: 2d
+		},
 		{
-			dependencies: [
-				"2E6B1307B15F3F89"
-			]
+			dependencies: ["2E6B1307B15F3F89"]
 			icon: {
 				id: "occultism:spirit_fire"
 			}
@@ -1429,8 +1578,262 @@
 					type: "checkmark"
 				}
 			]
-			x: 45d
-			y: 32.5d
+			x: 6d
+			y: 4d
+		},
+		{
+			dependencies: ["0CFBDBF6B05F9376"]
+			icon: {
+				id: "tfc:thatch"
+			}
+			id: "70151E24C025338B"
+			rewards: [
+				{
+					id: "02C2369ADF884F5C"
+					team_reward: false
+					type: "xp"
+					xp: 20
+				}
+			]
+			tasks: [
+				{
+					id: "049083304FBC636D"
+					count: 2L
+					item: {
+						count: 1
+						id: "tfc:thatch"
+					}
+					type: "item"
+				}
+			]
+			x: 8d
+			y: 2d
+		},
+		{
+			dependencies: ["70151E24C025338B"]
+			icon: {
+				id: "tfc:thatch_bed"
+			}
+			id: "407D8BAF60551F49"
+			rewards: [
+				{
+					id: "0B3896197E93F552"
+					team_reward: false
+					type: "xp"
+					xp: 25
+				}
+			]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "68434DFB841533EB"
+					observation_type: "block"
+					observe_type: 0
+					timer: 20L
+					to_observe: "tfc:thatch_bed"
+					type: "observation"
+				}
+			]
+			x: 8d
+			y: 4d
+		},
+		{
+			dependencies: ["07E7EF3B65528312"]
+			icon: {
+				id: "tfc:stone/shovel/sedimentary"
+			}
+			id: "792C20E69558D312"
+			rewards: [
+				{
+					id: "64FFFD1DAB3D860B"
+					team_reward: false
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					id: "6AFAC3CE7E8C0A4F"
+					advancement: "tfce:story/stone_shovel"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 2d
+			y: 4d
+		},
+		{
+			dependencies: ["12167F458CE4FEB5"]
+			icon: {
+				id: "minecraft:clay_ball"
+			}
+			id: "0F68B6BB720D86F7"
+			rewards: [
+				{
+					id: "4607068E8147F0B2"
+					team_reward: false
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					id: "5ABC58168C685605"
+					advancement: "tfc:story/find_clay"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 0d
+			y: 6d
+		},
+		{
+			dependencies: ["0F68B6BB720D86F7"]
+			icon: {
+				id: "tfc:ceramic/unfired_vessel"
+			}
+			id: "09E3EDE4F77D06EA"
+			rewards: [
+				{
+					id: "682FEC9B10E33EDD"
+					team_reward: false
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					id: "0F6814CD40ADE5BA"
+					advancement: "tfc:story/knap_clay"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 12d
+			y: 8d
+		},
+		{
+			dependencies: ["07E7EF3B65528312"]
+			icon: {
+				id: "tfc:stone/hoe/sedimentary"
+			}
+			id: "14E7E2E21211A464"
+			rewards: [
+				{
+					id: "020999B7A055D2A9"
+					team_reward: false
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					id: "73742383121E31DF"
+					advancement: "tfce:story/stone_hoe"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 4d
+			y: 4d
+		},
+		{
+			dependencies: ["07E7EF3B65528312"]
+			icon: {
+				id: "tfc:stone/hammer/sedimentary"
+			}
+			id: "45109A7568C29B5D"
+			rewards: [
+				{
+					id: "2F681B1D9BB0ECDF"
+					team_reward: false
+					type: "xp"
+					xp: 15
+				}
+			]
+			tasks: [
+				{
+					id: "39DA988EA10517F7"
+					advancement: "tfce:story/stone_hammer"
+					criterion: ""
+					type: "advancement"
+				}
+			]
+			x: 2d
+			y: 8d
+		}
+		{
+			dependencies: ["5B80FC2D2F3AFA2A"]
+			icon: { id: "minecraft:torch" }
+			id: "7FCD000000000010"
+			rewards: [{
+				id: "7FCD000000000012"
+				team_reward: false
+				type: "xp"
+				xp: 20
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "7FCD000000000011"
+				type: "checkmark"
+			}]
+			x: 8d
+			y: -8d
+		}
+		{
+			dependencies: ["1721012CF6D08DA8"]
+			icon: { id: "tfc:ceramic/vessel" }
+			id: "7FCD000000000020"
+			rewards: [{
+				id: "7FCD000000000022"
+				team_reward: false
+				type: "xp"
+				xp: 20
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "7FCD000000000021"
+				type: "checkmark"
+			}]
+			x: 12d
+			y: 2d
+		}
+		{
+			dependencies: ["1ECEC0591F3E0FD5"]
+			icon: { id: "tfc:metal/ingot/copper" }
+			id: "7FCD000000000030"
+			rewards: [{
+				id: "7FCD000000000032"
+				team_reward: false
+				type: "xp"
+				xp: 20
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "7FCD000000000031"
+				type: "checkmark"
+			}]
+			x: 14d
+			y: 2d
+		}
+		{
+			dependencies: ["0402195F3DC56686"]
+			icon: { id: "tfc:wood/support/oak" }
+			id: "7FCD000000000040"
+			rewards: [{
+				id: "7FCD000000000042"
+				team_reward: false
+				type: "xp"
+				xp: 20
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "7FCD000000000041"
+				type: "checkmark"
+			}]
+			x: 22d
+			y: -4d
 		}
 	]
 }

@@ -1,0 +1,13 @@
+name = "Cosmonautics: Planetary Expansion"
+filename = "planetary_expansion-1.0.5.2.jar"
+side = "both"
+
+[download]
+url = "https://mediafilez.forgecdn.net/files/10320/650/planetary_expansion-1.0.5.2.jar"
+hash-format = "sha512"
+hash = "ffbe1f455d6d7de5b9e05dab2426cf00a074a8fde7ee74c06b0b814606ea18362cc828d7754f3ff4a0448ca72b2055bd369b9c845dd8fbc1a35fd7d4f57c5a04"
+
+[update]
+[update.curseforge]
+file-id = 10320650
+project-id = 1801706

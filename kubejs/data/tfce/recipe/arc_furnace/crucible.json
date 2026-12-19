@@ -1,0 +1,18 @@
+{
+  "type": "immersiveengineering:arc_furnace",
+  "input": {
+    "item": "tfc:ceramic/unfired_crucible"
+  },
+  "additives": [
+    {
+      "item": "immersiveengineering:coal_coke"
+    }
+  ],
+  "results": [
+    {
+      "id": "tfc:crucible"
+    }
+  ],
+  "time": 200,
+  "energy": 51200
+}

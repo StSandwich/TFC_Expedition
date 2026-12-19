@@ -11,6 +11,10 @@
   // 注意：Level#isClientSide 是方法，必须带括号调用。
   // ============================================================
 
+  const BuiltInRegistries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
+  const ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
+  const OccultismDataComponents = Java.loadClass('com.klikli_dev.occultism.registry.OccultismDataComponents')
+
   const TFC_DIVINATION_BLOCKS = {
     'tfc:rock/raw/andesite': 'occultism:otherstone_natural',
     'tfc:rock/raw/diorite': 'occultism:otherrock_natural'
@@ -38,13 +42,7 @@
     if (!be || be.getGrowth() < 1.0) return
 
     const count = 2 + event.level.getRandom().nextInt(3)
-    const BuiltInRegistries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
-    const ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
-    const ItemStack = Java.loadClass('net.minecraft.world.item.ItemStack')
-    const fruit = BuiltInRegistries.ITEM.get(ResourceLocation.parse('tfce:datura'))
-    if (fruit) {
-      event.addItem(new ItemStack(fruit, count))
-    }
+    event.addItem(Item.of('tfce:datura', count))
   })
 
   // ---------- 占卜棒调谐 TFC 方块 ----------
@@ -60,10 +58,6 @@
     if (!targetId) return
 
     try {
-      const BuiltInRegistries = Java.loadClass('net.minecraft.core.registries.BuiltInRegistries')
-      const ResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation')
-      const OccultismDataComponents = Java.loadClass('com.klikli_dev.occultism.registry.OccultismDataComponents')
-
       const targetBlock = BuiltInRegistries.BLOCK.get(ResourceLocation.parse(targetId))
       if (!targetBlock) return
 

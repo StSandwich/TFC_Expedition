@@ -22,227 +22,168 @@
 				id: "minecraft:glass_bottle"
 			}
 			id: "069087591D125691"
-			rewards: [
-				{
-					id: "01F9A93C0D76CF14"
-					team_reward: false
-					type: "xp"
-					xp: 20
-				}
-			]
-			tasks: [
-				{
-					id: "25698A65EB93AFE3"
-					item: {
-						count: 1
-						id: "tfc:empty_jar_with_lid"
-					}
-					type: "item"
-				}
-			]
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "01F9A93C0D76CF14"
+				team_reward: false
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "25698A65EB93AFE3"
+				item: { count: 1, id: "tfc:empty_jar_with_lid" }
+				type: "item"
+			}]
 			x: 0d
 			y: 0d
 		}
 		{
-			dependencies: [
-				"069087591D125691"
-			]
+			dependencies: ["069087591D125691"]
 			icon: {
 				id: "tfc:jar_lid"
 			}
 			id: "034AC97B50CE3470"
-			rewards: [
-				{
-					id: "00E7090D7557F205"
-					team_reward: false
-					type: "xp"
-					xp: 15
-				}
-			]
-			tasks: [
-				{
-					id: "45EA9A44CD2603BF"
-					item: {
-						count: 1
-						id: "tfc:jar_lid"
-					}
-					type: "item"
-				}
-			]
-			x: -15d
-			y: 5d
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "00E7090D7557F205"
+				team_reward: false
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "45EA9A44CD2603BF"
+				item: { components: { "tfc:heat": { } }, count: 1, id: "tfc:jar_lid" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: -2.25d
 		}
 		{
-			dependencies: [
-				"069087591D125691"
-			]
+			dependencies: ["069087591D125691"]
 			icon: {
 				id: "tfc_cans:salted_meat_jar"
 			}
 			id: "7499AF96017A1D1C"
-			rewards: [
-				{
-					id: "114298D7EF09E7C5"
-					team_reward: false
-					type: "xp"
-					xp: 45
-				}
-			]
-			tasks: [
-				{
-					id: "467C489B713FE00E"
-					item: {
-						count: 1
-						id: "tfc_cans:salted_meat_jar"
-					}
-					type: "item"
-				}
-			]
-			x: -10d
-			y: 5d
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "114298D7EF09E7C5"
+				team_reward: false
+				type: "xp"
+				xp: 45
+			}]
+			tasks: [{
+				id: "467C489B713FE00E"
+				item: { components: { "tfc:food": { creation_date: 7200L } }, count: 1, id: "tfc_cans:salted_meat_jar" }
+				type: "item"
+			}]
+			x: 5d
+			y: 0d
 		}
 		{
-			dependencies: [
-				"069087591D125691"
-			]
+			dependencies: ["069087591D125691"]
 			icon: {
 				id: "tfc_cans:candied_fruit_jar"
 			}
 			id: "162991D25F21C8DE"
-			rewards: [
-				{
-					id: "337DFC21FA1B73AB"
-					team_reward: false
-					type: "xp"
-					xp: 40
-				}
-			]
-			tasks: [
-				{
-					id: "4F8E18B609AFBC94"
-					item: {
-						count: 1
-						id: "tfc_cans:candied_fruit_jar"
-					}
-					type: "item"
-				}
-			]
-			x: 7.5d
-			y: 5d
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "337DFC21FA1B73AB"
+				team_reward: false
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "4F8E18B609AFBC94"
+				item: { components: { "tfc:food": { creation_date: 7200L } }, count: 1, id: "tfc_cans:candied_fruit_jar" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 2.25d
 		}
 		{
-			dependencies: [
-				"069087591D125691"
-			]
+			dependencies: ["069087591D125691"]
 			icon: {
 				id: "firmalife:jar/honey"
 			}
 			id: "08FFB6B5E26487C4"
-			rewards: [
-				{
-					id: "7DBA7754E2BB411F"
-					team_reward: false
-					type: "xp"
-					xp: 40
-				}
-			]
-			tasks: [
-				{
-					id: "746D02C3CA07470B"
-					item: {
-						count: 1
-						id: "firmalife:jar/honey"
-					}
-					type: "item"
-				}
-			]
-			x: 12.5d
-			y: 5d
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7DBA7754E2BB411F"
+				team_reward: false
+				type: "xp"
+				xp: 40
+			}]
+			tasks: [{
+				id: "746D02C3CA07470B"
+				item: { count: 1, id: "firmalife:jar/honey" }
+				type: "item"
+			}]
+			x: 0d
+			y: 4.5d
 		}
 		{
-			dependencies: [
-				"76EC3FB0C6E7C62A"
-			]
+			dependencies: ["76EC3FB0C6E7C62A"]
 			icon: {
 				id: "tfc:food/cooked_pork"
 			}
 			id: "02E6393CA6F8E6DB"
-			rewards: [
-				{
-					id: "7B083FACD8AB8F1B"
-					team_reward: false
-					type: "xp"
-					xp: 20
-				}
-			]
-			tasks: [
-				{
-					advancement: "firmalife:story/smoker"
-					criterion: ""
-					id: "3A82C746BC113167"
-					type: "advancement"
-				}
-			]
-			x: -22.5d
-			y: 7.5d
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7B083FACD8AB8F1B"
+				team_reward: false
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				advancement: "firmalife:story/smoker"
+				criterion: ""
+				id: "3A82C746BC113167"
+				type: "advancement"
+			}]
+			x: 10d
+			y: -2.25d
 		}
 		{
-			dependencies: [
-				"3A05E0D3C4A8DCAE"
-			]
+			dependencies: ["3A05E0D3C4A8DCAE"]
 			icon: {
 				id: "firmalife:drying_mat"
 			}
 			id: "097A0E31C3C296DC"
-			rewards: [
-				{
-					id: "6806475DE288C2B9"
-					team_reward: false
-					type: "xp"
-					xp: 20
-				}
-			]
-			tasks: [
-				{
-					id: "47F562FAF18E46C2"
-					item: {
-						count: 1
-						id: "firmalife:drying_mat"
-					}
-					type: "item"
-				}
-			]
-			x: -22.5d
-			y: 10d
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "6806475DE288C2B9"
+				team_reward: false
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "47F562FAF18E46C2"
+				item: { count: 1, id: "firmalife:drying_mat" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: -2.25d
 		}
 		{
-			dependencies: [
-				"13E1F0E354E19CFD"
-			]
+			dependencies: ["13E1F0E354E19CFD"]
 			icon: {
 				id: "kubastfca:pemmican"
 			}
 			id: "6896214F1815E511"
-			rewards: [
-				{
-					id: "7EEFC011F72A880C"
-					team_reward: false
-					type: "xp"
-					xp: 50
-				}
-			]
-			tasks: [
-				{
-					id: "66317A4B6F520D3D"
-					item: {
-						count: 1
-						id: "kubastfca:pemmican"
-					}
-					type: "item"
-				}
-			]
-			x: -17.5d
-			y: 12.5d
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7EEFC011F72A880C"
+				team_reward: false
+				type: "xp"
+				xp: 50
+			}]
+			tasks: [{
+				id: "66317A4B6F520D3D"
+				item: { components: { "tfc:food": { creation_date: 7200L } }, count: 1, id: "kubastfca:pemmican" }
+				type: "item"
+			}]
+			x: 15d
+			y: -2.25d
 		}
 		{
 			dependencies: [
@@ -253,26 +194,20 @@
 				id: "castirongrill:cast_iron_grill"
 			}
 			id: "4F6162B1ABFD105A"
-			rewards: [
-				{
-					id: "7A1C21A6527A2FA1"
-					team_reward: false
-					type: "xp"
-					xp: 45
-				}
-			]
-			tasks: [
-				{
-					id: "4487B09CD7753B9D"
-					item: {
-						count: 1
-						id: "castirongrill:cast_iron_grill"
-					}
-					type: "item"
-				}
-			]
-			x: 10d
-			y: 12.5d
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7A1C21A6527A2FA1"
+				team_reward: false
+				type: "xp"
+				xp: 45
+			}]
+			tasks: [{
+				id: "4487B09CD7753B9D"
+				item: { components: { "tfc:heat": { } }, count: 1, id: "castirongrill:cast_iron_grill" }
+				type: "item"
+			}]
+			x: 17.5d
+			y: -2.25d
 		}
 		{
 			dependencies: [
@@ -283,229 +218,168 @@
 				id: "firmalife:food/milk_curd"
 			}
 			id: "3E8843C52B06F5ED"
-			rewards: [
-				{
-					id: "59250065536DF220"
-					team_reward: false
-					type: "xp"
-					xp: 20
-				}
-			]
-			tasks: [
-				{
-					id: "6F47547E7DD84369"
-					item: {
-						count: 1
-						id: "firmalife:food/milk_curd"
-					}
-					type: "item"
-				}
-			]
-			x: -22.5d
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "59250065536DF220"
+				team_reward: false
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "6F47547E7DD84369"
+				item: { components: { "tfc:food": { creation_date: 7200L } }, count: 1, id: "firmalife:food/milk_curd" }
+				type: "item"
+			}]
+			x: 10d
 			y: 0d
 		}
 		{
-			dependencies: [
-				"3E8843C52B06F5ED"
-			]
+			dependencies: ["3E8843C52B06F5ED"]
 			icon: {
 				id: "firmalife:cheddar_wheel"
 			}
 			id: "1DEC777BC800229B"
-			rewards: [
-				{
-					id: "154BC26904741850"
-					team_reward: false
-					type: "xp"
-					xp: 25
-				}
-			]
-			tasks: [
-				{
-					id: "3FCE5FFC889A94FF"
-					item: {
-						count: 1
-						id: "firmalife:cheddar_wheel"
-					}
-					type: "item"
-				}
-			]
-			x: -22.5d
-			y: 2.5d
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "154BC26904741850"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "3FCE5FFC889A94FF"
+				item: { count: 1, id: "firmalife:cheddar_wheel" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 0d
 		}
 		{
-			dependencies: [
-				"13E1F0E354E19CFD"
-			]
+			dependencies: ["13E1F0E354E19CFD"]
 			icon: {
 				id: "tfc:food/cheese"
 			}
 			id: "64987D63E7AE7578"
-			rewards: [
-				{
-					id: "22541802C6521375"
-					team_reward: false
-					type: "xp"
-					xp: 20
-				}
-			]
-			tasks: [
-				{
-					id: "6411B27BBA4DDD5B"
-					item: {
-						count: 1
-						id: "tfc:food/cheese"
-					}
-					type: "item"
-				}
-			]
-			x: -27.5d
-			y: 5d
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "22541802C6521375"
+				team_reward: false
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "6411B27BBA4DDD5B"
+				item: { components: { "tfc:food": { creation_date: 7200L } }, count: 1, id: "tfc:food/cheese" }
+				type: "item"
+			}]
+			x: 15d
+			y: 0d
 		}
 		{
-			dependencies: [
-				"64D6A49A1AD207DE"
-			]
+			dependencies: ["64D6A49A1AD207DE"]
 			icon: {
 				id: "firmalife:beehive"
 			}
 			id: "5404FE37FE83F637"
-			rewards: [
-				{
-					id: "0EAE2F8728F08757"
-					team_reward: false
-					type: "xp"
-					xp: 20
-				}
-			]
-			tasks: [
-				{
-					id: "3F8492BB3553694A"
-					item: {
-						count: 1
-						id: "firmalife:beehive"
-					}
-					type: "item"
-				}
-			]
-			x: 20d
-			y: 0d
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "0EAE2F8728F08757"
+				team_reward: false
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "3F8492BB3553694A"
+				item: { count: 1, id: "firmalife:beehive" }
+				type: "item"
+			}]
+			x: 10d
+			y: 2.25d
 		}
 		{
-			dependencies: [
-				"5404FE37FE83F637"
-			]
+			dependencies: ["5404FE37FE83F637"]
 			icon: {
 				id: "firmalife:beeswax"
 			}
 			id: "6B5F3F969933F2A4"
-			rewards: [
-				{
-					id: "339D64193DC7A928"
-					team_reward: false
-					type: "xp"
-					xp: 20
-				}
-			]
-			tasks: [
-				{
-					id: "66173A50EB923367"
-					item: {
-						count: 1
-						id: "firmalife:beeswax"
-					}
-					type: "item"
-				}
-			]
-			x: 20d
-			y: 2.5d
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "339D64193DC7A928"
+				team_reward: false
+				type: "xp"
+				xp: 20
+			}]
+			tasks: [{
+				id: "66173A50EB923367"
+				item: { count: 1, id: "firmalife:beeswax" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 2.25d
 		}
 		{
-			dependencies: [
-				"6BA1A3F93977EE8A"
-			]
+			dependencies: ["6BA1A3F93977EE8A"]
 			icon: {
 				id: "firmalife:sealed_bricks"
 			}
 			id: "223A77DA6AD3D9F6"
-			rewards: [
-				{
-					id: "3071FADDD67AE485"
-					team_reward: false
-					type: "xp"
-					xp: 25
-				}
-			]
-			tasks: [
-				{
-					id: "3426EEB41A6E8044"
-					item: {
-						count: 8
-						id: "firmalife:sealed_bricks"
-					}
-					type: "item"
-				}
-			]
-			x: 20d
-			y: 7.5d
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "3071FADDD67AE485"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "3426EEB41A6E8044"
+				item: { count: 1, id: "firmalife:sealed_bricks" }
+				type: "item"
+			}]
+			x: 10d
+			y: 4.5d
 		}
 		{
-			dependencies: [
-				"223A77DA6AD3D9F6"
-			]
+			dependencies: ["223A77DA6AD3D9F6"]
 			icon: {
 				id: "firmalife:empty_olivine_wine_bottle"
 			}
 			id: "7192FB718A918705"
-			rewards: [
-				{
-					id: "73A3C85ECF434120"
-					team_reward: false
-					type: "xp"
-					xp: 25
-				}
-			]
-			tasks: [
-				{
-					id: "2531A0EED448A465"
-					item: {
-						count: 1
-						id: "firmalife:empty_olivine_wine_bottle"
-					}
-					type: "item"
-				}
-			]
-			x: 20d
-			y: 10d
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "73A3C85ECF434120"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "2531A0EED448A465"
+				item: { count: 1, id: "firmalife:empty_olivine_wine_bottle" }
+				type: "item"
+			}]
+			x: 12.5d
+			y: 4.5d
 		}
 		{
-			dependencies: [
-				"13E1F0E354E19CFD"
-			]
+			dependencies: ["13E1F0E354E19CFD"]
 			icon: {
 				id: "tfc:wood/barrel/birch"
 			}
 			id: "1A1AEB5F353B9F8A"
-			rewards: [
-				{
-					id: "67DA8A9AB0F5867E"
-					team_reward: false
-					type: "xp"
-					xp: 15
-				}
-			]
-			tasks: [
-				{
-					id: "49DDB825CA96A37D"
-					item: {
-						count: 2
-						id: "tfc:wood/barrel/oak"
-					}
-					type: "item"
-				}
-			]
-			x: 20d
-			y: 12.5d
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "67DA8A9AB0F5867E"
+				team_reward: false
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				count: 2L
+				id: "49DDB825CA96A37D"
+				item: { count: 1, id: "tfc:wood/barrel/oak" }
+				type: "item"
+			}]
+			x: 15d
+			y: 4.5d
 		}
 	]
 }

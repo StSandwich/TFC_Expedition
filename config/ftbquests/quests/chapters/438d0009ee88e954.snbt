@@ -1,0 +1,164 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "438d0009ee88e954"
+	group: "15642836F275E029"
+	icon: {
+		id: "minecraft:book"
+	}
+	id: "438D0009EE88E954"
+	images: [ ]
+	order_index: 0
+	quest_enhance_decorative_lines: [ ]
+	quest_enhance_hidden_dependency_lines: [ ]
+	quest_links: [
+		{ id: "7FCC000000000001", linked_quest: "06D749A9EC551786", x: -7.5d, y: -2.25d, shape: "gear", hide_dependency_lines: true }
+		{ id: "7FCC000000000002", linked_quest: "40E9BDE193A5F724", x: -5d, y: -2.25d, shape: "gear", hide_dependency_lines: true }
+		{ id: "7FCC000000000003", linked_quest: "744E11D97FC8C487", x: -2.5d, y: -2.25d, shape: "gear", hide_dependency_lines: true }
+		{ id: "7FCC000000000004", linked_quest: "1E4F903889B88A57", x: 0d, y: -2.25d, shape: "gear", hide_dependency_lines: true }
+		{ id: "7FCC000000000005", linked_quest: "7FCE500000000150", x: 2.5d, y: -2.25d, shape: "gear", hide_dependency_lines: true }
+		{ id: "7FCC000000000006", linked_quest: "7FCE600000000140", x: 5d, y: -2.25d, shape: "gear", hide_dependency_lines: true }
+		{ id: "7FCC000000000007", linked_quest: "7FCE700000000180", x: 7.5d, y: -2.25d, shape: "gear", hide_dependency_lines: true }
+	]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:book"
+			}
+			id: "3EC3D7C22E8230EB"
+			rewards: [
+				{
+					id: "1957C7436039B099"
+					team_reward: false
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "octagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "023C873F55C265EE"
+					type: "checkmark"
+				}
+			]
+			x: 0d
+			y: 0d
+		},
+		{
+			dependencies: ["3EC3D7C22E8230EB"]
+			icon: {
+				id: "tfc:rock/loose/andesite"
+			}
+			id: "0DB0B32366F11364"
+			rewards: [
+				{
+					id: "3E06F88DBD3071CA"
+					team_reward: false
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "72E7D29E1750453C"
+					type: "checkmark"
+				}
+			]
+			x: -5d
+			y: 2.25d
+		},
+		{
+			dependencies: ["3EC3D7C22E8230EB"]
+			icon: {
+				id: "minecraft:oak_sign"
+			}
+			id: "4FF9E80128FB9CA4"
+			rewards: [
+				{
+					id: "641247FB8A8B9B86"
+					team_reward: false
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "089FB2D86269377E"
+					type: "checkmark"
+				}
+			]
+			x: -2.5d
+			y: 2.25d
+		},
+		{
+			dependencies: ["3EC3D7C22E8230EB"]
+			icon: {
+				id: "minecraft:crafting_table"
+			}
+			id: "4C42992C212A2CEC"
+			rewards: [
+				{
+					id: "1839D8D90107DF8B"
+					team_reward: false
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "59034FD1BD5B8F92"
+					type: "checkmark"
+				}
+			]
+			x: 0d
+			y: 2.25d
+		},
+		{
+			dependencies: ["3EC3D7C22E8230EB"]
+			icon: {
+				id: "minecraft:map"
+			}
+			id: "2546870289280BBD"
+			rewards: [
+				{
+					id: "71AAA4B7D7EB3E13"
+					team_reward: false
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "648EE4B2630C256C"
+					type: "checkmark"
+				}
+			]
+			x: 2.5d
+			y: 2.25d
+		},
+		{
+			dependencies: ["3EC3D7C22E8230EB"]
+			icon: {
+				id: "minecraft:writable_book"
+			}
+			id: "7BF560D97A8B1EF0"
+			rewards: [
+				{
+					id: "68A2E8CA702E24C4"
+					team_reward: false
+					type: "xp"
+					xp: 10
+				}
+			]
+			tasks: [
+				{
+					id: "16BCC1776EAEA39F"
+					type: "checkmark"
+				}
+			]
+			x: 5d
+			y: 2.25d
+		}
+	]
+}

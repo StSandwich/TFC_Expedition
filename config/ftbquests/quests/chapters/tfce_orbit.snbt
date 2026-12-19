@@ -1,0 +1,323 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tfce_orbit"
+	group: "15642836F275E029"
+	icon: { id: "create:blaze_cake" }
+	id: "7FCE600000000000"
+	order_index: 6
+	quest_links: [
+		{ id: "7FCC600000000001", linked_quest: "7FCE500000000150", x: 0d, y: 2d, shape: "gear", hide_dependency_lines: true }
+		{ id: "7FCC600000000002", linked_quest: "7FCE400000000070", x: 4d, y: 4d, shape: "gear", hide_dependency_lines: true }
+		{ id: "7FCC600000000003", linked_quest: "7FCE700000000010", x: 18d, y: 0d, shape: "gear", hide_dependency_lines: true }
+		{ id: "7FCC600000000004", linked_quest: "7FCE500000000080", x: -2d, y: -2d, shape: "gear", hide_dependency_lines: true }
+		{ id: "7FCC600000000005", linked_quest: "7FCE500000000070", x: -2d, y: 0d, shape: "gear", hide_dependency_lines: true }
+	]
+	quests: [
+		{
+			dependencies: ["7FCE500000000080"]
+			icon: { id: "create:blaze_cake" }
+			id: "7FCE600000000010"
+			rewards: [{
+				id: "7FCE600000000012"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7FCE600000000011"
+				item: { count: 1, id: "create:blaze_cake" }
+				type: "item"
+			}]
+			x: 0d
+			y: -2d
+		}
+		{
+			dependencies: ["7FCE500000000070"]
+			icon: { id: "minecraft:netherite_ingot" }
+			id: "7FCE600000000020"
+			rewards: [{
+				id: "7FCE600000000022"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "7FCE600000000021"
+				item: { count: 1, id: "minecraft:netherite_ingot" }
+				type: "item"
+			}]
+			x: 0d
+			y: 0d
+		}
+		{
+			dependencies: ["7FCE600000000010","7FCE600000000020","7FCE500000000150"]
+			icon: { id: "rocketnautics:titanium_alloy" }
+			id: "7FCE600000000030"
+			rewards: [{
+				id: "7FCE600000000032"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			shape: "octagon"
+			size: 1.2d
+			tasks: [{
+				id: "7FCE600000000031"
+				item: { count: 1, id: "rocketnautics:titanium_alloy" }
+				type: "item"
+			}]
+			x: 2d
+			y: 0d
+		}
+		{
+			dependencies: ["7FCE600000000030"]
+			icon: { id: "rocketnautics:titanium_nozzle" }
+			id: "7FCE600000000040"
+			rewards: [{
+				id: "7FCE600000000042"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			shape: "octagon"
+			size: 1.2d
+			tasks: [{
+				id: "7FCE600000000041"
+				item: { count: 1, id: "rocketnautics:titanium_nozzle" }
+				type: "item"
+			}]
+			x: 4d
+			y: 0d
+		}
+		{
+			dependencies: ["7FCE600000000040"]
+			icon: { id: "rocketnautics:rocket_thruster" }
+			id: "7FCE600000000050"
+			rewards: [{
+				id: "7FCE600000000052"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			shape: "octagon"
+			size: 1.2d
+			tasks: [{
+				id: "7FCE600000000051"
+				item: { count: 1, id: "rocketnautics:rocket_thruster" }
+				type: "item"
+			}]
+			x: 6d
+			y: 0d
+		}
+		{
+			dependencies: ["7FCE600000000050"]
+			icon: { id: "rocketnautics:rcs_thruster" }
+			id: "7FCE600000000060"
+			rewards: [{
+				id: "7FCE600000000062"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7FCE600000000061"
+				item: { count: 1, id: "rocketnautics:rcs_thruster" }
+				type: "item"
+			}]
+			x: 8d
+			y: -2d
+		}
+		{
+			dependencies: ["7FCE600000000030"]
+			icon: { id: "planetary_expansion:basic_helmet" }
+			id: "7FCE600000000070"
+			rewards: [{
+				id: "7FCE600000000072"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7FCE600000000071"
+				item: { count: 1, id: "planetary_expansion:basic_helmet" }
+				type: "item"
+			}]
+			x: 4d
+			y: 2d
+		}
+		{
+			dependencies: ["7FCE600000000070"]
+			icon: { id: "planetary_expansion:oxygen_extractor" }
+			id: "7FCE600000000080"
+			rewards: [{
+				id: "7FCE600000000082"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7FCE600000000081"
+				item: { count: 1, id: "planetary_expansion:oxygen_extractor" }
+				type: "item"
+			}]
+			x: 6d
+			y: 2d
+		}
+		{
+			dependencies: ["7FCE600000000050","7FCE600000000060","7FCE600000000080"]
+			icon: { id: "create:mechanical_pump" }
+			id: "7FCE600000000090"
+			rewards: [{
+				id: "7FCE600000000092"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			shape: "octagon"
+			size: 1.2d
+			tasks: [{
+				id: "7FCE600000000091"
+				type: "checkmark"
+			}]
+			x: 8d
+			y: 0d
+		}
+		{
+			dependencies: ["7FCE600000000090"]
+			icon: { id: "rocketnautics:rocket_thruster" }
+			id: "7FCE600000000100"
+			rewards: [{
+				id: "7FCE600000000102"
+				team_reward: false
+				type: "xp"
+				xp: 100
+			}]
+			shape: "octagon"
+			size: 1.2d
+			tasks: [{
+				id: "7FCE600000000101"
+				dimension: "rocketnautics:deep_space"
+				type: "dimension"
+			}]
+			x: 10d
+			y: 0d
+		}
+		{
+			dependencies: ["7FCE600000000100"]
+			icon: { id: "rocketnautics:lunar_regolith" }
+			id: "7FCE600000000110"
+			rewards: [{
+				id: "7FCE600000000112"
+				team_reward: false
+				type: "xp"
+				xp: 100
+			}]
+			shape: "octagon"
+			size: 1.2d
+			tasks: [{
+				id: "7FCE600000000111"
+				dimension: "rocketnautics:moon"
+				type: "dimension"
+			}]
+			x: 12d
+			y: 0d
+		}
+		{
+			dependencies: ["7FCE600000000110"]
+			icon: { id: "aeronautics:end_stone_powder" }
+			id: "7FCE600000000120"
+			rewards: [{
+				id: "7FCE600000000122"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			shape: "octagon"
+			size: 1.2d
+			tasks: [{
+				id: "7FCE600000000121"
+				item: { count: 1, id: "aeronautics:end_stone_powder" }
+				type: "item"
+			}]
+			x: 14d
+			y: 0d
+		}
+		{
+			dependencies: ["7FCE600000000110"]
+			icon: { id: "planetary_expansion:helium3_crystal" }
+			id: "7FCE600000000130"
+			rewards: [{
+				id: "7FCE600000000132"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7FCE600000000131"
+				item: { count: 1, id: "planetary_expansion:helium3_crystal" }
+				type: "item"
+			}]
+			x: 14d
+			y: 2d
+		}
+		{
+			dependencies: ["7FCE600000000120","7FCE600000000130"]
+			icon: { id: "tfce:lunar_navigator" }
+			id: "7FCE600000000140"
+			rewards: [{
+				id: "7FCE600000000142"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "7FCE600000000141"
+				item: { count: 1, id: "tfce:lunar_navigator" }
+				type: "item"
+			}]
+			x: 16d
+			y: 0d
+		}
+		{
+			dependencies: ["7FCE600000000050"]
+			icon: { id: "create:fluid_tank" }
+			id: "7FCD000000000200"
+			rewards: [{
+				id: "7FCD000000000202"
+				team_reward: false
+				type: "xp"
+				xp: 20
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "7FCD000000000201"
+				type: "checkmark"
+			}]
+			x: 6d
+			y: -2d
+		}
+		{
+			dependencies: ["7FCE600000000110"]
+			icon: { id: "rocketnautics:lunar_regolith" }
+			id: "7FCD000000000210"
+			rewards: [{
+				id: "7FCD000000000212"
+				team_reward: false
+				type: "xp"
+				xp: 20
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "7FCD000000000211"
+				type: "checkmark"
+			}]
+			x: 14d
+			y: -2d
+		}
+	]
+}

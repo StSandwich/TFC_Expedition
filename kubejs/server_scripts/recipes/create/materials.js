@@ -76,16 +76,7 @@ ServerEvents.recipes(event => {
   // ============================================================
   // 4. 机器门槛与 TFC 化物品
   // ============================================================
-  // 机械压机：LTT 式门槛，需要 TFC 钢双击锭
-  shaped('create:mechanical_press', [
-    'S',
-    'C',
-    'I'
-  ], {
-    S: 'create:shaft',
-    C: 'create:andesite_casing',
-    I: 'tfc:metal/double_ingot/steel'
-  }).id('tfce:crafting/mechanical_press')
+  // 机械压机已迁至 data/tfce/recipe/ritual/mechanical_press.json。
 
   // 工程师护目镜：原版需要 c:glass_blocks（本包无原版玻璃标签），改用 TFC 透镜
   shaped('create:goggles', [

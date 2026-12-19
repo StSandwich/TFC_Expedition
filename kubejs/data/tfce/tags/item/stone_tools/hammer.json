@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "tfc:stone/hammer/igneous_extrusive",
+    "tfc:stone/hammer/igneous_intrusive",
+    "tfc:stone/hammer/metamorphic",
+    "tfc:stone/hammer/sedimentary"
+  ]
+}

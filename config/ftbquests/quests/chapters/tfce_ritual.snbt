@@ -1,0 +1,338 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "tfce_ritual"
+	group: "15642836F275E029"
+	icon: { id: "occultism:burnt_otherstone" }
+	id: "7FCE500000000000"
+	order_index: 5
+	quest_links: [
+		{ id: "7FCC500000000001", linked_quest: "68373C0EE3E58085", x: -2d, y: -2d, shape: "gear", hide_dependency_lines: true }
+		{ id: "7FCC500000000002", linked_quest: "1E4F903889B88A57", x: 10d, y: -2d, shape: "gear", hide_dependency_lines: true }
+		{ id: "7FCC500000000003", linked_quest: "7FCE600000000020", x: 6d, y: 6d, shape: "gear", hide_dependency_lines: true }
+		{ id: "7FCC500000000004", linked_quest: "7FCE600000000010", x: 4d, y: 6d, shape: "gear", hide_dependency_lines: true }
+		{ id: "7FCC500000000005", linked_quest: "71FC9A6A5E4FAA94", x: 8d, y: -4d, shape: "gear", hide_dependency_lines: true }
+		{ id: "7FCC500000000006", linked_quest: "31F266697E1566A0", x: 2d, y: -4d, shape: "gear", hide_dependency_lines: true }
+	]
+	quests: [
+		{
+			dependencies: ["68373C0EE3E58085"]
+			icon: { id: "occultism:burnt_otherstone" }
+			id: "7FCE500000000010"
+			rewards: [{
+				id: "7FCE500000000012"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "7FCE500000000011"
+				type: "checkmark"
+			}]
+			x: 0d
+			y: 0d
+		}
+		{
+			dependencies: ["7FCE500000000010"]
+			icon: { id: "occultism:chalk_white" }
+			id: "7FCE500000000020"
+			rewards: [{
+				id: "7FCE500000000022"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			shape: "octagon"
+			size: 1.2d
+			tasks: [{
+				id: "7FCE500000000021"
+				item: { count: 1, id: "occultism:chalk_white_impure" }
+				type: "item"
+			}]
+			x: 2d
+			y: 0d
+		}
+		{
+			dependencies: ["7FCE500000000020"]
+			icon: { id: "occultism:chalk_purple" }
+			id: "7FCE500000000030"
+			rewards: [{
+				id: "7FCE500000000032"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			shape: "octagon"
+			size: 1.2d
+			tasks: [{
+				id: "7FCE500000000031"
+				item: { count: 1, id: "occultism:chalk_purple" }
+				type: "item"
+			}]
+			x: 4d
+			y: 0d
+		}
+		{
+			dependencies: ["7FCE500000000010"]
+			icon: { id: "occultism:golden_sacrificial_bowl" }
+			id: "7FCE500000000040"
+			rewards: [{
+				id: "7FCE500000000042"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7FCE500000000041"
+				count: 6L
+				item: { count: 1, id: "occultism:sacrificial_bowl" }
+				type: "item"
+			}]
+			x: 2d
+			y: -2d
+		}
+		{
+			dependencies: ["7FCE500000000030","7FCE500000000040"]
+			icon: { id: "minecraft:candle" }
+			id: "7FCE500000000050"
+			rewards: [{
+				id: "7FCE500000000052"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			shape: "octagon"
+			size: 1.2d
+			tasks: [{
+				id: "7FCE500000000051"
+				type: "checkmark"
+			}]
+			x: 6d
+			y: 0d
+		}
+		{
+			dependencies: ["7FCE500000000010"]
+			icon: { id: "tfce:seal" }
+			id: "7FCE500000000060"
+			rewards: [{
+				id: "7FCE500000000062"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7FCE500000000061"
+				item: { count: 1, id: "tfce:seal" }
+				type: "item"
+			}]
+			x: 4d
+			y: 4d
+		}
+		{
+			dependencies: ["7FCE500000000050","7FCE500000000060"]
+			icon: { id: "minecraft:nether_wart" }
+			id: "7FCE500000000070"
+			rewards: [{
+				id: "7FCE500000000072"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7FCE500000000071"
+				item: { count: 1, id: "minecraft:nether_wart" }
+				type: "item"
+			}]
+			x: 6d
+			y: 4d
+		}
+		{
+			dependencies: ["7FCE500000000050","7FCE500000000060"]
+			icon: { id: "create:blaze_burner" }
+			id: "7FCE500000000080"
+			rewards: [{
+				id: "7FCE500000000082"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7FCE500000000081"
+				type: "checkmark"
+			}]
+			x: 4d
+			y: 2d
+		}
+		{
+			dependencies: ["31F266697E1566A0"]
+			icon: { id: "tfce:crown_blank" }
+			id: "7FCE500000000090"
+			rewards: [{
+				id: "7FCE500000000092"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7FCE500000000091"
+				item: { count: 1, id: "tfce:crown_blank" }
+				type: "item"
+			}]
+			x: 4d
+			y: -4d
+		}
+		{
+			dependencies: ["7FCE500000000090","71FC9A6A5E4FAA94"]
+			icon: { id: "tfce:bimetal_crown" }
+			id: "7FCE500000000100"
+			rewards: [{
+				id: "7FCE500000000102"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7FCE500000000101"
+				item: { count: 1, id: "tfce:bimetal_crown" }
+				type: "item"
+			}]
+			x: 6d
+			y: -2d
+		}
+		{
+			icon: { id: "rocketnautics:raw_titanium" }
+			id: "7FCE500000000110"
+			rewards: [{
+				id: "7FCE500000000112"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7FCE500000000111"
+				item: { count: 1, id: "rocketnautics:raw_titanium" }
+				type: "item"
+			}]
+			x: 10d
+			y: 4d
+		}
+		{
+			dependencies: ["7FCE500000000110"]
+			icon: { id: "tfce:titanium_concentrate" }
+			id: "7FCE500000000120"
+			rewards: [{
+				id: "7FCE500000000122"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "7FCE500000000121"
+				item: { count: 1, id: "tfce:titanium_concentrate" }
+				type: "item"
+			}]
+			x: 8d
+			y: 4d
+		}
+		{
+			dependencies: ["7FCE500000000100","7FCE500000000120","7FCE500000000050","7FCE500000000060"]
+			icon: { id: "tfce:ember_seed" }
+			id: "7FCE500000000130"
+			rewards: [{
+				id: "7FCE500000000132"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			shape: "octagon"
+			size: 1.2d
+			tasks: [{
+				id: "7FCE500000000131"
+				item: { count: 1, id: "tfce:ember_seed" }
+				type: "item"
+			}]
+			x: 8d
+			y: 0d
+		}
+		{
+			dependencies: ["7FCE500000000130"]
+			icon: { id: "tfce:bound_flux" }
+			id: "7FCE500000000140"
+			rewards: [{
+				id: "7FCE500000000142"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			shape: "octagon"
+			size: 1.2d
+			tasks: [{
+				id: "7FCE500000000141"
+				item: { count: 1, id: "tfce:bound_flux" }
+				type: "item"
+			}]
+			x: 10d
+			y: 0d
+		}
+		{
+			dependencies: ["7FCE500000000140","1E4F903889B88A57"]
+			icon: { id: "rocketnautics:titanium_ingot" }
+			id: "7FCE500000000150"
+			rewards: [{
+				id: "7FCE500000000152"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			shape: "octagon"
+			size: 1.2d
+			tasks: [{
+				id: "7FCE500000000151"
+				item: { count: 1, id: "rocketnautics:titanium_ingot" }
+				type: "item"
+			}]
+			x: 12d
+			y: 0d
+		}
+		{
+			dependencies: ["7FCE500000000150"]
+			icon: { id: "tfce:ember_slag" }
+			id: "7FCE500000000160"
+			rewards: [{
+				id: "7FCE500000000162"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			shape: "octagon"
+			size: 1.5d
+			tasks: [{
+				id: "7FCE500000000161"
+				item: { count: 1, id: "tfce:ember_slag" }
+				type: "item"
+			}]
+			x: 14d
+			y: 0d
+		}
+		{
+			dependencies: ["7FCE500000000150"]
+			icon: { id: "tfce:ember_slag" }
+			id: "7FCD000000000190"
+			rewards: [{
+				id: "7FCD000000000192"
+				team_reward: false
+				type: "xp"
+				xp: 20
+			}]
+			shape: "diamond"
+			tasks: [{
+				id: "7FCD000000000191"
+				type: "checkmark"
+			}]
+			x: 12d
+			y: 2d
+		}
+	]
+}

@@ -7,4 +7,4 @@ side = "both"
 [download]
 url = "http://127.0.0.1:8081/local-jars/tfce-local.jar"
 hash-format = "sha512"
-hash = "3ec382ea6685c50b3440afc2a8c763ddbb5f3c9689d95b37599152b8206ecd7f47e4e6800eeb7f3a4b0cbd3f29eacea3dcbe881c3d7c868fe4ebaa0f902ea1bf"
+hash = "c953c7c9c4796d344177e516f26e600bd34479b00e57a75ad34dcfce84de456b0fdaace4f7421cf0877d37740b45f98fd960f8051ea64e9aac1aa998bbf2898a"

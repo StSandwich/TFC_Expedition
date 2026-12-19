@@ -1,0 +1,31 @@
+{
+  "type": "occultism:ritual",
+  "activation_item": {
+    "item": "tfc:ceramic/unfired_crucible"
+  },
+  "ingredients": [
+    {
+      "item": "tfc:metal/ingot/copper"
+    },
+    {
+      "item": "tfc:ceramic/fire_brick"
+    },
+    {
+      "item": "occultism:burnt_otherstone"
+    },
+    {
+      "item": "tfce:datura"
+    }
+  ],
+  "pentacle_id": "tfce:kiln",
+  "ritual_type": "occultism:craft",
+  "duration": 400,
+  "result": {
+    "id": "tfc:crucible",
+    "count": 1
+  },
+  "ritual_dummy": {
+    "id": "tfc:crucible",
+    "count": 1
+  }
+}

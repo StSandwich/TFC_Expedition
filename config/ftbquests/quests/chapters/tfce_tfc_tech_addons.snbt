@@ -14,66 +14,52 @@
 	quest_links: [ ]
 	quests: [
 		{
-			dependencies: [
-				"12DBBBBAA650A1DE"
-			]
+			dependencies: ["12DBBBBAA650A1DE"]
 			icon: {
 				id: "advancedtfctech:power_loom"
 			}
 			id: "5B5D973ED4D1951A"
-			rewards: [
-				{
-					id: "19DBA166B6142B1C"
-					team_reward: false
-					type: "xp"
-					xp: 15
-				}
-			]
-			tasks: [
-				{
-					id: "6A8CF9DA82089940"
-					type: "checkmark"
-				}
-			]
-			x: 7.5d
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "19DBA166B6142B1C"
+				team_reward: false
+				type: "xp"
+				xp: 15
+			}]
+			tasks: [{
+				id: "6A8CF9DA82089940"
+				type: "checkmark"
+			}]
+			x: 0d
 			y: 0d
 		}
 		{
-			dependencies: [
-				"5B5D973ED4D1951A"
-			]
+			dependencies: ["5B5D973ED4D1951A"]
 			icon: {
 				id: "advancedtfctech:pirn"
 			}
 			id: "516584C579812D81"
-			rewards: [
-				{
-					id: "1CB6C09F6042C6FE"
-					team_reward: false
-					type: "xp"
-					xp: 20
-				}
-			]
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1CB6C09F6042C6FE"
+				team_reward: false
+				type: "xp"
+				xp: 20
+			}]
 			tasks: [
 				{
 					id: "14883FB663E37EC9"
-					item: {
-						count: 1
-						id: "advancedtfctech:pirn"
-					}
+					item: { count: 1, id: "advancedtfctech:pirn" }
 					type: "item"
 				}
 				{
 					id: "078EEE07867D81A2"
-					item: {
-						count: 1
-						id: "advancedtfctech:wool_winded_pirn"
-					}
+					item: { count: 1, id: "advancedtfctech:wool_winded_pirn" }
 					type: "item"
 				}
 			]
-			x: 10d
-			y: 2d
+			x: 2.5d
+			y: -2.25d
 		}
 		{
 			dependencies: [
@@ -84,24 +70,21 @@
 				id: "advancedtfctech:power_loom"
 			}
 			id: "1D237DB065D97346"
-			rewards: [
-				{
-					id: "4D28C356C136CB9B"
-					team_reward: false
-					type: "xp"
-					xp: 25
-				}
-			]
-			tasks: [
-				{
-					advancement: "advancedtfctech:story/mb_power_loom"
-					criterion: ""
-					id: "3010569B161A5134"
-					type: "advancement"
-				}
-			]
-			x: 10d
-			y: 4d
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "4D28C356C136CB9B"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				advancement: "advancedtfctech:story/mb_power_loom"
+				criterion: ""
+				id: "3010569B161A5134"
+				type: "advancement"
+			}]
+			x: 5d
+			y: -2.25d
 		}
 		{
 			dependencies: [
@@ -112,24 +95,21 @@
 				id: "advancedtfctech:thresher"
 			}
 			id: "7AD4C7069005A013"
-			rewards: [
-				{
-					id: "678D813CEA71D912"
-					team_reward: false
-					type: "xp"
-					xp: 25
-				}
-			]
-			tasks: [
-				{
-					advancement: "advancedtfctech:story/mb_thresher"
-					criterion: ""
-					id: "43518A4F539806B4"
-					type: "advancement"
-				}
-			]
-			x: 15d
-			y: 2d
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "678D813CEA71D912"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				advancement: "advancedtfctech:story/mb_thresher"
+				criterion: ""
+				id: "43518A4F539806B4"
+				type: "advancement"
+			}]
+			x: 5d
+			y: 0d
 		}
 		{
 			dependencies: [
@@ -140,24 +120,21 @@
 				id: "advancedtfctech:grist_mill"
 			}
 			id: "408392F828B54806"
-			rewards: [
-				{
-					id: "7EB98A3385239243"
-					team_reward: false
-					type: "xp"
-					xp: 25
-				}
-			]
-			tasks: [
-				{
-					advancement: "advancedtfctech:story/mb_grist_mill"
-					criterion: ""
-					id: "012CC801BCA68514"
-					type: "advancement"
-				}
-			]
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7EB98A3385239243"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				advancement: "advancedtfctech:story/mb_grist_mill"
+				criterion: ""
+				id: "012CC801BCA68514"
+				type: "advancement"
+			}]
 			x: 0d
-			y: 2d
+			y: 4.5d
 		}
 		{
 			dependencies: [
@@ -168,92 +145,69 @@
 				id: "tfc:large_prepared_hide"
 			}
 			id: "45B01F0D97061DA7"
-			rewards: [
-				{
-					id: "7A11C9111C9AD54A"
-					team_reward: false
-					type: "xp"
-					xp: 25
-				}
-			]
-			tasks: [
-				{
-					id: "5942A6862046B0F8"
-					item: {
-						count: 1
-						id: "tfc:large_prepared_hide"
-					}
-					type: "item"
-				}
-			]
-			x: 5d
-			y: 2d
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "7A11C9111C9AD54A"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "5942A6862046B0F8"
+				item: { count: 1, id: "tfc:large_prepared_hide" }
+				type: "item"
+			}]
+			x: 2.5d
+			y: 2.25d
 		}
 		{
-			dependencies: [
-				"45B01F0D97061DA7"
-			]
+			dependencies: ["45B01F0D97061DA7"]
 			icon: {
 				id: "advancedtfctech:fleshing_machine"
 			}
 			id: "4AD8BBCB002F5718"
-			rewards: [
-				{
-					id: "1CADFB08D4652429"
-					team_reward: false
-					type: "xp"
-					xp: 25
-				}
-			]
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "1CADFB08D4652429"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
 			tasks: [
 				{
 					id: "7385D8550E668A46"
-					item: {
-						count: 1
-						id: "advancedtfctech:fleshing_blades"
-					}
+					item: { count: 1, id: "advancedtfctech:fleshing_blades" }
 					type: "item"
 				}
 				{
 					id: "58E9EF468C4014D6"
-					item: {
-						count: 1
-						id: "advancedtfctech:fleshing_machine"
-					}
+					item: { count: 1, id: "advancedtfctech:fleshing_machine" }
 					type: "item"
 				}
 			]
 			x: 5d
-			y: 4d
+			y: 2.25d
 		}
 		{
-			dependencies: [
-				"4AD8BBCB002F5718"
-			]
+			dependencies: ["4AD8BBCB002F5718"]
 			icon: {
 				id: "minecraft:leather"
 			}
 			id: "184C0CE2B07C9BA5"
-			rewards: [
-				{
-					id: "16EF5FFDBF213A33"
-					team_reward: false
-					type: "xp"
-					xp: 25
-				}
-			]
-			tasks: [
-				{
-					id: "22D465D105FECA4E"
-					item: {
-						count: 8
-						id: "minecraft:leather"
-					}
-					type: "item"
-				}
-			]
-			x: 5d
-			y: 6d
+			quest_enhance_disable_scroll_paging: false
+			rewards: [{
+				id: "16EF5FFDBF213A33"
+				team_reward: false
+				type: "xp"
+				xp: 25
+			}]
+			tasks: [{
+				id: "22D465D105FECA4E"
+				item: { count: 1, id: "minecraft:leather" }
+				type: "item"
+			}]
+			x: 7.5d
+			y: 2.25d
 		}
 	]
 }
